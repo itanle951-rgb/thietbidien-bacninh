@@ -43,7 +43,7 @@ const CONFIG = {
     GITHUB_OWNER: configData.github_owner,
     GITHUB_REPO: configData.github_repo,
     GITHUB_TOKEN: GITHUB_TOKEN,
-    HOTLINE: '0904.511.227 - 0968.599.951',
+    HOTLINE: '0968.599.951',
     STORE_ADDRESS: '549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh'
 };
 

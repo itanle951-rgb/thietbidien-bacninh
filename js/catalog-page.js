@@ -41,7 +41,7 @@ function createSvgDataUri(title, brand, code, accent = '#D4AF37') {
         <text x="35" y="165" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="bold">${title}</text>
         <rect x="35" y="195" width="160" height="30" rx="5" fill="rgba(212,175,55,0.15)" stroke="${accent}" stroke-width="1"/>
         <text x="115" y="215" fill="#F3E5AB" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">CHÍNH HÃNG</text>
-        <text x="35" y="265" fill="#94A3B8" font-family="Arial, sans-serif" font-size="12">549 Ngô Gia Tự, TP. Bắc Ninh • 0904.511.227</text>
+        <text x="35" y="265" fill="#94A3B8" font-family="Arial, sans-serif" font-size="12">549 Ngô Gia Tự, TP. Bắc Ninh • 0968.599.951</text>
     </svg>`;
     return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }

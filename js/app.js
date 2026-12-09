@@ -2,7 +2,7 @@
  * ============================================================================
  * HỆ THỐNG WEBSITE & BÁO GIÁ VẬT TƯ ĐIỆN - THIẾT BỊ ĐIỆN CAO CẤP DUY PHONG
  * Mã Khách Hàng: A Thành BN
- * Địa chỉ: 549 Ngô Gia Tự, Ninh Xá, TP. Bắc Ninh | Hotline/Zalo: 0904.511.227 - 0968.599.951
+ * Địa chỉ: 549 Ngô Gia Tự, Ninh Xá, TP. Bắc Ninh | Hotline/Zalo: 0968.599.951
  * ============================================================================
  */
 
@@ -35,7 +35,7 @@ function createProductSvgDataUri(title, brand, code, accentColor = '#E09F3E', ic
         <text x="45" y="175" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="bold">${title}</text>
         <rect x="45" y="205" width="170" height="32" rx="6" fill="rgba(212,175,55,0.16)" stroke="${accentColor}" stroke-width="1"/>
         <text x="130" y="226" fill="#FCD34D" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">CHÍNH HÃNG</text>
-        <text x="45" y="272" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">549 Ngô Gia Tự, Ninh Xá, Bắc Ninh • 0904.511.227</text>
+        <text x="45" y="272" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">549 Ngô Gia Tự, Ninh Xá, Bắc Ninh • 0968.599.951</text>
     </svg>`;
     return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }
@@ -1560,7 +1560,7 @@ function buildQuoteTextPayload(quoteObj) {
     lines.push(`💰 Tạm tính theo giá niêm yết: ${formatVND(quoteObj.summary.subtotalListed)}`);
     lines.push(`🎁 Chiết khấu dự kiến: -${formatVND(quoteObj.summary.estimatedDiscount)}`);
     lines.push(`✅ TỔNG DỰ KIẾN SAU CHIẾT KHẤU: ${formatVND(quoteObj.summary.finalEstimated)}`);
-    lines.push(`(Nhờ A Thành BN - 0904.511.227 / 0968.599.951 kiểm tra tồn kho và báo giá ưu đãi tốt nhất theo số lượng đơn hàng giúp tôi!)`);
+    lines.push(`(Nhờ A Thành BN - 0968.599.951 kiểm tra tồn kho và báo giá ưu đãi tốt nhất theo số lượng đơn hàng giúp tôi!)`);
 
     return lines.join('\n');
 }
@@ -1761,7 +1761,7 @@ function sendTestEmailNotification() {
         code: 'BG-TEST99',
         createdAt: new Date().toLocaleString('vi-VN'),
         customerName: 'Khách Hàng Test Hệ Thống Email',
-        customerPhone: '0904.511.227',
+        customerPhone: '0968.599.951',
         customerTypeLabel: '🏠 Chủ nhà đang xây / hoàn thiện nhà ở gia đình',
         projectAddress: '549 Ngô Gia Tự, Ninh Xá, TP. Bắc Ninh',
         notes: 'Đây là Email kiểm tra tính năng tự động báo đơn mới về hộp thư của bạn.',
@@ -1881,9 +1881,9 @@ function adminSendQuoteToCustomerZalo() {
     }
     const phoneDigits = currentZaloQuoteObj
         ? (currentZaloQuoteObj.customerPhone || '').replace(/\D/g, '')
-        : '0904511227';
+        : '0968599951';
     showToast(`Đã sao chép bảng báo giá! Đang mở Zalo của khách (${phoneDigits})...`);
-    window.open(`https://zalo.me/${phoneDigits || '0904511227'}`, '_blank');
+    window.open(`https://zalo.me/${phoneDigits || '0968599951'}`, '_blank');
 }
 
 // Tạo Ảnh Phiếu Báo Giá (PNG) nét căng để khách gửi ảnh trực tiếp vào khung chat Zalo
@@ -1914,7 +1914,7 @@ function downloadQuoteImageForZalo() {
 
     ctx.fillStyle = '#94A3B8';
     ctx.font = '15px Arial, sans-serif';
-    ctx.fillText('Đ/c: 549 Ngô Gia Tự - Ninh Xá - TP. Bắc Ninh  |  Hotline/Zalo: 0904.511.227 - 0968.599.951', 40, 90);
+    ctx.fillText('Đ/c: 549 Ngô Gia Tự - Ninh Xá - TP. Bắc Ninh  |  Hotline/Zalo: 0968.599.951', 40, 90);
 
     // Thông tin khách
     ctx.fillStyle = '#161F30';
@@ -2574,7 +2574,7 @@ const ALL_SEO_ARTICLES = [
         "createdAt": "10/11/2026",
         "summary": "Bạn đang tìm nguồn dây cáp điện Cadisun chính hãng với chiết khấu cao nhất tại Bắc Ninh? Kỹ sư A Thành chia sẻ kinh nghiệm thực chiến giúp nhà thầu phân biệt hàng thật và tối ưu chi phí cho công trình KCN.",
         "image": "assets/images/kinh-nghiem-chon-day-cap-dien-cadisun-chinh-hang-cho-thau-th.jpg?v=20261112_cadi",
-        "content": "<h3>Tại sao dây cáp điện Cadisun là lựa chọn số 1 cho công trình tại Bắc Ninh?</h3><p>Với đặc thù khí hậu miền Bắc và nhu cầu khắt khe tại các KCN Quế Võ, Yên Phong, Cadisun khẳng định vị thế nhờ lõi đồng tinh khiết 99.99% và vỏ bọc PVC chống cháy đạt chuẩn. Tuy nhiên, thị trường hiện nay xuất hiện nhiều hàng giả, hàng nhái kém chất lượng gây nguy cơ cháy nổ cao.</p><h3>Kỹ sư A Thành chia sẻ 3 mẹo phân biệt Cadisun chính hãng</h3><ul><li><strong>Kiểm tra bề mặt vỏ:</strong> Dây Cadisun chính hãng có vỏ bọc mịn, in sắc nét thông số kỹ thuật, tên thương hiệu, mã sản phẩm và năm sản xuất. Hàng nhái thường in mờ, nét chữ nhòe, vỏ nhựa giòn dễ nứt.</li><li><strong>Kiểm tra lõi đồng:</strong> Lõi đồng của Cadisun có màu vàng sáng đặc trưng, độ dẻo cao. Nếu lõi có màu xỉn, cứng hoặc dễ gãy, đó là dấu hiệu của đồng tái chế.</li><li><strong>Kiểm tra tem nhãn và QR Code:</strong> Mọi cuộn dây Cadisun tại Tổng kho Duy Phong đều có tem chống hàng giả tích hợp mã QR, cho phép quét kiểm tra nguồn gốc xuất xứ nhanh chóng.</li></ul><h3>Lời khuyên từ chuyên gia cho nhà thầu công trình</h3><p>Đừng chỉ nhìn vào giá rẻ. Đối với các công trình biệt thự hay nhà xưởng công nghiệp, việc chọn sai dây dẫn không chỉ làm giảm hiệu suất thiết bị mà còn gây ra những rủi ro cháy nổ tiềm tàng. Tại <strong>Tổng kho Thiết bị điện Duy Phong</strong>, chúng tôi cam kết giá ưu đãi theo số lượng hàng hoá mua cho các đơn hàng dự án, đi kèm chứng chỉ CO/CQ đầy đủ.</p><h3>Tại sao nên chọn Tổng kho Duy Phong - 549 Ngô Gia Tự?</h3><p>Chúng tôi không chỉ bán dây điện, chúng tôi mang đến giải pháp an toàn điện cho công trình của bạn. Với vị trí đắc địa tại trung tâm TP. Bắc Ninh, chúng tôi đảm bảo tiến độ giao hàng nhanh chóng đến chân công trình, hỗ trợ kỹ thuật 24/7 từ đội ngũ kỹ sư lành nghề.</p><p><strong>Liên hệ ngay Hotline: 0904.511.227 để nhận bảng giá chiết khấu ưu đãi nhất thị trường Bắc Ninh hôm nay!</strong></p>"
+        "content": "<h3>Tại sao dây cáp điện Cadisun là lựa chọn số 1 cho công trình tại Bắc Ninh?</h3><p>Với đặc thù khí hậu miền Bắc và nhu cầu khắt khe tại các KCN Quế Võ, Yên Phong, Cadisun khẳng định vị thế nhờ lõi đồng tinh khiết 99.99% và vỏ bọc PVC chống cháy đạt chuẩn. Tuy nhiên, thị trường hiện nay xuất hiện nhiều hàng giả, hàng nhái kém chất lượng gây nguy cơ cháy nổ cao.</p><h3>Kỹ sư A Thành chia sẻ 3 mẹo phân biệt Cadisun chính hãng</h3><ul><li><strong>Kiểm tra bề mặt vỏ:</strong> Dây Cadisun chính hãng có vỏ bọc mịn, in sắc nét thông số kỹ thuật, tên thương hiệu, mã sản phẩm và năm sản xuất. Hàng nhái thường in mờ, nét chữ nhòe, vỏ nhựa giòn dễ nứt.</li><li><strong>Kiểm tra lõi đồng:</strong> Lõi đồng của Cadisun có màu vàng sáng đặc trưng, độ dẻo cao. Nếu lõi có màu xỉn, cứng hoặc dễ gãy, đó là dấu hiệu của đồng tái chế.</li><li><strong>Kiểm tra tem nhãn và QR Code:</strong> Mọi cuộn dây Cadisun tại Tổng kho Duy Phong đều có tem chống hàng giả tích hợp mã QR, cho phép quét kiểm tra nguồn gốc xuất xứ nhanh chóng.</li></ul><h3>Lời khuyên từ chuyên gia cho nhà thầu công trình</h3><p>Đừng chỉ nhìn vào giá rẻ. Đối với các công trình biệt thự hay nhà xưởng công nghiệp, việc chọn sai dây dẫn không chỉ làm giảm hiệu suất thiết bị mà còn gây ra những rủi ro cháy nổ tiềm tàng. Tại <strong>Tổng kho Thiết bị điện Duy Phong</strong>, chúng tôi cam kết giá ưu đãi theo số lượng hàng hoá mua cho các đơn hàng dự án, đi kèm chứng chỉ CO/CQ đầy đủ.</p><h3>Tại sao nên chọn Tổng kho Duy Phong - 549 Ngô Gia Tự?</h3><p>Chúng tôi không chỉ bán dây điện, chúng tôi mang đến giải pháp an toàn điện cho công trình của bạn. Với vị trí đắc địa tại trung tâm TP. Bắc Ninh, chúng tôi đảm bảo tiến độ giao hàng nhanh chóng đến chân công trình, hỗ trợ kỹ thuật 24/7 từ đội ngũ kỹ sư lành nghề.</p><p><strong>Liên hệ ngay Hotline: 0968.599.951 để nhận bảng giá chiết khấu ưu đãi nhất thị trường Bắc Ninh hôm nay!</strong></p>"
 },
 
         {
@@ -2585,7 +2585,7 @@ const ALL_SEO_ARTICLES = [
         "createdAt": "09/11/2026",
         "summary": "Bạn đang lo lắng về rò rỉ điện trong gia đình? Kỹ sư A Thành từ Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh chia sẻ bí quyết chọn Aptomat chống giật RCBO chuẩn kỹ thuật, giúp bảo vệ an toàn cho người thân và tài sản.",
         "image": "assets/images/bi-quyet-chon-aptomat-chong-giat-rcbo-an-toan-tuyet-doi-cho-.jpg?v=20261112_rcbo",
-        "content": "<h3>Tại sao RCBO là \"vệ sĩ\" không thể thiếu cho ngôi nhà hiện đại?</h3><p>Trong quá trình thi công điện cho hàng trăm biệt thự và nhà phố tại Bắc Ninh, tôi thường xuyên gặp tình trạng khách hàng chỉ dùng Aptomat thường (MCB). Điều này cực kỳ nguy hiểm. Aptomat chống giật RCBO là thiết bị thông minh kết hợp cả tính năng bảo vệ quá tải, ngắn mạch và chống rò dòng (chống giật), giúp ngắt điện ngay lập tức khi phát hiện dòng rò vượt ngưỡng an toàn (thường là 30mA).</p><h3>3 tiêu chí \"vàng\" để chọn RCBO chuẩn kỹ thuật</h3><ul><li><strong>Xác định cường độ dòng điện (Ampe):</strong> Tùy vào thiết bị đầu cuối như bình nóng lạnh, máy bơm hay tổng nguồn mà chọn loại 16A, 25A, 32A hay 40A. Tuyệt đối không chọn quá tải so với tiết diện dây dẫn.</li><li><strong>Độ nhạy của dòng rò:</strong> Đối với hộ gia đình, hãy ưu tiên loại RCBO có ngưỡng tác động 30mA. Đây là mức an toàn giúp bảo vệ con người trước các sự cố giật điện nguy hiểm.</li><li><strong>Thương hiệu uy tín:</strong> Tại Tổng Kho Duy Phong, chúng tôi khuyên dùng Panasonic hoặc các dòng cao cấp của Schneider. Đừng vì tiết kiệm vài trăm nghìn mà chọn hàng trôi nổi, không rõ nguồn gốc.</li></ul><h3>Lời khuyên từ Kỹ sư A Thành: Đừng tự lắp đặt nếu không có chuyên môn</h3><p>Việc lắp đặt RCBO đòi hỏi kỹ thuật đấu nối chính xác (đặc biệt là dây trung tính). Nhiều gia đình tự lắp dẫn đến tình trạng thiết bị nhảy liên tục hoặc không hoạt động khi có sự cố. Hãy nhớ: <strong>An toàn điện là số 1</strong>.</p><h3>Tại sao nên chọn mua tại Tổng Kho Thiết Bị Điện Duy Phong?</h3><p>Với kinh nghiệm cung cấp thiết bị cho các KCN lớn như Quế Võ, Yên Phong, chúng tôi cam kết:</p><ul><li>Hàng chính hãng 100%, nói không với hàng giả, hàng nhái.</li><li>Chiết khấu cực tốt cho công trình, biệt thự và nhà phố.</li><li>Hỗ trợ tư vấn kỹ thuật trực tiếp bởi Kỹ sư A Thành.</li></ul><p><strong>Bạn cần tư vấn giải pháp an toàn điện cho ngôi nhà?</strong> Hãy liên hệ ngay với chúng tôi để được khảo sát và báo giá tốt nhất thị trường.</p><p><strong>Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh</strong><br>Địa chỉ: 549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh<br>Hotline: 0904.511.227</p>"
+        "content": "<h3>Tại sao RCBO là \"vệ sĩ\" không thể thiếu cho ngôi nhà hiện đại?</h3><p>Trong quá trình thi công điện cho hàng trăm biệt thự và nhà phố tại Bắc Ninh, tôi thường xuyên gặp tình trạng khách hàng chỉ dùng Aptomat thường (MCB). Điều này cực kỳ nguy hiểm. Aptomat chống giật RCBO là thiết bị thông minh kết hợp cả tính năng bảo vệ quá tải, ngắn mạch và chống rò dòng (chống giật), giúp ngắt điện ngay lập tức khi phát hiện dòng rò vượt ngưỡng an toàn (thường là 30mA).</p><h3>3 tiêu chí \"vàng\" để chọn RCBO chuẩn kỹ thuật</h3><ul><li><strong>Xác định cường độ dòng điện (Ampe):</strong> Tùy vào thiết bị đầu cuối như bình nóng lạnh, máy bơm hay tổng nguồn mà chọn loại 16A, 25A, 32A hay 40A. Tuyệt đối không chọn quá tải so với tiết diện dây dẫn.</li><li><strong>Độ nhạy của dòng rò:</strong> Đối với hộ gia đình, hãy ưu tiên loại RCBO có ngưỡng tác động 30mA. Đây là mức an toàn giúp bảo vệ con người trước các sự cố giật điện nguy hiểm.</li><li><strong>Thương hiệu uy tín:</strong> Tại Tổng Kho Duy Phong, chúng tôi khuyên dùng Panasonic hoặc các dòng cao cấp của Schneider. Đừng vì tiết kiệm vài trăm nghìn mà chọn hàng trôi nổi, không rõ nguồn gốc.</li></ul><h3>Lời khuyên từ Kỹ sư A Thành: Đừng tự lắp đặt nếu không có chuyên môn</h3><p>Việc lắp đặt RCBO đòi hỏi kỹ thuật đấu nối chính xác (đặc biệt là dây trung tính). Nhiều gia đình tự lắp dẫn đến tình trạng thiết bị nhảy liên tục hoặc không hoạt động khi có sự cố. Hãy nhớ: <strong>An toàn điện là số 1</strong>.</p><h3>Tại sao nên chọn mua tại Tổng Kho Thiết Bị Điện Duy Phong?</h3><p>Với kinh nghiệm cung cấp thiết bị cho các KCN lớn như Quế Võ, Yên Phong, chúng tôi cam kết:</p><ul><li>Hàng chính hãng 100%, nói không với hàng giả, hàng nhái.</li><li>Chiết khấu cực tốt cho công trình, biệt thự và nhà phố.</li><li>Hỗ trợ tư vấn kỹ thuật trực tiếp bởi Kỹ sư A Thành.</li></ul><p><strong>Bạn cần tư vấn giải pháp an toàn điện cho ngôi nhà?</strong> Hãy liên hệ ngay với chúng tôi để được khảo sát và báo giá tốt nhất thị trường.</p><p><strong>Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh</strong><br>Địa chỉ: 549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh<br>Hotline: 0968.599.951</p>"
 },
 
     {
@@ -2626,7 +2626,7 @@ const ALL_SEO_ARTICLES = [
         "createdAt": "09/11/2026",
         "summary": "Bóc tách khối lượng mẫu: Dây cáp âm tường, ống luồn SP Sino, đế âm, tủ điện, ổ cắm công tắc và đèn LED âm trần. Hướng dẫn lấy chiết khấu kịch sàn tại kho Duy Phong.",
         "image": "assets/images/du-toan-vat-tu-dien-nha-pho.jpg",
-        "content": "\n            <h3>1. Tổng quan ngân sách vật tư điện cho nhà phố 80m² x 3.5 tầng</h3>\n            <p>Chi phí hoàn thiện vật tư điện cho một căn nhà phố tiêu chuẩn thường dao động từ <strong>35 triệu đến 65 triệu đồng</strong> tùy thuộc vào cấp độ thiết bị (phổ thông hay cao cấp viền kim loại). Bóc tách khối lượng chính xác giúp chủ nhà không bị dư thừa lãng phí hoặc mua nhầm giá lẻ đắt đỏ.</p>\n\n            <h3>2. Bóc tách danh mục vật tư cơ bản:</h3>\n            <ul>\n                <li><strong>Dây cáp điện (Trần Phú / Cadisun):</strong> Khoảng 12 - 18 cuộn các loại (1.5mm², 2.5mm², 4.0mm², 6.0mm²) và cáp nguồn tổng 2x10mm² hoặc 2x16mm². Chi phí ước tính: 18tr - 28tr.</li>\n                <li><strong>Ống luồn dây & phụ kiện âm tường:</strong> Ống luồn d16/d20 chống cháy, đế âm đơn/đôi Sino, hộp chia ngả, băng dính điện nano. Chi phí ước tính: 4tr - 6tr.</li>\n                <li><strong>Công tắc & Ổ cắm (Brenna / Panasonic):</strong> 35 - 50 bộ ổ cắm 3 chấu đa năng, 20 - 30 phím công tắc, mặt che điều hòa, bình nóng lạnh. Chi phí ước tính: 7tr - 15tr.</li>\n                <li><strong>Tủ điện & Aptomat đóng cắt:</strong> 1 tủ tổng tầng 1 + 3 tủ phân phối tầng, hệ thống RCBO chống giật. Chi phí: 4tr - 8tr.</li>\n                <li><strong>Đèn LED âm trần & Chiếu sáng:</strong> Đèn âm trần 7W/9W đổi 3 màu, đèn rọi ray trang trí, đèn ban công. Chi phí: 5tr - 12tr.</li>\n            </ul>\n\n            <h3>3. Mẹo nhận chiết khấu kịch sàn tại Cửa hàng Duy Phong</h3>\n            <p>Khi gom trọn gói toàn bộ vật tư từ phần thô đến phần hoàn thiện tại <strong>Tổng Kho Duy Phong (0904.511.227)</strong>, gia chủ sẽ được áp dụng mức giá chiết khấu dự án kịch sàn (giá ưu đãi theo khối lượng hàng hoá mua thực tế), hỗ trợ vận chuyển tận chân công trình tại Bắc Ninh.</p>\n        "
+        "content": "\n            <h3>1. Tổng quan ngân sách vật tư điện cho nhà phố 80m² x 3.5 tầng</h3>\n            <p>Chi phí hoàn thiện vật tư điện cho một căn nhà phố tiêu chuẩn thường dao động từ <strong>35 triệu đến 65 triệu đồng</strong> tùy thuộc vào cấp độ thiết bị (phổ thông hay cao cấp viền kim loại). Bóc tách khối lượng chính xác giúp chủ nhà không bị dư thừa lãng phí hoặc mua nhầm giá lẻ đắt đỏ.</p>\n\n            <h3>2. Bóc tách danh mục vật tư cơ bản:</h3>\n            <ul>\n                <li><strong>Dây cáp điện (Trần Phú / Cadisun):</strong> Khoảng 12 - 18 cuộn các loại (1.5mm², 2.5mm², 4.0mm², 6.0mm²) và cáp nguồn tổng 2x10mm² hoặc 2x16mm². Chi phí ước tính: 18tr - 28tr.</li>\n                <li><strong>Ống luồn dây & phụ kiện âm tường:</strong> Ống luồn d16/d20 chống cháy, đế âm đơn/đôi Sino, hộp chia ngả, băng dính điện nano. Chi phí ước tính: 4tr - 6tr.</li>\n                <li><strong>Công tắc & Ổ cắm (Brenna / Panasonic):</strong> 35 - 50 bộ ổ cắm 3 chấu đa năng, 20 - 30 phím công tắc, mặt che điều hòa, bình nóng lạnh. Chi phí ước tính: 7tr - 15tr.</li>\n                <li><strong>Tủ điện & Aptomat đóng cắt:</strong> 1 tủ tổng tầng 1 + 3 tủ phân phối tầng, hệ thống RCBO chống giật. Chi phí: 4tr - 8tr.</li>\n                <li><strong>Đèn LED âm trần & Chiếu sáng:</strong> Đèn âm trần 7W/9W đổi 3 màu, đèn rọi ray trang trí, đèn ban công. Chi phí: 5tr - 12tr.</li>\n            </ul>\n\n            <h3>3. Mẹo nhận chiết khấu kịch sàn tại Cửa hàng Duy Phong</h3>\n            <p>Khi gom trọn gói toàn bộ vật tư từ phần thô đến phần hoàn thiện tại <strong>Tổng Kho Duy Phong (0968.599.951)</strong>, gia chủ sẽ được áp dụng mức giá chiết khấu dự án kịch sàn (giá ưu đãi theo khối lượng hàng hoá mua thực tế), hỗ trợ vận chuyển tận chân công trình tại Bắc Ninh.</p>\n        "
     },
     {
         "id": "art-05",
@@ -2697,7 +2697,7 @@ function renderHomeArticles() {
                 <button type="button" class="btn btn-outline-gold" style="padding:6px 14px; font-size:0.82rem; font-weight:600;" onclick="event.stopPropagation(); openArticleModal('${art.id}')">
                     <i class="fas fa-book-reader"></i> Đọc Bài Viết
                 </button>
-                <a href="https://zalo.me/0904511227" target="_blank" class="btn btn-primary" style="padding:6px 12px; font-size:0.82rem;" onclick="event.stopPropagation()">
+                <a href="https://zalo.me/0968599951" target="_blank" class="btn btn-primary" style="padding:6px 12px; font-size:0.82rem;" onclick="event.stopPropagation()">
                     <i class="fab fa-whatsapp"></i> Hỏi A Thành
                 </a>
             </div>
@@ -2750,8 +2750,8 @@ window.openArticleModal = function(id) {
                     <div style="margin-top:28px; padding:18px; background:#281F19; border-radius:10px; border:1px dashed var(--border-gold); text-align:center;">
                         <h4 style="color:#FCD34D; font-size:1.1rem; margin-bottom:8px;"><i class="fas fa-phone-alt"></i> Cần Tư Vấn Kỹ Thuật & Báo Giá Công Trình?</h4>
                         <p style="font-size:0.88rem; color:#E8D5C4; margin-bottom:14px;">Liên hệ ngay với A Thành Duy Phong để nhận bóc tách khối lượng và bảng chiết khấu đại lý tốt nhất tại Bắc Ninh.</p>
-                        <a href="https://zalo.me/0904511227" target="_blank" class="btn btn-primary" style="padding:10px 24px; font-weight:700; font-size:0.95rem;">
-                            <i class="fab fa-whatsapp"></i> Hotline / Zalo: 0904.511.227 - 0968.599.951
+                        <a href="https://zalo.me/0968599951" target="_blank" class="btn btn-primary" style="padding:10px 24px; font-weight:700; font-size:0.95rem;">
+                            <i class="fab fa-whatsapp"></i> Hotline / Zalo: 0968.599.951
                         </a>
                     </div>
                 </div>

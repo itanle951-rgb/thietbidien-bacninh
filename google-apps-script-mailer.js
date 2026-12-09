@@ -101,7 +101,7 @@ function doPost(e) {
         '</div>' +
         '<div style="background: #0B0F17; padding: 14px 24px; text-align: center; border-top: 1px solid rgba(212,175,55,0.2); font-size: 12px; color: #64748B;">' +
           'Thiết Bị Điện Cao Cấp Duy Phong (Mã KH: A Thành BN)<br>' +
-          '549 Ngô Gia Tự, Phường Ninh Xá, TP. Bắc Ninh | Hotline: 0904.511.227' +
+          '549 Ngô Gia Tự, Phường Ninh Xá, TP. Bắc Ninh | Hotline: 0968.599.951' +
         '</div>' +
       '</div></body></html>';
 
@@ -130,13 +130,13 @@ function testGuiMail() {
           code: "BG-TEST-01",
           createdAt: "07/11/2026, 22:50:00",
           customerName: "Anh Minh (Chủ nhà Bắc Ninh)",
-          customerPhone: "0904.511.227",
+          customerPhone: "0968.599.951",
           customerTypeLabel: "Chủ nhà đang xây mới",
           projectAddress: "549 Ngô Gia Tự, TP. Bắc Ninh",
           notes: "Test gửi mail tự động từ Google Apps Script",
           items: [
             { name: "Dây Điện Đơn Mềm Trần Phú 2.5mm", variant: "Cuộn 100m", qty: 6, unit: "Cuộn", price: 685000 },
-            { name: "Bộ Công Tắc & Ổ Cắm BRETINA", variant: "Mặt Vàng Champagne", qty: 35, unit: "Bộ", price: 145000 }
+            { name: "Bộ Công Tắc & Ổ Cắm BRENNA", variant: "Mặt Vàng Champagne", qty: 35, unit: "Bộ", price: 145000 }
           ],
           summary: { totalItems: 2, subtotalListed: 9185000, estimatedDiscount: 1500000, finalEstimated: 7685000 }
         }

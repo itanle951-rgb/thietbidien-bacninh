@@ -5,7 +5,7 @@
   "hotlines": ["0968.599.951"],
   "author": "Kỹ sư A Thành",
   "official_brands": [
-    "Brenna",
+    "Brena",
     "Vanni",
     "Goneo",
     "Trần Phú",
@@ -19,8 +19,8 @@
     "Nanoco"
   ],
   "forbidden_spellings": {
-    "Bretina": "Brenna",
-    "Brentina": "Brenna"
+    "Bretina": "Brena",
+    "Brentina": "Brena"
   },
   "pricing_policy": {
     "public_discount_allowed": false,

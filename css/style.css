@@ -843,8 +843,8 @@ button, input, select, textarea {
 
 .brenna-color-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
 }
 
 .brenna-color-card {
@@ -853,9 +853,9 @@ button, input, select, textarea {
     border-radius: var(--radius-sm);
     overflow: hidden;
     display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 10px;
+    flex-direction: column;
+    gap: 8px;
+    padding: 9px;
     cursor: pointer;
     transition: var(--transition);
 }
@@ -867,8 +867,8 @@ button, input, select, textarea {
 }
 
 .brenna-color-img {
-    width: 88px;
-    height: 74px;
+    width: 100%;
+    height: 112px;
     border-radius: 6px;
     overflow: hidden;
     flex-shrink: 0;
@@ -921,9 +921,23 @@ button, input, select, textarea {
     gap: 5px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
+    .brenna-color-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
     .brenna-color-grid {
         grid-template-columns: 1fr;
+    }
+    .brenna-color-card {
+        flex-direction: row;
+        align-items: center;
+    }
+    .brenna-color-img {
+        width: 96px;
+        height: 76px;
     }
 }
 

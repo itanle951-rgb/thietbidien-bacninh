@@ -1,6 +1,6 @@
 /**
  * Danh mục sản phẩm Thiết Bị Điện Cao Cấp Duy Phong - A Thành BN
- * Tổng số: 1646 sản phẩm (Cập nhật bảng giá Brenna 10/12/2026)
+ * Tổng số: 1648 sản phẩm (Cập nhật bảng giá Brenna 10/12/2026)
  */
 window.ALL_PRODUCTS_DATA = [
   {
@@ -30856,6 +30856,48 @@ window.ALL_PRODUCTS_DATA = [
     "inStock": true,
     "variants": [
       "Màu Trắng (95.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-mat-van-vang",
+    "sku": "BRN-VAN-VANG",
+    "name": "Mặt Viền Vàng Họa Tiết Vân Dệt BRENNA (Hạt Vàng Đồng Bộ)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 32000,
+    "catalogPrice": 32000,
+    "spec": "Mặt vân dệt Vàng Viền Gương (1/2/3 lỗ & Mặt át)",
+    "image": "assets/images/products/mat-brenna-van-vang.jpg",
+    "desc": "Mặt công tắc ổ cắm BRENNA họa tiết vân dệt vàng sang trọng, viền mạ vàng gương kết hợp hạt công tắc ổ cắm màu vàng đồng bộ.",
+    "inStock": true,
+    "variants": [
+      "Mặt 1 lỗ Vân Vàng",
+      "Mặt 2 lỗ Vân Vàng",
+      "Mặt 3 lỗ Vân Vàng",
+      "Mặt át khối Vân Vàng"
+    ]
+  },
+  {
+    "id": "brenna-mat-nhom-xuoc-dong",
+    "sku": "BRN-XUOC-DONG",
+    "name": "Mặt Nhôm Xước Ánh Đồng BRENNA (Hạt Vàng Đồng Bộ)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 32000,
+    "catalogPrice": 32000,
+    "spec": "Mặt nhôm xước Ánh Đồng (1/2/3 lỗ & Mặt át)",
+    "image": "assets/images/products/mat-brenna-nhom-xuoc-dong.jpg",
+    "desc": "Mặt công tắc ổ cắm BRENNA bề mặt nhôm xước ánh đồng cao cấp, chống xước, kết hợp hạt màu vàng champagne tinh tế.",
+    "inStock": true,
+    "variants": [
+      "Mặt 1 lỗ Nhôm Xước Đồng",
+      "Mặt 2 lỗ Nhôm Xước Đồng",
+      "Mặt 3 lỗ Nhôm Xước Đồng",
+      "Mặt át khối Nhôm Xước Đồng"
     ]
   }
 ];

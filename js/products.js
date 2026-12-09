@@ -1,6 +1,6 @@
 /**
  * Danh mục sản phẩm Thiết Bị Điện Cao Cấp Duy Phong - A Thành BN
- * Tổng số: 1629 sản phẩm (Cập nhật bảng giá 13/11/2026)
+ * Tổng số: 1646 sản phẩm (Cập nhật bảng giá Brenna 10/12/2026)
  */
 window.ALL_PRODUCTS_DATA = [
   {
@@ -30541,6 +30541,321 @@ window.ALL_PRODUCTS_DATA = [
     "inStock": true,
     "variants": [
       "Mã RM55 (Bộ)"
+    ]
+  },
+  {
+    "id": "brenna-mat-kinh-trang",
+    "sku": "BRN-KINH-TRANG",
+    "name": "Mặt Kính Cường Lực BRENNA – Màu Trắng Ngọc (1/2/3 Lỗ & Mặt Át)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 23500,
+    "catalogPrice": 23500,
+    "spec": "Mặt kính Trắng Ngọc (1 lỗ / 2 lỗ / 3 lỗ / Mặt át)",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Mặt công tắc ổ cắm kính cường lực BRENNA màu Trắng Ngọc sang trọng, chống xước, dễ lau chùi, lắp vừa các hạt công tắc/ổ cắm Brenna.",
+    "inStock": true,
+    "variants": [
+      "Mặt 1 lỗ Trắng Ngọc",
+      "Mặt 2 lỗ Trắng Ngọc",
+      "Mặt 3 lỗ Trắng Ngọc",
+      "Mặt át khối Trắng Ngọc"
+    ]
+  },
+  {
+    "id": "brenna-mat-kinh-vang",
+    "sku": "BRN-KINH-VANG",
+    "name": "Mặt Kính Cường Lực BRENNA – Màu Vàng Champagne (1/2/3 Lỗ & Mặt Át)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 28000,
+    "catalogPrice": 28000,
+    "spec": "Mặt kính Vàng Champagne (1 lỗ / 2 lỗ / 3 lỗ / Mặt át)",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
+    "desc": "Mặt công tắc ổ cắm kính cường lực BRENNA màu Vàng Champagne ánh kim cao cấp, viền sắc nét, tôn nội thất nhà phố & biệt thự.",
+    "inStock": true,
+    "variants": [
+      "Mặt 1 lỗ Vàng Champagne",
+      "Mặt 2 lỗ Vàng Champagne",
+      "Mặt 3 lỗ Vàng Champagne",
+      "Mặt át khối Vàng Champagne"
+    ]
+  },
+  {
+    "id": "brenna-mat-kinh-xam",
+    "sku": "BRN-KINH-XAM",
+    "name": "Mặt Kính Cường Lực BRENNA – Màu Xám Titan (1/2/3 Lỗ & Mặt Át)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 28000,
+    "catalogPrice": 28000,
+    "spec": "Mặt kính Xám Titan (1 lỗ / 2 lỗ / 3 lỗ / Mặt át)",
+    "image": "assets/images/products/mat-brenna-kinh-xam.jpg",
+    "desc": "Mặt công tắc ổ cắm kính cường lực BRENNA màu Xám Titan hiện đại, chống bám vân tay, phù hợp phong cách nội thất tối giản & luxury.",
+    "inStock": true,
+    "variants": [
+      "Mặt 1 lỗ Xám Titan",
+      "Mặt 2 lỗ Xám Titan",
+      "Mặt 3 lỗ Xám Titan",
+      "Mặt át khối Xám Titan"
+    ]
+  },
+  {
+    "id": "brenna-m1-trang",
+    "sku": "BRN-M1",
+    "name": "Mặt 1 Lỗ BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 23500,
+    "catalogPrice": 23500,
+    "spec": "Mặt 1 lỗ – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Mặt 1 lỗ BRENNA màu trắng chính hãng, nhựa/kính bền đẹp, giá niêm yết 23.500 đ.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (23.500 đ)"
+    ]
+  },
+  {
+    "id": "brenna-m2-trang",
+    "sku": "BRN-M2",
+    "name": "Mặt 2 Lỗ BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 23500,
+    "catalogPrice": 23500,
+    "spec": "Mặt 2 lỗ – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Mặt 2 lỗ BRENNA màu trắng chính hãng, dùng lắp 2 hạt công tắc hoặc 1 công tắc + 1 ổ cắm.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (23.500 đ)"
+    ]
+  },
+  {
+    "id": "brenna-m3-trang",
+    "sku": "BRN-M3",
+    "name": "Mặt 3 Lỗ BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 23500,
+    "catalogPrice": 23500,
+    "spec": "Mặt 3 lỗ – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Mặt 3 lỗ BRENNA màu trắng chính hãng, lắp tối đa 3 hạt thiết bị trên 1 đế âm.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (23.500 đ)"
+    ]
+  },
+  {
+    "id": "brenna-mat-at-trang",
+    "sku": "BRN-MAT",
+    "name": "Mặt Át Khối BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 23500,
+    "catalogPrice": 23500,
+    "spec": "Mặt át khối – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Mặt át khối BRENNA màu trắng chuyên dùng lắp aptomat điều hòa, bình nóng lạnh âm tường.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (23.500 đ)"
+    ]
+  },
+  {
+    "id": "brenna-ct-1c",
+    "sku": "BRN-CT1",
+    "name": "Hạt Công Tắc 1 Chiều BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 22600,
+    "catalogPrice": 22600,
+    "spec": "Hạt công tắc 1 chiều – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt công tắc 1 chiều BRENNA màu trắng, tiếp điểm đồng bền bỉ, bấm êm tay.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (22.600 đ)"
+    ]
+  },
+  {
+    "id": "brenna-ct-2c",
+    "sku": "BRN-CT2",
+    "name": "Hạt Công Tắc 2 Chiều BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 28000,
+    "catalogPrice": 28000,
+    "spec": "Hạt công tắc 2 chiều – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt công tắc 2 chiều BRENNA màu trắng, chuyên dùng mạch đảo chiều cầu thang & phòng ngủ.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (28.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-den-bao-do",
+    "sku": "BRN-DB",
+    "name": "Hạt Đèn Báo Đỏ BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 26200,
+    "catalogPrice": 26200,
+    "spec": "Hạt đèn báo đỏ – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt đèn báo đỏ BRENNA màu trắng báo trạng thái nguồn điện cho bình nóng lạnh, máy bơm, tủ điện.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (26.200 đ)"
+    ]
+  },
+  {
+    "id": "brenna-oc-2c",
+    "sku": "BRN-OC2",
+    "name": "Hạt Ổ Cắm Đơn 2 Chấu BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 25750,
+    "catalogPrice": 25750,
+    "spec": "Hạt ổ cắm đơn 2 chấu – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt ổ cắm đơn 2 chấu BRENNA màu trắng, lá đồng đàn hồi cao, giữ phích cắm chắc chắn.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (25.750 đ)"
+    ]
+  },
+  {
+    "id": "brenna-ct-doi-kep",
+    "sku": "BRN-CTK",
+    "name": "Hạt Công Tắc Đôi Kép BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 58000,
+    "catalogPrice": 58000,
+    "spec": "Hạt công tắc đôi kép – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt công tắc đôi kép BRENNA màu trắng, điều khiển 2 lộ đèn độc lập trên cùng 1 kích thước hạt.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (58.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-ct-3c",
+    "sku": "BRN-CT3",
+    "name": "Hạt Công Tắc 3 Chiều – Trung Gian BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 145000,
+    "catalogPrice": 145000,
+    "spec": "Hạt công tắc 3 chiều trung gian – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt công tắc 3 chiều trung gian BRENNA màu trắng, dùng cho hệ thống điều khiển đèn từ 3 vị trí trở lên.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (145.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-ct-20a",
+    "sku": "BRN-CT20A",
+    "name": "Hạt Công Tắc 20A – Bình Nóng Lạnh BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 95000,
+    "catalogPrice": 95000,
+    "spec": "Hạt công tắc 20A bình nóng – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt công tắc 20A chịu tải cao BRENNA màu trắng, chuyên dụng đóng cắt bình nóng lạnh và thiết bị công suất lớn.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (95.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-hat-mang",
+    "sku": "BRN-LAN",
+    "name": "Hạt Mạng Internet BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 95000,
+    "catalogPrice": 95000,
+    "spec": "Hạt mạng internet RJ45 – Màu Trắng",
+    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "desc": "Hạt mạng internet RJ45 BRENNA màu trắng, truyền dẫn tín hiệu mạng LAN ổn định, chuẩn âm tường.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (95.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-oc-3c",
+    "sku": "BRN-OC3",
+    "name": "Hạt Ổ Cắm Đơn 3 Chấu Đa Năng BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 31000,
+    "catalogPrice": 31000,
+    "spec": "Hạt ổ cắm đơn 3 chấu đa năng – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Hạt ổ cắm đơn 3 chấu đa năng BRENNA màu trắng, cắm được phích 2 chấu tròn/dẹt và 3 chấu có tiếp địa.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (31.000 đ)"
+    ]
+  },
+  {
+    "id": "brenna-chiet-ap",
+    "sku": "BRN-CA",
+    "name": "Chiết Áp Quạt Trần BRENNA (Màu Trắng)",
+    "brand": "Brenna",
+    "category": "cong-tac-o-cam",
+    "categoryName": "Ổ Cắm & Công Tắc",
+    "unit": "Cái",
+    "price": 95000,
+    "catalogPrice": 95000,
+    "spec": "Chiết áp điều tốc quạt trần – Màu Trắng",
+    "image": "assets/images/products/mat-brenna-kinh-trang.jpg",
+    "desc": "Chiết áp quạt trần BRENNA màu trắng điều chỉnh tốc độ quạt mượt mà, hoạt động êm ái không ù.",
+    "inStock": true,
+    "variants": [
+      "Màu Trắng (95.000 đ)"
     ]
   }
 ];

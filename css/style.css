@@ -806,6 +806,127 @@ button, input, select, textarea {
 /* ==========================================================================
    5. PRODUCT CATALOG & BULK ORDER SELECTOR
    ========================================================================== */
+.brenna-showcase {
+    background: linear-gradient(145deg, #1C1612 0%, #261D17 100%);
+    border: 1.5px solid var(--border-gold);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    margin-bottom: 18px;
+}
+
+.brenna-showcase-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.brenna-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--primary-light);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.brenna-showcase-head h3 {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 3px 0 0;
+}
+
+.brenna-color-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.brenna-color-card {
+    background: #140E0A;
+    border: 1px solid rgba(224, 159, 62, 0.25);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.brenna-color-card:hover {
+    border-color: var(--primary-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.brenna-color-img {
+    width: 88px;
+    height: 74px;
+    border-radius: 6px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #fff;
+}
+
+.brenna-color-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.brenna-color-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.brenna-color-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 4px;
+}
+
+.brenna-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.brenna-color-sub {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    line-height: 1.35;
+    margin-bottom: 6px;
+}
+
+.brenna-color-cta {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--primary-light);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+@media (max-width: 900px) {
+    .brenna-color-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 .catalog-toolbar {
     background: var(--bg-card);
     border: 1px solid var(--border-gold);

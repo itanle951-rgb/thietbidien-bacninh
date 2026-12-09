@@ -7,7 +7,7 @@
  */
 
 const STORAGE_KEYS = {
-    PRODUCTS: 'duyphong_athanhbn_products_v20261118_brenna',
+    PRODUCTS: 'duyphong_athanhbn_products_v20261210_brenna22',
     CART_BOQ: 'duyphong_athanhbn_boq_v1',
     QUOTES:   'duyphong_athanhbn_quotes_v1'
 };
@@ -947,6 +947,22 @@ function syncBrandFilterUI() {
         btn.classList.toggle('active', b.toLowerCase() === (state.activeBrand || 'all').toLowerCase());
     });
 }
+
+window.selectBrennaColor = function(colorQuery) {
+    state.activeBrand = 'Brenna';
+    state.activeCategory = 'all';
+    state.searchQuery = colorQuery || '';
+    state.currentPage = 1;
+    const searchInput = document.getElementById('globalSearchInput');
+    if (searchInput) searchInput.value = state.searchQuery;
+    const searchClearBtn = document.getElementById('searchClearBtn');
+    if (searchClearBtn) searchClearBtn.hidden = !state.searchQuery;
+    document.querySelectorAll('.cat-tab').forEach((b, i) => b.classList.toggle('active', i === 0));
+    syncBrandFilterUI();
+    renderCatalog();
+    const toolbarEl = document.querySelector('#catalog-section .catalog-toolbar');
+    if (toolbarEl) toolbarEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+};
 
 window.setBrandFilter = function(brandName) {
     state.activeBrand = brandName || 'all';

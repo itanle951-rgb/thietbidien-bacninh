@@ -2581,90 +2581,7 @@ async function trackVisitorTraffic(pageName = 'Trang Chủ Báo Giá Vật Tư')
 // ============================================================================
 // CẨM NANG & KỸ THUẬT ĐIỆN BẮC NINH (6 BÀI VIẾT CHUẨN SEO)
 // ============================================================================
-const ALL_SEO_ARTICLES = [
-        {
-        "id": "art-1794246697",
-        "title": "Kinh Nghiệm Chọn Dây Cáp Điện Cadisun Chính Hãng Cho Thầu Thợ Bắc Ninh",
-        "category": "Kỹ Thuật Điện",
-        "author": "A Thành BN",
-        "createdAt": "10/11/2026",
-        "summary": "Bạn đang tìm nguồn dây cáp điện Cadisun chính hãng với chiết khấu cao nhất tại Bắc Ninh? Kỹ sư A Thành chia sẻ kinh nghiệm thực chiến giúp nhà thầu phân biệt hàng thật và tối ưu chi phí cho công trình KCN.",
-        "image": "assets/images/kinh-nghiem-chon-day-cap-dien-cadisun-chinh-hang-cho-thau-th.jpg?v=20261112_cadi",
-        "content": "<h3>Tại sao dây cáp điện Cadisun là lựa chọn số 1 cho công trình tại Bắc Ninh?</h3><p>Với đặc thù khí hậu miền Bắc và nhu cầu khắt khe tại các KCN Quế Võ, Yên Phong, Cadisun khẳng định vị thế nhờ lõi đồng tinh khiết 99.99% và vỏ bọc PVC chống cháy đạt chuẩn. Tuy nhiên, thị trường hiện nay xuất hiện nhiều hàng giả, hàng nhái kém chất lượng gây nguy cơ cháy nổ cao.</p><h3>Kỹ sư A Thành chia sẻ 3 mẹo phân biệt Cadisun chính hãng</h3><ul><li><strong>Kiểm tra bề mặt vỏ:</strong> Dây Cadisun chính hãng có vỏ bọc mịn, in sắc nét thông số kỹ thuật, tên thương hiệu, mã sản phẩm và năm sản xuất. Hàng nhái thường in mờ, nét chữ nhòe, vỏ nhựa giòn dễ nứt.</li><li><strong>Kiểm tra lõi đồng:</strong> Lõi đồng của Cadisun có màu vàng sáng đặc trưng, độ dẻo cao. Nếu lõi có màu xỉn, cứng hoặc dễ gãy, đó là dấu hiệu của đồng tái chế.</li><li><strong>Kiểm tra tem nhãn và QR Code:</strong> Mọi cuộn dây Cadisun tại Tổng kho Duy Phong đều có tem chống hàng giả tích hợp mã QR, cho phép quét kiểm tra nguồn gốc xuất xứ nhanh chóng.</li></ul><h3>Lời khuyên từ chuyên gia cho nhà thầu công trình</h3><p>Đừng chỉ nhìn vào giá rẻ. Đối với các công trình biệt thự hay nhà xưởng công nghiệp, việc chọn sai dây dẫn không chỉ làm giảm hiệu suất thiết bị mà còn gây ra những rủi ro cháy nổ tiềm tàng. Tại <strong>Tổng kho Thiết bị điện Duy Phong</strong>, chúng tôi cam kết giá ưu đãi theo số lượng hàng hoá mua cho các đơn hàng dự án, đi kèm chứng chỉ CO/CQ đầy đủ.</p><h3>Tại sao nên chọn Tổng kho Duy Phong - 549 Ngô Gia Tự?</h3><p>Chúng tôi không chỉ bán dây điện, chúng tôi mang đến giải pháp an toàn điện cho công trình của bạn. Với vị trí đắc địa tại trung tâm TP. Bắc Ninh, chúng tôi đảm bảo tiến độ giao hàng nhanh chóng đến chân công trình, hỗ trợ kỹ thuật 24/7 từ đội ngũ kỹ sư lành nghề.</p><p><strong>Liên hệ ngay Hotline: 0968.599.951 để nhận bảng giá chiết khấu ưu đãi nhất thị trường Bắc Ninh hôm nay!</strong></p>"
-},
-
-        {
-        "id": "art-1794239639",
-        "title": "Bí quyết chọn Aptomat chống giật RCBO: An toàn tuyệt đối cho gia đình bạn",
-        "category": "Kỹ Thuật Điện",
-        "author": "A Thành BN",
-        "createdAt": "09/11/2026",
-        "summary": "Bạn đang lo lắng về rò rỉ điện trong gia đình? Kỹ sư A Thành từ Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh chia sẻ bí quyết chọn Aptomat chống giật RCBO chuẩn kỹ thuật, giúp bảo vệ an toàn cho người thân và tài sản.",
-        "image": "assets/images/bi-quyet-chon-aptomat-chong-giat-rcbo-an-toan-tuyet-doi-cho-.jpg?v=20261112_rcbo",
-        "content": "<h3>Tại sao RCBO là \"vệ sĩ\" không thể thiếu cho ngôi nhà hiện đại?</h3><p>Trong quá trình thi công điện cho hàng trăm biệt thự và nhà phố tại Bắc Ninh, tôi thường xuyên gặp tình trạng khách hàng chỉ dùng Aptomat thường (MCB). Điều này cực kỳ nguy hiểm. Aptomat chống giật RCBO là thiết bị thông minh kết hợp cả tính năng bảo vệ quá tải, ngắn mạch và chống rò dòng (chống giật), giúp ngắt điện ngay lập tức khi phát hiện dòng rò vượt ngưỡng an toàn (thường là 30mA).</p><h3>3 tiêu chí \"vàng\" để chọn RCBO chuẩn kỹ thuật</h3><ul><li><strong>Xác định cường độ dòng điện (Ampe):</strong> Tùy vào thiết bị đầu cuối như bình nóng lạnh, máy bơm hay tổng nguồn mà chọn loại 16A, 25A, 32A hay 40A. Tuyệt đối không chọn quá tải so với tiết diện dây dẫn.</li><li><strong>Độ nhạy của dòng rò:</strong> Đối với hộ gia đình, hãy ưu tiên loại RCBO có ngưỡng tác động 30mA. Đây là mức an toàn giúp bảo vệ con người trước các sự cố giật điện nguy hiểm.</li><li><strong>Thương hiệu uy tín:</strong> Tại Tổng Kho Duy Phong, chúng tôi khuyên dùng Panasonic hoặc các dòng cao cấp của Schneider. Đừng vì tiết kiệm vài trăm nghìn mà chọn hàng trôi nổi, không rõ nguồn gốc.</li></ul><h3>Lời khuyên từ Kỹ sư A Thành: Đừng tự lắp đặt nếu không có chuyên môn</h3><p>Việc lắp đặt RCBO đòi hỏi kỹ thuật đấu nối chính xác (đặc biệt là dây trung tính). Nhiều gia đình tự lắp dẫn đến tình trạng thiết bị nhảy liên tục hoặc không hoạt động khi có sự cố. Hãy nhớ: <strong>An toàn điện là số 1</strong>.</p><h3>Tại sao nên chọn mua tại Tổng Kho Thiết Bị Điện Duy Phong?</h3><p>Với kinh nghiệm cung cấp thiết bị cho các KCN lớn như Quế Võ, Yên Phong, chúng tôi cam kết:</p><ul><li>Hàng chính hãng 100%, nói không với hàng giả, hàng nhái.</li><li>Chiết khấu cực tốt cho công trình, biệt thự và nhà phố.</li><li>Hỗ trợ tư vấn kỹ thuật trực tiếp bởi Kỹ sư A Thành.</li></ul><p><strong>Bạn cần tư vấn giải pháp an toàn điện cho ngôi nhà?</strong> Hãy liên hệ ngay với chúng tôi để được khảo sát và báo giá tốt nhất thị trường.</p><p><strong>Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh</strong><br>Địa chỉ: 549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh<br>Hotline: 0968.599.951</p>"
-},
-
-    {
-        "id": "art-01",
-        "title": "Kinh nghiệm tính tiết diện dây điện cho nhà phố 3 tầng tại Bắc Ninh",
-        "category": "Kinh Nghiệm Xây Nhà",
-        "author": "A Thành BN",
-        "createdAt": "07/11/2026",
-        "summary": "Hướng dẫn chi tiết chọn đúng dây trục tổng 6.0mm²-10.0mm², dây ổ cắm 2.5mm² và dây chiếu sáng 1.5mm² chống quá tải, đảm bảo an toàn tuyệt đối khi chôn âm tường.",
-        "image": "assets/images/thi-cong-dien-am-tuong-nha-pho.jpg",
-        "content": "\n            <h3>1. Tầm quan trọng của việc chọn đúng tiết diện dây điện âm tường</h3>\n            <p>Khi xây nhà phố 3 tầng hoặc biệt thự, hệ thống dây điện âm tường là hạng mục được chôn cố định vào bê tông và tường gạch. Một khi đã hoàn thiện trát vữa và sơn bả, việc đục tường thay dây là vô cùng tốn kém và phá hỏng kết cấu ngôi nhà. Do đó, tính toán đúng tải trọng dây ngay từ đầu là bước sống còn.</p>\n            \n            <h3>2. Bảng phân bổ tiết diện dây điện chuẩn cho từng khu vực:</h3>\n            <ul>\n                <li><strong>Trục chính cấp nguồn từ công tơ vào tủ tổng:</strong> Sử dụng cáp đồng đôi <strong>Cu/PVC 2x10mm²</strong> hoặc <strong>2x16mm²</strong> (như Cadisun, Trần Phú hoặc Cadivi) để chịu tải toàn bộ các thiết bị công suất lớn.</li>\n                <li><strong>Trục cấp nguồn đứng lên từng tầng:</strong> Sử dụng dây đơn mềm hoặc cứng <strong>6.0mm²</strong> cấp cho tủ điện phân phối tầng.</li>\n                <li><strong>Đường dây cấp cho các ổ cắm thông thường:</strong> Bắt buộc dùng dây <strong>2.5mm²</strong> (chịu tải tối đa khoảng 4.5kW - 5kW).</li>\n                <li><strong>Đường dây cấp cho bóng đèn và quạt:</strong> Sử dụng dây <strong>1.5mm²</strong> là tối ưu và tiết kiệm chi phí.</li>\n                <li><strong>Đường cấp riêng biệt cho thiết bị nặng:</strong> Bếp từ (dây 4.0mm² hoặc 6.0mm²), Điều hòa 18.000BTU - 24.000BTU (dây 4.0mm²), Bình nóng lạnh 30L (dây 2.5mm² - 4.0mm² riêng kèm Aptomat RCBO chống giật).</li>\n            </ul>\n\n            <h3>3. Lời khuyên từ Tổng Kho Duy Phong (549 Ngô Gia Tự)</h3>\n            <p>Tuyệt đối không dùng dây thiếu tiết diện hoặc dây nhôm mạ đồng trôi nổi giá rẻ. Tại Duy Phong, 100% dây Trần Phú, Cadisun, Cadivi đều là đồng nguyên chất 99.99%, vỏ bọc nhựa PVC nguyên sinh chống cháy lan, đầy đủ tem cào QR code xác thực chính hãng.</p>\n        "
-    },
-    {
-        "id": "art-02",
-        "title": "So sánh các dòng công tắc ổ cắm cao cấp: Brena, Vanni, Panasonic và Schneider",
-        "category": "Thiết Bị Cao Cấp",
-        "author": "A Thành BN",
-        "createdAt": "08/11/2026",
-        "summary": "Đánh giá thực tế về tiếp điểm hợp kim bạc đồng, viền kim loại Champagne / Xám Titan, độ nhạy phím bấm và độ bền 40.000 lần bật tắt cho biệt thự và nhà phố hiện đại.",
-        "image": "assets/images/products/cong-tac-brenna-vang.jpg",
-        "content": "\n            <h3>1. Xu hướng thiết bị điện cao cấp cho công trình hiện đại 2026</h3>\n            <p>Thời đại ngày nay, công tắc và ổ cắm không chỉ đơn thuần là phụ kiện dẫn điện mà còn là điểm nhấn nội thất thể hiện gu thẩm mỹ sang trọng của chủ nhà. Các dòng viền kim loại phay xước cao cấp đang dần thay thế hoàn toàn các loại mặt nhựa thông thường.</p>\n\n            <h3>2. Đánh giá chi tiết 4 thương hiệu hàng đầu:</h3>\n            <ul>\n                <li><strong>Brena (Viền hợp kim nhôm xước - Mặt Vàng Champagne & Xám Titan):</strong> Đang là dòng bán chạy số 1 tại Bắc Ninh cho các công trình nhà phố liền kề và biệt thự. Cảm giác bấm êm ái, tiếp điểm hợp kim bạc chịu tải 16A chống tóe lửa, lá đồng đàn hồi cao cắm rút 10.000 lần không lỏng.</li>\n                <li><strong>Vanni:</strong> Thiết kế mặt vuông phẳng tinh giản, góc cạnh vuông vắn mang phong cách kiến trúc Châu Âu tối giản, độ hoàn thiện tinh xảo.</li>\n                <li><strong>Panasonic (Dòng Wide & Halumie):</strong> Thương hiệu quốc dân bền bỉ, dễ mua dễ thay thế, độ tin cậy đã được kiểm chứng qua hàng chục năm.</li>\n                <li><strong>Schneider (AvatarOn / Zencelo):</strong> Đỉnh cao công nghệ bấm phẳng hoàn toàn, cơ chế phím nảy phẳng ấn tượng, giá thành thuộc phân khúc cao cấp.</li>\n            </ul>\n\n            <h3>3. Trải nghiệm trực tiếp tại Showroom Duy Phong</h3>\n            <p>Mời quý khách và các bác thợ điện ghé qua số <strong>549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh</strong> để trực tiếp cầm trên tay, bấm thử các mẫu công tắc thực tế trên bảng demo và nhận bảng báo giá chiết khấu đại lý tốt nhất.</p>\n        "
-    },
-    {
-        "id": "art-03",
-        "title": "Sơ đồ lắp tủ điện gia đình an toàn: Cách chọn Aptomat MCB, RCBO chống giật và chống sét",
-        "category": "An Toàn Điện Dân Dụng",
-        "author": "A Thành BN",
-        "createdAt": "09/11/2026",
-        "summary": "Bí quyết phân tầng bảo vệ tủ điện tổng: Aptomat chống dòng rò RCBO 30mA cho bình nóng lạnh, khu ẩm ướt và MCB tép độc lập từng phòng chống chập cháy lan.",
-        "image": "assets/images/tu-dien-chong-giat-gia-dinh.jpg",
-        "content": "\n            <h3>1. Vì sao mỗi tầng phải có tủ điện riêng biệt?</h3>\n            <p>Nhiều gia đình tiết kiệm chi phí chỉ lắp 1 tủ điện tổng ở tầng 1. Khi xảy ra sự cố chập điện ở tầng 3, cả nhà sẽ bị mất điện toàn bộ và người nhà phải lần mò trong bóng tối xuống tầng 1 để gạt át. Bố trí tủ điện âm tường theo từng tầng giúp cô lập sự cố, kiểm tra dễ dàng và tuyệt đối an toàn cho trẻ nhỏ.</p>\n\n            <h3>2. Phân biệt MCB, RCCB và RCBO:</h3>\n            <ul>\n                <li><strong>MCB (Aptomat tép):</strong> Chỉ có chức năng bảo vệ quá tải và ngắn mạch (chập mạch). Không có khả năng chống điện giật khi người chạm vào dây nóng.</li>\n                <li><strong>RCCB (Chống dòng rò thuần túy):</strong> Phát hiện dòng rò rỉ ra vỏ thiết bị hoặc người chạm vào điện để ngắt ngay trong 0.03 giây, nhưng không có chức năng chống ngắn mạch (phải dùng kèm MCB).</li>\n                <li><strong>RCBO (Thiết bị tích hợp 2 trong 1 hoàn hảo):</strong> Vừa chống quá tải ngắn mạch, vừa chống dòng rò chống giật (độ nhạy 30mA). Đây là dòng sản phẩm khuyến nghị hàng đầu cho phòng tắm, bình nóng lạnh và bếp từ.</li>\n            </ul>\n\n            <h3>3. Khuyến nghị cấu hình tủ điện gia đình chuẩn:</h3>\n            <p>Tủ điện âm tường Sino hoặc Schneider 12 - 16 module: 1 Aptomat khối tổng 2P 50A/63A, nhánh điều hòa 20A, nhánh bình nóng lạnh dùng riêng RCBO 2P 20A 30mA, nhánh chiếu sáng 10A, nhánh ổ cắm 16A/20A.</p>\n        "
-    },
-    {
-        "id": "art-04",
-        "title": "Bảng dự toán trọn gói vật tư điện cho nhà phố 3 - 4 tầng 2026: Báo giá ưu đãi & mẹo tối ưu chi phí",
-        "category": "Báo Giá Công Trình",
-        "author": "A Thành BN",
-        "createdAt": "09/11/2026",
-        "summary": "Bóc tách khối lượng mẫu: Dây cáp âm tường, ống luồn SP Sino, đế âm, tủ điện, ổ cắm công tắc và đèn LED âm trần. Hướng dẫn lấy chiết khấu kịch sàn tại kho Duy Phong.",
-        "image": "assets/images/du-toan-vat-tu-dien-nha-pho.jpg",
-        "content": "\n            <h3>1. Tổng quan ngân sách vật tư điện cho nhà phố 80m² x 3.5 tầng</h3>\n            <p>Chi phí hoàn thiện vật tư điện cho một căn nhà phố tiêu chuẩn thường dao động từ <strong>35 triệu đến 65 triệu đồng</strong> tùy thuộc vào cấp độ thiết bị (phổ thông hay cao cấp viền kim loại). Bóc tách khối lượng chính xác giúp chủ nhà không bị dư thừa lãng phí hoặc mua nhầm giá lẻ đắt đỏ.</p>\n\n            <h3>2. Bóc tách danh mục vật tư cơ bản:</h3>\n            <ul>\n                <li><strong>Dây cáp điện (Trần Phú / Cadisun):</strong> Khoảng 12 - 18 cuộn các loại (1.5mm², 2.5mm², 4.0mm², 6.0mm²) và cáp nguồn tổng 2x10mm² hoặc 2x16mm². Chi phí ước tính: 18tr - 28tr.</li>\n                <li><strong>Ống luồn dây & phụ kiện âm tường:</strong> Ống luồn d16/d20 chống cháy, đế âm đơn/đôi Sino, hộp chia ngả, băng dính điện nano. Chi phí ước tính: 4tr - 6tr.</li>\n                <li><strong>Công tắc & Ổ cắm (Brena / Panasonic):</strong> 35 - 50 bộ ổ cắm 3 chấu đa năng, 20 - 30 phím công tắc, mặt che điều hòa, bình nóng lạnh. Chi phí ước tính: 7tr - 15tr.</li>\n                <li><strong>Tủ điện & Aptomat đóng cắt:</strong> 1 tủ tổng tầng 1 + 3 tủ phân phối tầng, hệ thống RCBO chống giật. Chi phí: 4tr - 8tr.</li>\n                <li><strong>Đèn LED âm trần & Chiếu sáng:</strong> Đèn âm trần 7W/9W đổi 3 màu, đèn rọi ray trang trí, đèn ban công. Chi phí: 5tr - 12tr.</li>\n            </ul>\n\n            <h3>3. Mẹo nhận chiết khấu kịch sàn tại Cửa hàng Duy Phong</h3>\n            <p>Khi gom trọn gói toàn bộ vật tư từ phần thô đến phần hoàn thiện tại <strong>Tổng Kho Duy Phong (0968.599.951)</strong>, gia chủ sẽ được áp dụng mức giá chiết khấu dự án kịch sàn (giá ưu đãi theo khối lượng hàng hoá mua thực tế), hỗ trợ vận chuyển tận chân công trình tại Bắc Ninh.</p>\n        "
-    },
-    {
-        "id": "art-05",
-        "title": "Cách phân biệt dây điện Trần Phú, Cadivi chính hãng và dây giả trên thị trường Bắc Ninh",
-        "category": "Cảnh Báo & Kinh Nghiệm",
-        "author": "A Thành BN",
-        "createdAt": "09/11/2026",
-        "summary": "5 dấu hiệu nhận biết dây đồng thật: Tem chống hàng giả phủ cào quét mã QR, chữ in laser sắc nét trên vỏ bọc PVC, ruột đồng đỏ óng và độ mềm dẻo của lớp cách điện.",
-        "image": "assets/images/kho-day-cap-thiet-bi.jpg",
-        "content": "\n            <h3>1. Mối nguy hại tiềm ẩn từ dây điện làm giả, thiếu tiết diện</h3>\n            <p>Dây điện giả hoặc dây nhôm mạ đồng trôi nổi thường có điện trở suất cao, phát nhiệt mạnh khi gia đình bật điều hòa hoặc bình nóng lạnh. Nhiệt độ cao làm nóng chảy lớp vỏ nhựa cách điện, dẫn đến nguy cơ chập cháy âm tường cực kỳ nguy hiểm.</p>\n\n            <h3>2. 4 cách kiểm tra nhanh dây điện chính hãng tại chỗ:</h3>\n            <ul>\n                <li><strong>Kiểm tra tem cào chống hàng giả:</strong> Dây Trần Phú chính hãng luôn có tem phủ cào chứa mã an ninh để gửi tin nhắn SMS về tổng đài hoặc quét mã QR xác thực qua ứng dụng chính thức.</li>\n                <li><strong>Chữ in laser dập nổi trên vỏ dây:</strong> Khoảng cách mỗi mét dây đều có in sắc nét tên thương hiệu, mã hiệu dây, tiết diện chuẩn (VD: <em>CO DIEN TRAN PHU VCm 1x2.5mm² 450/750V TCVN 6610-3</em>). Dây giả chữ thường nhòe, cạo nhẹ là bong tróc.</li>\n                <li><strong>Kiểm tra ruột đồng:</strong> Tuốt lớp vỏ nhựa ra xem lõi đồng: Đồng nguyên chất có màu đỏ ánh kim sáng bóng, mềm dẻo, xoắn lại nhiều lần không gãy. Ruột đồng pha tạp chất thường xỉn màu, cứng và giòn.</li>\n                <li><strong>Độ đàn hồi của vỏ nhựa PVC:</strong> Dùng móng tay bẻ gập sợi dây, vỏ nhựa chính hãng sẽ co giãn tốt và không xuất hiện vệt nứt trắng.</li>\n            </ul>\n\n            <h3>3. Cam kết của Tổng Kho Duy Phong</h3>\n            <p>Tổng Kho Thiết Bị Điện Duy Phong cam kết bồi thường gấp 10 lần giá trị đơn hàng nếu phát hiện dây giả, hàng nhái. Mọi cuộn dây xuất kho đều có hóa đơn, chứng chỉ xuất xưởng rõ ràng.</p>\n        "
-    },
-    {
-        "id": "art-06",
-        "title": "Cẩm nang chọn đèn LED âm trần đổi 3 màu: Nhiệt độ màu & công suất chuẩn cho từng không gian",
-        "category": "Chiếu Sáng & Thẩm Mỹ",
-        "author": "A Thành BN",
-        "createdAt": "09/11/2026",
-        "summary": "Tư vấn bố trí ánh sáng 3000K (vàng ấm), 4000K (trung tính), 6500K (trắng sáng) cho phòng khách, phòng ngủ và bếp giúp tôn vẻ đẹp trần thạch cao và bảo vệ thị lực.",
-        "image": "assets/images/cua-hang-mat-tien.jpg",
-        "content": "\n            <h3>1. Đèn LED âm trần đổi 3 màu - Xu hướng chiếu sáng hiện đại</h3>\n            <p>Thay vì sử dụng bóng đèn đơn sắc một màu, dòng đèn LED âm trần 3 chế độ màu (thay đổi qua mỗi lần bật/tắt công tắc) cho phép gia chủ linh hoạt chuyển đổi bầu không khí theo từng thời điểm trong ngày.</p>\n\n            <h3>2. Ứng dụng của từng nhiệt độ màu ánh sáng:</h3>\n            <ul>\n                <li><strong>Ánh sáng trắng (6500K):</strong> Mang lại sự tỉnh táo, sáng rõ, thích hợp cho thời điểm làm việc, đọc sách, học tập hoặc khi dọn dẹp nhà cửa.</li>\n                <li><strong>Ánh sáng trung tính (4000K):</strong> Màu ánh sáng ban ngày tự nhiên nhất, trung thực, dịu mắt, là sự lựa chọn số 1 cho phòng khách hiện đại và phòng bếp nấu ăn.</li>\n                <li><strong>Ánh sáng vàng ấm (3000K):</strong> Tạo cảm giác ấm cúng, thư giãn, giảm căng thẳng thần kinh trước khi ngủ, cực kỳ lý tưởng cho phòng ngủ và bàn ăn sum họp gia đình.</li>\n            </ul>\n\n            <h3>3. Mẹo tính khoảng cách khoét lỗ đèn trần thạch cao</h3>\n            <p>Đèn LED âm trần 7W hoặc 9W nên được bố trí cách nhau khoảng <strong>1.0m đến 1.2m</strong> và cách chân tường khoảng <strong>0.5m - 0.6m</strong> để ánh sáng lan tỏa đều khắp phòng, không bị sọc bóng tối.</p>\n        "
-    }
-];
+const ALL_SEO_ARTICLES = (typeof window !== 'undefined' && Array.isArray(window.ALL_SEO_ARTICLES)) ? window.ALL_SEO_ARTICLES : [];
 
 // Render danh sách bài viết ngoài trang chủ
 function renderHomeArticles() {
@@ -2692,7 +2609,10 @@ function renderHomeArticles() {
         articles = ALL_SEO_ARTICLES;
     }
 
-    container.innerHTML = articles.map(art => `
+    const countBadge = document.getElementById('homeArticlesTotalCount');
+    if (countBadge) countBadge.textContent = articles.length;
+    const teaserArticles = articles.slice(0, 3);
+    container.innerHTML = teaserArticles.map(art => `
         <div class="product-card" onclick="openArticleModal('${art.id}')" style="display:flex; flex-direction:column; justify-content:space-between; background: #1C1612; border: 1px solid rgba(224,159,62,0.3); box-shadow: 0 8px 25px rgba(0,0,0,0.5); border-radius: 12px; overflow: hidden; transition: transform 0.25s, box-shadow 0.25s; cursor: pointer;">
             <div>
                 <div style="position:relative; height:190px; overflow:hidden; background: #140E0A;">

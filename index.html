@@ -74,6 +74,7 @@
                 <a href="#catalog-section"><i class="fas fa-boxes-stacked"></i> Sản Phẩm (1.648)</a>
                 <a href="#estimator-section"><i class="fas fa-ruler-combined"></i> Dự Toán m²</a>
                 <a href="#combo-section"><i class="fas fa-layer-group"></i> Gói Combo</a>
+                <a href="bai-viet/"><i class="fas fa-newspaper"></i> Bài Viết</a>
                 <a href="#boq-section"><i class="fas fa-calculator"></i> Báo Giá</a>
             </nav>
 
@@ -724,13 +725,21 @@
         <div class="container">
             <div class="section-header">
                 <div>
-                    <h3 class="section-title"><i class="fas fa-book-open" style="color:var(--primary);"></i> Cẩm Nang Kỹ Thuật & Kinh Nghiệm Thi Công Điện</h3>
-                    <p class="section-subtitle">Tư vấn kinh nghiệm thực chiến từ Cửa hàng Thiết Bị Điện Duy Phong dành cho chủ nhà và anh em thợ điện.</p>
+                    <h3 class="section-title"><i class="fas fa-book-open" style="color:var(--primary);"></i> Cẩm Nang Kỹ Thuật &amp; Kinh Nghiệm Thi Công Điện</h3>
+                    <p class="section-subtitle">3 bài viết nổi bật dành cho chủ nhà &amp; thợ điện — xem toàn bộ thư viện tại chuyên mục Bài Viết.</p>
                 </div>
+                <a href="bai-viet/" class="btn btn-outline-gold" style="padding: 8px 16px; font-size: 0.86rem; white-space: nowrap;">
+                    <i class="fas fa-newspaper"></i> Xem Tất Cả Bài Viết (<span id="homeArticlesTotalCount">6</span>) <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
 
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;" id="articlesGrid">
-                <!-- Render từ dữ liệu bài viết qua app.js -->
+                <!-- Render 3 bài mồi từ dữ liệu bài viết qua app.js -->
+            </div>
+            <div style="text-align: center; margin-top: 22px;">
+                <a href="bai-viet/" class="btn btn-gold" style="padding: 11px 24px; font-size: 0.92rem;">
+                    <i class="fas fa-book-open"></i> Khám Phá Toàn Bộ Chuyên Mục Bài Viết <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
@@ -810,7 +819,8 @@
     <!-- Product Catalog Data (420 Sản Phẩm Nhà Máy) -->
     <script src="js/products.js?v=20261210_brena_ok"></script>
     <!-- Main Application Script -->
-    <script src="js/app.js?v=20261210_brena_ok"></script>
+    <script src="js/articles-data.js?v=20261210_articles"></script>
+    <script src="js/app.js?v=20261210_articles"></script>
     <!-- Script Popup Thu Thập SĐT Xây Nhà -->
     <script src="js/lead-popup.js?v=20261210_brena_ok"></script>
 </body>

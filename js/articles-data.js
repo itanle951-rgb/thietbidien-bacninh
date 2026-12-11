@@ -3,15 +3,49 @@
  */
 window.ALL_SEO_ARTICLES = [
 {
-    "id": "art-1796969031888",
-    "title": "Bí quyết bóc tách khối lượng dây điện xây nhà phố 4 tầng tiết kiệm chi phí",
-    "category": "Kinh Nghiệm Xây Nhà",
-    "author": "A Thành BN",
-    "createdAt": "11/12/2026",
-    "summary": "Chia sẻ công thức tính định mức cuộn dây điện 1.5, 2.5, 4.0 và 6.0mm² chính xác từ kho Duy Phong giúp chủ nhà không bị mua dư thừa hay thiếu hụt.",
-    "image": "assets/images/du-toan-vat-tu-dien-nha-pho.jpg",
-    "content": "\n            <h3>1. Đặt vấn đề & Lưu ý kỹ thuật từ thực tế công trình</h3>\n            <p>Chia sẻ công thức tính định mức cuộn dây điện 1.5, 2.5, 4.0 và 6.0mm² chính xác từ kho Duy Phong giúp chủ nhà không bị mua dư thừa hay thiếu hụt.</p>\n            <h3>2. Lời khuyên vàng khi chọn vật tư tại Bắc Ninh</h3>\n            <p>Hệ thống điện là huyết mạch của ngôi nhà. Để đảm bảo vận hành êm ái, an toàn phòng chống cháy nổ, gia chủ nên chọn vật tư chính hãng có đầy đủ giấy tờ xuất xưởng.</p>\n            <h3>3. Tư vấn trực tiếp tại Tổng Kho Duy Phong</h3>\n            <p>Mời quý khách ghé qua <strong>549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh</strong> hoặc liên hệ Hotline/Zalo: <strong>0968.599.951</strong> để được hỗ trợ bóc tách khối lượng và nhận chiết khấu đại lý tốt nhất.</p>\n        "
+  "id": "art-1796969526",
+  "title": "So Sánh Dây Điện Trần Phú & Cadisun Cho Nhà 5 Tầng Bắc Ninh",
+  "category": "Kinh Nghiệm Xây Nhà",
+  "author": "A Thành BN",
+  "createdAt": "11/12/2026",
+  "summary": "Nên chọn dây điện Trần Phú hay Cadisun cho công trình nhà phố 5 tầng tại Bắc Ninh? Cùng Kỹ sư A Thành tại Thiết Bị Điện Duy Phong mổ xẻ chi tiết thông số kỹ thuật, khả năng chịu tải và mức giá thực tế để tối ưu chi phí và độ an toàn.",
+  "image": "assets/images/so-sanh-day-dien-tran-phu-cadisun-cho-nha-5-tang-bac-ninh-1796969525.jpg",
+  "content": "<h3>Bài toán chọn dây điện cho nhà 5 tầng tại Bắc Ninh</h3>
+<p>Xây nhà 5 tầng tại các khu vực đô thị như TP. Bắc Ninh, Từ Sơn hay các vùng ven thường đòi hỏi hệ thống điện âm tường cực kỳ vững chắc. Với các thiết bị công suất lớn như điều hòa trung bình, bình nóng lạnh mỗi tầng, bếp từ, hệ thống bơm nước và chiếu sáng toàn nhà, việc lựa chọn thương hiệu dây cáp điện là quyết định sống còn. Hai cái tên kỳ phùng địch thủ được anh em thợ điện và chủ đầu tư tại <strong>thiết bị điện bắc ninh</strong> tin dùng nhất hiện nay là <strong>dây điện Trần Phú</strong> và Cadisun.</p>
+<p>Là tổng kho phân phối trực tiếp với 1.648+ mã sản phẩm, <strong>thiết bị điện duy phong</strong> (549 Ngô Gia Tự, P. Ninh Xá) xin chia sẻ góc nhìn thực chiến từ Kỹ sư A Thành để giúp bạn chọn đúng loại vật tư cho công trình.</p>
+
+<h3>1. So sánh chi tiết kỹ thuật dây điện Trần Phú và Cadisun</h3>
+<p>Cả hai thương hiệu này đều là niềm tự hào của ngành dây cáp điện Việt Nam với tiêu chuẩn TCVN khắt khe. Tuy nhiên, mỗi dòng sản phẩm lại có những đặc điểm nhận diện và ưu thế riêng biệt:</p>
+<ul>
+  <li><strong>Độ tinh khiết lõi đồng:</strong> Dây Trần Phú và Cadisun đều đạt độ dẫn điện đồng nguyên chất 99.99%. Tuy nhiên, khi tuốt vỏ để đấu nối tủ điện, thợ điện lâu năm tại Bắc Ninh thường nhận xét lõi đồng của Trần Phú có độ dẻo và sáng bóng đặc trưng, trong khi Cadisun lại nổi bật với độ cứng cáp vừa phải, dễ uốn góc âm tường hẹp.</li>
+  <li><strong>Lớp vỏ cách ly PVC:</strong> Vỏ nhựa của Cadisun thường được thiết kế dày dặn hơn một chút, khả năng chịu nhiệt và chống mối mọt, côn trùng gặm nhấm rất tốt – cực kỳ phù hợp với điều kiện khí hậu nồm ẩm tại miền Bắc. Trong khi đó, vỏ của dây Trần Phú mềm mại, dai, dễ kéo luồn qua các ống gen ruột gà đi ngầm trong sàn bê tông 5 tầng.</li>
+  <li><strong>Độ chuẩn tiết diện:</strong> Cả hai hãng đều đảm bảo tiết diện chuẩn xác. Khi đo bằng thước kẹp điện tử tại tổng kho Duy Phong, lõi đồng của hai thương hiệu này không bị hụt như các dòng dây gia công giá rẻ trôi nổi trên thị trường.</li>
+</ul>
+
+<h3>2. Ứng dụng thực tế cho nhà phố 5 tầng tại Bắc Ninh</h3>
+<p>Dựa trên bản vẽ kỹ thuật tiêu chuẩn cho nhà ống 5 tầng (Tầng 1 kinh doanh/bếp, Tầng 2-4 phòng ngủ/khách, Tầng 5 phòng thờ/sân phơi), Kỹ sư A Thành gợi ý sơ đồ phân bổ như sau:</p>
+<ul>
+  <li><strong>Trục nguồn chính (Cáp tổng từ công tơ vào tủ điện):</strong> Nên dùng cáp đồng 2 lõi hoặc 4 lõi tiết diện từ <strong>CVV 2x10mm² hoặc 2x16mm²</strong> của Trần Phú hoặc Cadisun để đảm bảo sụt áp thấp nhất.</li>
+  <li><strong>Đường dây trục đứng các tầng (Aptomat phân tầng):</strong> Sử dụng dây đơn cứng hoặc mềm tiết diện <strong>4.0mm² đến 6.0mm²</strong>.</li>
+  <li><strong>Đường dây ổ cắm và chiếu sáng trong phòng:</strong> Sử dụng dây <strong>2.5mm²</strong> cho ổ cắm và <strong>1.5mm²</strong> cho hệ thống đèn LED âm trần, đèn trang trí.</li>
+</ul>
+<p>Trong thực tế thi công tại Bắc Ninh, nếu nhà thầu ưu tiên độ mềm mại khi luồn ống gen dài, <strong>dây điện trần phú bắc ninh</strong> là lựa chọn tối ưu. Ngược lại, nếu công trình đi dây trực tiếp qua các khu vực tường ẩm ướt hoặc đi nổi trong nẹp kỹ thuật, Cadisun mang lại sự an tâm tuyệt đối nhờ lớp vỏ dày dặn.</p>
+
+<h3>3. Bảng giá và chính sách chiết khấu tại Thiết Bị Điện Duy Phong</h3>
+<p>Giá vật tư điện luôn biến động theo giá đồng thế giới. Tuy nhiên, khi mua hàng tại <strong>thiết bị điện duy phong</strong>, khách hàng luôn nhận được mức giá gốc tận kho, kèm theo đầy đủ hóa đơn VAT, chứng chỉ xuất xưởng (CO/CQ) cho các công trình nhà xưởng, biệt thự và nhà phố.</p>
+<p>Bên cạnh dây cáp điện, đồng bộ hệ thống điện cho nhà 5 tầng còn cần kết hợp với các dòng sản phẩm cao cấp khác đang có sẵn tại kho như <strong>công tắc ổ cắm brena</strong> mặt kính 5 màu sang trọng, <strong>đèn led rạng đông bắc ninh</strong> siêu sáng tiết kiệm điện, hay hệ thống <strong>aptomat ls bắc ninh</strong> chống quá tải và chập cháy cực nhạy.</p>
+
+<h3>Lời khuyên từ chuyên gia & Thông tin liên hệ</h3>
+<p><strong>Lời khuyên:</strong> Không nên ham rẻ mua các loại dây không rõ nguồn gốc hoặc nhái nhãn mác. Một hệ thống điện âm tường an toàn sẽ bảo vệ tài sản và tính mạng gia đình bạn trong suốt 30-50 năm sử dụng. Hãy chọn mua tại các tổng kho phân phối ủy quyền chính hãng để tránh hàng giả, hàng kém chất lượng.</p>
+<p>Quý khách hàng, chủ thầu xây dựng tại Bắc Ninh cần tư vấn bóc tách khối lượng bản vẽ miễn phí hoặc nhận bảng báo giá vật tư điện hoàn thiện nhà 5 tầng, xin vui lòng liên hệ trực tiếp:</p>
+<ul>
+  <li><strong>THIẾT BỊ ĐIỆN DUY PHONG — TỔNG KHO THIẾT BỊ ĐIỆN CAO CẤP BẮC NINH</strong></li>
+  <li><strong>Địa chỉ:</strong> 549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh</li>
+  <li><strong>Hotline / Zalo duy nhất:</strong> 0968.599.951 (Hỗ trợ 24/7, chiết khấu cao cho thợ và công trình)</li>
+  <li><strong>Website chính thức:</strong> https://thietbidien-bacninh.com/</li>
+</ul>"
 },
+
 {
   "id": "vat-tu-dien-nha-xuong-kcn-bac-ninh-co-cq-2026",
   "title": "Cung Cấp Vật Tư Điện Nhà Xưởng KCN Yên Phong, Quế Võ, Tiên Sơn – Đầy Đủ CO/CQ Tại Duy Phong",

@@ -62,10 +62,28 @@ const SEO_TOPICS_POOL = [
         summary: 'Chia sẻ công thức tính định mức cuộn dây điện 1.5, 2.5, 4.0 và 6.0mm² chính xác từ kho Duy Phong giúp chủ nhà không bị mua dư thừa hay thiếu hụt.'
     },
     {
-        title: 'Top các mẫu công tắc ổ cắm viền kim loại sang trọng cho nhà phố hiện đại 2026',
+        title: 'Thiết Bị Điện Duy Phong Bắc Ninh: Tổng Kho 1.648+ Mã Vật Tư Chính Hãng Giá Gốc',
+        category: 'Tổng Kho Duy Phong',
+        image: 'assets/images/kho-day-cap-thiet-bi.jpg',
+        summary: 'Giới thiệu Tổng Kho Thiết Bị Điện Duy Phong tại 549 Ngô Gia Tự, TP. Bắc Ninh — đầy đủ Trần Phú, Cadisun, Cadivi, Brena, Panasonic, Rạng Đông, LS, Vinakip.'
+    },
+    {
+        title: 'Bảng Giá Vật Tư Điện Hoàn Thiện Nhà 5 Tầng Thực Tế Tại Bắc Ninh (Mặt, Hạt, Át, Đèn)',
+        category: 'Dự Toán & Chi Phí',
+        image: 'assets/images/du-toan-vat-tu-dien-nha-pho.jpg',
+        summary: 'Bóc tách chi tiết từng đầu hàng từ mặt 1/2/3 lỗ, hạt công tắc 1C/2C, ổ cắm, át khối 30A, át 2P LS đến đèn mắt trâu 110/12W Rạng Đông cho nhà 5 tầng.'
+    },
+    {
+        title: 'Đánh Giá Công Tắc Ổ Cắm Brena 5 Màu Mặt Kính & Bảng Giá Chiết Khấu 2026',
         category: 'Thiết Bị Cao Cấp',
-        image: 'assets/images/products/cong-tac-bretina-vang.jpg',
-        summary: 'Đánh giá độ bền tiếp điểm hợp kim bạc, khả năng chịu tải 16A và cảm giác bấm êm ái của các dòng công tắc mặt vàng Champagne và xám Titan.'
+        image: 'assets/images/products/mat-brenna-kinh-vang.jpg',
+        summary: 'So sánh 5 mẫu mặt công tắc Brena (Kính Trắng Ngọc, Vàng Champagne, Xám Titan, Viền Vàng Vân Dệt, Nhôm Xước Ánh Đồng) kèm bảng giá hạt chính hãng.'
+    },
+    {
+        title: 'Cung Cấp Vật Tư Điện Nhà Xưởng KCN Yên Phong, Quế Võ, Tiên Sơn – Đầy Đủ CO/CQ',
+        category: 'Điện Nhà Xưởng',
+        image: 'assets/images/products/aptomat-khoi-mccb-ls.jpg',
+        summary: 'Giải pháp cáp đồng 3 pha 4 lõi Cadisun, Aptomat khối MCCB LS, khởi động từ và đèn Highbay nhà xưởng 150W giao hỏa tốc tận công trình Bắc Ninh.'
     },
     {
         title: 'Quy trình đi dây điện âm tường luồn ống gen chống cháy chuẩn kỹ thuật xây dựng',
@@ -190,7 +208,7 @@ async function publishArticleToWebsite(article) {
     
     const getRes = await request({
         hostname: 'api.github.com',
-        path: `/repos/${CONFIG.GITHUB_OWNER}/${CONFIG.GITHUB_REPO}/contents/js/app.js`,
+        path: `/repos/${CONFIG.GITHUB_OWNER}/${CONFIG.GITHUB_REPO}/contents/js/articles-data.js`,
         method: 'GET',
         headers: {
             'Authorization': `token ${CONFIG.GITHUB_TOKEN}`,
@@ -200,7 +218,7 @@ async function publishArticleToWebsite(article) {
     });
 
     if (getRes.status !== 200 || !getRes.data.content) {
-        throw new Error('Không đọc được file js/app.js từ GitHub');
+        throw new Error('Không đọc được file js/articles-data.js từ GitHub');
     }
 
     const currentContent = Buffer.from(getRes.data.content, 'base64').toString('utf8');
@@ -208,8 +226,8 @@ async function publishArticleToWebsite(article) {
 
     const articleObjectCode = JSON.stringify(article, null, 4);
     const updatedContent = currentContent.replace(
-        /const ALL_SEO_ARTICLES = \[/,
-        `const ALL_SEO_ARTICLES = [\n${articleObjectCode},`
+        /window\.ALL_SEO_ARTICLES\s*=\s*\[/,
+        `window.ALL_SEO_ARTICLES = [\n${articleObjectCode},`
     );
 
     const putPayload = JSON.stringify({
@@ -220,7 +238,7 @@ async function publishArticleToWebsite(article) {
 
     const putRes = await request({
         hostname: 'api.github.com',
-        path: `/repos/${CONFIG.GITHUB_OWNER}/${CONFIG.GITHUB_REPO}/contents/js/app.js`,
+        path: `/repos/${CONFIG.GITHUB_OWNER}/${CONFIG.GITHUB_REPO}/contents/js/articles-data.js`,
         method: 'PUT',
         headers: {
             'Authorization': `token ${CONFIG.GITHUB_TOKEN}`,
@@ -295,12 +313,14 @@ async function pollTelegramUpdates() {
                         await answerCallback(cb.id, '⏳ Đang đẩy bài lên website...');
                         const success = await publishArticleToWebsite(pendingDraft);
                         if (success) {
+                            const articleUrl = `https://thietbidien-bacninh.com/bai-viet/?article=${encodeURIComponent(pendingDraft.id)}`;
                             await sendTelegramMessage(
                                 chatId,
                                 `🎉 <b>ĐÃ XUẤT BẢN THÀNH CÔNG!</b>\n\n` +
                                 `Bài viết: <b>"${pendingDraft.title}"</b>\n` +
-                                `Đã được đẩy lên hệ thống GitHub Pages!\n\n` +
-                                `🌐 Xem bài viết tại: <a href="http://thietbidien-bacninh.com/">thietbidien-bacninh.com</a>`
+                                `Đã được đẩy vào chuyên mục Bài Viết trên GitHub Pages!\n\n` +
+                                `🌐 Đọc bài viết tại: <a href="${articleUrl}">${articleUrl}</a>\n` +
+                                `📚 Toàn bộ bài viết: <a href="https://thietbidien-bacninh.com/bai-viet/">thietbidien-bacninh.com/bai-viet/</a>`
                             );
                             pendingDraft = null;
                         } else {

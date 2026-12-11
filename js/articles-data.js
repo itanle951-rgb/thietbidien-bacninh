@@ -2,6 +2,16 @@
  * Kho Bài Viết & Cẩm Nang Kỹ Thuật Điện - Thiết Bị Điện Cao Cấp Duy Phong
  */
 window.ALL_SEO_ARTICLES = [
+{
+  "id": "thiet-bi-dien-duy-phong-bao-gia-nha-5-tang-2026",
+  "title": "Thiết Bị Điện Duy Phong Bắc Ninh: Bảng Kê Vật Tư Điện Hoàn Thiện Nhà 5 Tầng Chuẩn Thực Tế 2026",
+  "category": "Dự Toán & Chi Phí",
+  "author": "A Thành BN",
+  "createdAt": "11/12/2026",
+  "summary": "Tổng hợp đầy đủ các đầu mục vật tư điện thiết yếu khi hoàn thiện nhà phố 3–5 tầng tại Bắc Ninh từ Tổng Kho Thiết Bị Điện Duy Phong (549 Ngô Gia Tự) — Hotline/Zalo 0968.599.951.",
+  "image": "assets/images/du-toan-vat-tu-dien-nha-pho.jpg",
+  "content": "\n            <h3>1. Tổng Kho Thiết Bị Điện Duy Phong — Địa Chỉ Tin Cậy Tại 549 Ngô Gia Tự, Bắc Ninh</h3>\n            <p>Khi xây mới hoặc hoàn thiện nhà ống, nhà phố 3–5 tầng tại TP. Bắc Ninh, Từ Sơn, Quế Võ, Yên Phong, việc lên đúng danh sách vật tư ngay từ đầu giúp chủ nhà và anh em thợ điện tránh phát sinh lặt vặt và tối ưu 25%–35% chi phí. Tại <strong>Thiết Bị Điện Duy Phong (549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh)</strong>, toàn bộ <strong>1.648+ mã hàng chính hãng</strong> luôn sẵn kho giao hỏa tốc trong 2 giờ.</p>\n\n            <h3>2. Danh Mục 15+ Đầu Hàng Cơ Bản Cho Nhà Phố 5 Tầng (Diện Tích ~90m²/Sàn)</h3>\n            <ul>\n                <li><strong>Hệ thống Mặt công tắc &amp; Mặt ổ cắm (Brena / Sino S18A / Panasonic):</strong> Mặt 1 lỗ (~60 cái), Mặt 2 lỗ (~200 cái), Mặt 3 lỗ (~50 cái), Mặt át khối (~50 cái).</li>\n                <li><strong>Hệ thống Hạt thiết bị hoàn thiện:</strong> Hạt công tắc 1 chiều (~120 hạt), Hạt công tắc 2 chiều cầu thang (~110 hạt), Hạt ổ cắm 2 chấu/3 chấu (~500 cái), Hạt đèn báo đỏ (~25 cái).</li>\n                <li><strong>Thiết bị đóng cắt bảo vệ (LS / Panasonic / Schneider):</strong> Át khối 30A (~50 cái), Át cài 2P 25A (~25 cái), Át cài 2P 32A (~22 cái), Át cài 2P 63A tổng tầng (~7 cái) và Aptomat chống giật RCBO.</li>\n                <li><strong>Chiếu sáng LED Rạng Đông:</strong> Đèn LED mắt trâu âm trần 110/12W (~200 cái) kết hợp Đèn ốp tường / ốp trần Rạng Đông (~40 cái).</li>\n                <li><strong>Phần thô âm tường:</strong> Dây điện Trần Phú / Cadivi 1.5mm², 2.5mm², 4.0mm² (~20 cuộn) và ống ghen SP Sino (~65 cây) kèm vít mặt phụ kiện.</li>\n            </ul>\n\n            <h3>3. Dự Toán Nhanh &amp; Nhận Báo Giá Chiết Khấu Trong 30 Giây</h3>\n            <p>Quý khách có thể kéo chọn trực tiếp diện tích và số tầng tại mục <strong>Máy Tính Dự Toán Vật Tư Điện Nhanh Theo Diện Tích (m²)</strong> ngay trên website <a href=\"https://thietbidien-bacninh.com/\" style=\"color:#FCD34D;\">thietbidien-bacninh.com</a> để hệ thống tự động nạp đủ 17 đầu sản phẩm vào bảng báo giá, hoặc gửi ảnh bản vẽ qua <strong>Hotline / Zalo: 0968.599.951</strong> để kỹ thuật Duy Phong bóc tách chi tiết miễn phí.</p>\n        "
+},
         {
         "id": "art-1794246697",
         "title": "Kinh Nghiệm Chọn Dây Cáp Điện Cadisun Chính Hãng Cho Thầu Thợ Bắc Ninh",

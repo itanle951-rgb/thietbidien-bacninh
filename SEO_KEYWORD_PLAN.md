@@ -12,7 +12,8 @@
 
 | Nhóm | Từ khóa chính (Primary) | Từ khóa phụ / Đuôi dài (Long-tail) | Ý định tìm kiếm | URL Đích | Độ ưu tiên |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| **1. Địa phương & Tổng kho (Local SEO)** | `thiết bị điện bắc ninh` | `tổng kho thiết bị điện bắc ninh`, `cửa hàng thiết bị điện ngô gia tự bắc ninh`, `thiết bị điện duy phong bắc ninh`, `vật tư điện bắc ninh` | Mua hàng / Tìm kho gần nhất | `https://thietbidien-bacninh.com/` | **P0** |
+| **0. Thương hiệu chính (Brand SEO)** | `thiết bị điện duy phong` | `cửa hàng thiết bị điện duy phong`, `tổng kho thiết bị điện duy phong bắc ninh`, `thiết bị điện duy phong 549 ngô gia tự`, `duy phong 0968599951` | Tìm đúng cửa hàng / gọi Zalo | `https://thietbidien-bacninh.com/` | **P0** |
+| **1. Địa phương & Tổng kho (Local SEO)** | `thiết bị điện bắc ninh` | `tổng kho thiết bị điện bắc ninh`, `cửa hàng thiết bị điện ngô gia tự bắc ninh`, `vật tư điện bắc ninh` | Mua hàng / Tìm kho gần nhất | `https://thietbidien-bacninh.com/` | **P0** |
 | **2. Dự toán & Xây nhà (Lead Magnet)** | `dự toán vật tư điện xây nhà` | `bảng báo giá vật tư điện nhà 5 tầng`, `tính vật tư điện theo m2`, `trọn gói thiết bị điện nhà phố`, `giá vật tư điện xây nhà mới 2026` | Khảo giá / Lập bảng kê BOQ | `https://thietbidien-bacninh.com/#estimator-section` | **P0** |
 | **3. Dây & Cáp Điện (Chủ lực)** | `dây điện trần phú bắc ninh` | `bảng giá dây điện trần phú 1.5 2.5`, `cáp điện cadisun bắc ninh`, `dây cáp điện cadivi chính hãng`, `cáp 3 pha nhà xưởng bắc ninh` | Tra giá / Mua số lượng lớn | `https://thietbidien-bacninh.com/#catalog-section` | **P0** |
 | **4. Công Tắc & Ổ Cắm (Chủ lực)** | `công tắc ổ cắm brena` | `mặt kính công tắc brena`, `bảng giá công tắc panasonic wide`, `ổ cắm sino s18a s19`, `công tắc ổ cắm vanni bắc ninh` | So sánh mẫu / Đặt theo bộ | `https://thietbidien-bacninh.com/#catalog-section` | **P0** |

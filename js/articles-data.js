@@ -3,6 +3,16 @@
  */
 window.ALL_SEO_ARTICLES = [
 {
+    "id": "art-1796969031888",
+    "title": "Bí quyết bóc tách khối lượng dây điện xây nhà phố 4 tầng tiết kiệm chi phí",
+    "category": "Kinh Nghiệm Xây Nhà",
+    "author": "A Thành BN",
+    "createdAt": "11/12/2026",
+    "summary": "Chia sẻ công thức tính định mức cuộn dây điện 1.5, 2.5, 4.0 và 6.0mm² chính xác từ kho Duy Phong giúp chủ nhà không bị mua dư thừa hay thiếu hụt.",
+    "image": "assets/images/du-toan-vat-tu-dien-nha-pho.jpg",
+    "content": "\n            <h3>1. Đặt vấn đề & Lưu ý kỹ thuật từ thực tế công trình</h3>\n            <p>Chia sẻ công thức tính định mức cuộn dây điện 1.5, 2.5, 4.0 và 6.0mm² chính xác từ kho Duy Phong giúp chủ nhà không bị mua dư thừa hay thiếu hụt.</p>\n            <h3>2. Lời khuyên vàng khi chọn vật tư tại Bắc Ninh</h3>\n            <p>Hệ thống điện là huyết mạch của ngôi nhà. Để đảm bảo vận hành êm ái, an toàn phòng chống cháy nổ, gia chủ nên chọn vật tư chính hãng có đầy đủ giấy tờ xuất xưởng.</p>\n            <h3>3. Tư vấn trực tiếp tại Tổng Kho Duy Phong</h3>\n            <p>Mời quý khách ghé qua <strong>549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh</strong> hoặc liên hệ Hotline/Zalo: <strong>0968.599.951</strong> để được hỗ trợ bóc tách khối lượng và nhận chiết khấu đại lý tốt nhất.</p>\n        "
+},
+{
   "id": "vat-tu-dien-nha-xuong-kcn-bac-ninh-co-cq-2026",
   "title": "Cung Cấp Vật Tư Điện Nhà Xưởng KCN Yên Phong, Quế Võ, Tiên Sơn – Đầy Đủ CO/CQ Tại Duy Phong",
   "category": "Điện Nhà Xưởng",

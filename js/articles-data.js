@@ -3,6 +3,26 @@
  */
 window.ALL_SEO_ARTICLES = [
 {
+  "id": "vat-tu-dien-nha-xuong-kcn-bac-ninh-co-cq-2026",
+  "title": "Cung Cấp Vật Tư Điện Nhà Xưởng KCN Yên Phong, Quế Võ, Tiên Sơn – Đầy Đủ CO/CQ Tại Duy Phong",
+  "category": "Điện Nhà Xưởng",
+  "author": "A Thành BN",
+  "createdAt": "11/12/2026",
+  "summary": "Tổng Kho Thiết Bị Điện Duy Phong (549 Ngô Gia Tự, TP. Bắc Ninh) phân phối cáp 3 pha Cadisun, Aptomat khối MCCB LS, khởi động từ, đèn Highbay nhà xưởng giao hỏa tốc 2H tại các KCN Bắc Ninh.",
+  "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+  "content": "\n            <h3>1. Nhu Cầu Vật Tư Điện Công Nghiệp Chuẩn CO/CQ Tại Các KCN Bắc Ninh</h3>\n            <p>Các nhà xưởng, kho bãi và xí nghiệp tại <strong>KCN Yên Phong, Quế Võ, Tiên Sơn, VSIP, Thuận Thành (Bắc Ninh)</strong> luôn yêu cầu vật tư điện chịu tải ổn định 24/7 và đầy đủ hóa đơn, chứng chỉ xuất xưởng CO/CQ. <strong>Thiết Bị Điện Duy Phong (549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh)</strong> đáp ứng trọn gói từ cáp nguồn 3 pha đến hệ thống tủ tổng &amp; chiếu sáng nhà xưởng.</p>\n\n            <h3>2. Danh Mục Vật Tư Nhà Xưởng Chủ Lực Sẵn Kho</h3>\n            <ul>\n                <li><strong>Cáp động lực 3 pha 4 lõi Cadisun / Cadivi:</strong> Tiết diện 3x16+1x10, 3x25+1x16, 3x50+1x25... lõi đồng tinh khiết, vỏ PVC/XLPE chịu nhiệt.</li>\n                <li><strong>Thiết bị đóng cắt công nghiệp LS / Schneider:</strong> Aptomat khối MCCB 2P/3P/4P từ 30A đến 1000A, Khởi động từ Contactor MC, Rơ le nhiệt MT32/MT95 bảo vệ động cơ.</li>\n                <li><strong>Chiếu sáng nhà xưởng &amp; văn phòng:</strong> Đèn LED Highbay 100W/150W/200W MPE cho trần cao &gt;6m và Đèn Bán nguyệt 1.2m 40W/50W Rạng Đông.</li>\n                <li><strong>Tủ điện &amp; ống bảo vệ:</strong> Vỏ tủ điện sơn tĩnh điện 400x600mm, 600x800mm và ống ghen cứng Sino SP 25/32/40/50.</li>\n            </ul>\n\n            <h3>3. Báo Giá Dự Án &amp; Giao Hỏa Tốc Tận Chân Công Trình</h3>\n            <p>Nhà thầu và chủ xưởng có thể chọn nhanh <strong>Gói Thi Công Nhà Xưởng (200–800m²)</strong> trên <a href=\"https://thietbidien-bacninh.com/#combo-section\" style=\"color:#FCD34D;\">thietbidien-bacninh.com</a> hoặc gửi danh mục BOQ qua <strong>Hotline / Zalo: 0968.599.951</strong> để nhận báo giá chiết khấu đại lý trong 15 phút.</p>\n        "
+},
+{
+  "id": "cong-tac-o-cam-brena-5-mau-mat-kinh-2026",
+  "title": "Công Tắc Ổ Cắm Brena Bắc Ninh: Tổng Hợp 5 Màu Mặt Kính & Bảng Giá Hạt Chính Hãng 2026",
+  "category": "Thiết Bị Cao Cấp",
+  "author": "A Thành BN",
+  "createdAt": "11/12/2026",
+  "summary": "Khám phá 5 mẫu mặt công tắc Brena sang trọng (Kính Trắng Ngọc, Vàng Champagne, Xám Titan, Viền Vàng Vân Dệt, Nhôm Xước Ánh Đồng) cùng bảng giá 14 mã hạt công tắc ổ cắm Brena tại Duy Phong.",
+  "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
+  "content": "\n            <h3>1. Tại Sao Công Tắc Ổ Cắm Brena Được Chủ Nhà &amp; Thợ Điện Bắc Ninh Ưa Chuộng?</h3>\n            <p>Dòng công tắc ổ cắm cao cấp <strong>Brena</strong> nổi bật với thiết kế mặt kính cường lực và mặt kim loại sắc nét, tiếp điểm đồng đàn hồi cao, bấm êm và dễ phối với mọi phong cách nội thất nhà phố, biệt thự hiện đại. Tại <strong>Tổng Kho Thiết Bị Điện Duy Phong (549 Ngô Gia Tự, TP. Bắc Ninh)</strong>, toàn bộ 24 mã Brena luôn có sẵn hàng.</p>\n\n            <h3>2. 5 Mẫu Mặt Công Tắc Brena Thực Tế Dễ Phối Nội Thất</h3>\n            <ul>\n                <li><strong>Kính Trắng Ngọc:</strong> Tinh tế, sáng sạch, phù hợp tường sơn trắng/kem hiện đại.</li>\n                <li><strong>Kính Vàng Champagne:</strong> Ánh kim sang trọng, nổi bật trên nền đá marble hoặc gỗ ốp tường.</li>\n                <li><strong>Kính Xám Titan:</strong> Chống bám vân tay, hợp phong cách tối giản &amp; căn hộ cao cấp.</li>\n                <li><strong>Viền Vàng Họa Tiết Vân Dệt:</strong> Bề mặt vân dệt kết hợp hạt vàng đồng bộ, đẳng cấp biệt thự.</li>\n                <li><strong>Nhôm Xước Ánh Đồng:</strong> Bề mặt phay xước kim loại chống trầy, bền màu vượt thời gian.</li>\n            </ul>\n\n            <h3>3. Bảng Giá Tham Khảo Dòng Brena Màu Trắng</h3>\n            <p>Mặt 1/2/3 lỗ &amp; Mặt át khối: <strong>23.500 đ</strong> • Hạt công tắc 1 chiều: <strong>22.600 đ</strong> • Hạt công tắc 2 chiều: <strong>28.000 đ</strong> • Hạt ổ cắm 2 chấu: <strong>25.750 đ</strong> • Hạt ổ cắm 3 chấu đa năng: <strong>31.000 đ</strong> • Hạt công tắc 20A bình nóng / Chiết áp quạt / Hạt mạng: <strong>95.000 đ</strong>. Liên hệ ngay <strong>Zalo 0968.599.951</strong> để nhận giá chiết khấu công trình!</p>\n        "
+},
+{
   "id": "thiet-bi-dien-duy-phong-bao-gia-nha-5-tang-2026",
   "title": "Thiết Bị Điện Duy Phong Bắc Ninh: Bảng Kê Vật Tư Điện Hoàn Thiện Nhà 5 Tầng Chuẩn Thực Tế 2026",
   "category": "Dự Toán & Chi Phí",

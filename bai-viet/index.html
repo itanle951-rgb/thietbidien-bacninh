@@ -179,7 +179,7 @@
         </div>
     </footer>
 
-    <script src="../js/articles-data.js?v=20261214_170840"></script>
+    <script src="../js/articles-data.js?v=20261214_seo"></script>
     <script>
         const ARTICLES_KEY = 'duyphong_articles_v1';
         let allArticles = [];
@@ -225,6 +225,11 @@
             return (s || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
         }
 
+        function getArtSlug(art) {
+            if (art.id && /^[a-z0-9-]{15,}$/.test(art.id) && !art.id.startsWith('art-')) return art.id;
+            return (art.title || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 72) || art.id;
+        }
+
         function renderArticles() {
             const q = norm(searchTerm.trim());
             const filtered = allArticles.filter(a => {
@@ -257,9 +262,9 @@
                         </div>
                     </div>
                     <div style="padding:14px 16px 16px; margin-top:14px; border-top:1px solid rgba(255,255,255,0.08); display:flex; justify-content:space-between; align-items:center;">
-                        <button type="button" class="btn btn-outline-gold" style="padding:6px 14px; font-size:0.82rem; font-weight:600;" onclick="event.stopPropagation(); openArticleModal('${art.id}')">
+                        <a href="${getArtSlug(art)}.html" class="btn btn-outline-gold" style="padding:6px 14px; font-size:0.82rem; font-weight:600; text-decoration:none;" onclick="event.stopPropagation()">
                             <i class="fas fa-book-reader"></i> Đọc Bài Viết
-                        </button>
+                        </a>
                         <a href="https://zalo.me/0968599951" target="_blank" class="btn btn-primary" style="padding:6px 12px; font-size:0.82rem;" onclick="event.stopPropagation()">
                             <i class="fab fa-whatsapp"></i> Hỏi A Thành
                         </a>

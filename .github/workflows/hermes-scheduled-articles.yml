@@ -1,17 +1,21 @@
-name: Hermes Scheduled Article Publisher (8h00 T2 - T4 - T6)
+name: Hermes Cloud SEO Auto-Publisher (08:30 VN Hàng Ngày)
 
 on:
   schedule:
-    # 01:00 UTC = 08:00 AM VN (UTC+7) vào Thứ 2, Thứ 4, Thứ 6
-    - cron: '0 1 * * 1,3,5'
-  # Cho phép bấm nút chạy thử nghiệm thủ công bất cứ lúc nào
+    # 01:30 UTC = 08:30 AM VN (UTC+7) hàng ngày — tự bỏ qua nếu Hermes Local 08:00 đã đăng trong ngày
+    - cron: '30 1 * * *'
   workflow_dispatch:
+    inputs:
+      force_publish:
+        description: 'Ép đăng thêm 1 bài ngay cả khi hôm nay đã có bài (true/false)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
 
 jobs:
-  publish-article:
+  publish-seo-article:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Mã Nguồn
@@ -19,22 +23,24 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Cài Đặt Môi Trường Node.js
+      - name: Cài Đặt Môi Trường Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Chạy Hermes Cron Runner (Tạo & Xuất Bản Bài Chuẩn SEO)
+      - name: Chạy Cloud SEO Publisher (Quality Gate + Static HTML + Sitemap + RSS + IndexNow)
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE_PUBLISH: ${{ github.event.inputs.force_publish || 'false' }}
         run: |
-          node scripts/hermes_cron_runner.js
+          node scripts/cloud_seo_publisher.mjs
 
-      - name: Tự Động Commit & Push Lên Website
+      - name: Tự Động Commit & Push Lên GitHub Pages
         run: |
           git config --local user.email "hermes-bot@thietbidien-bacninh.com"
-          git config --local user.name "Hermes Auto-Article Bot"
-          git add js/app.js
-          git diff --quiet && git diff --staged --quiet || git commit -m "feat(hermes-cron): Tu dong dang bai viet chuan SEO dinh ky (8h00 T2-T4-T6)"
+          git config --local user.name "Hermes Cloud SEO Bot"
+          git add js/articles-data.js index.html bai-viet/ danh-muc/ sitemap.xml rss.xml
+          git diff --quiet && git diff --staged --quiet || git commit -m "feat(seo-cloud): Tu dong dang bai chuan SEO + cap nhat sitemap & rss"
           git push origin main

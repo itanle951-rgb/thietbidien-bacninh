@@ -86,13 +86,31 @@ function loadExistingArticles() {
   return { txt, titles, dates, images };
 }
 
+function normWordSet(s) {
+  const stop = new Set(['cho', 'tai', 'bac', 'ninh', 'cua', 'voi', 'cac', 'nhung', 'khi', 'nhu', 'the', 'nao', 'hay', 'trong', 'theo', 'moi', 'nhat', 'chinh', 'hang', 'thiet', 'dien']);
+  return new Set(
+    String(s || '')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+      .toLowerCase().replace(/[^a-z0-9\s]/g, ' ')
+      .split(/\s+/).filter(w => w.length >= 2 && !stop.has(w))
+  );
+}
+
+function titleJaccard(a, b) {
+  const sa = normWordSet(a), sb = normWordSet(b);
+  if (!sa.size || !sb.size) return 0;
+  let inter = 0;
+  for (const w of sa) if (sb.has(w)) inter++;
+  return inter / (sa.size + sb.size - inter);
+}
+
 function pickNextTopic(existingTitles) {
-  const joined = existingTitles.join(' | ').toLowerCase();
   const dayIdx = Math.floor(Date.now() / 86400000) % TOPICS.length;
   const ordered = [...TOPICS.slice(dayIdx), ...TOPICS.slice(0, dayIdx)];
   for (const cand of ordered) {
-    const words = (cand.toLowerCase().match(/[a-z0-9\u00C0-\u1EF9]{4,}/g) || []).slice(0, 3);
-    if (words.length && !words.every(w => joined.includes(w))) return cand;
+    const isDup = existingTitles.some(old => titleJaccard(cand, old) >= 0.35);
+    if (!isDup) return cand;
   }
   return ordered[0];
 }
@@ -125,7 +143,7 @@ Yêu cầu bắt buộc:
 
 Trả về JSON hợp lệ với 4 key: title, category, summary, content_html.`;
 
-  const models = ['gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-flash-lite-latest'];
+  const models = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash', 'gemini-flash-lite-latest', 'gemini-flash-latest'];
   for (const m of models) {
     try {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${GEMINI_API_KEY}`, {
@@ -136,11 +154,22 @@ Trả về JSON hợp lệ với 4 key: title, category, summary, content_html.`
           generationConfig: { responseMimeType: 'application/json', temperature: 0.7 }
         })
       });
-      if (!res.ok) continue;
+      if (!res.ok) {
+        const errBody = await res.text();
+        console.warn(`[!] Model ${m} HTTP ${res.status}: ${errBody.slice(0, 180)}`);
+        continue;
+      }
       const data = await res.json();
-      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      let raw = (data?.candidates?.[0]?.content?.parts?.[0]?.text || '').trim();
+      raw = raw.replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/\s*```$/i, '').trim();
+      const firstBrace = raw.indexOf('{');
+      const lastBrace = raw.lastIndexOf('}');
+      if (firstBrace !== -1 && lastBrace > firstBrace) raw = raw.slice(firstBrace, lastBrace + 1);
       const parsed = JSON.parse(raw);
-      if (parsed && parsed.title && parsed.content_html) return parsed;
+      if (parsed && parsed.title && parsed.content_html) {
+        console.log(`[OK] Sinh bài thành công bằng model ${m}`);
+        return parsed;
+      }
     } catch (e) {
       console.warn(`[!] Model ${m} lỗi:`, e.message);
     }

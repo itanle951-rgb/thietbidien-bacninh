@@ -271,8 +271,66 @@ const BRAND_LANDING_PAGES = [
 const todayIso = new Date().toISOString().slice(0, 10);
 const outArticlesDir = path.join(ROOT, 'bai-viet');
 const outCategoryDir = path.join(ROOT, 'danh-muc');
+const outAreaDir = path.join(ROOT, 'khu-vuc');
 fs.mkdirSync(outArticlesDir, { recursive: true });
 fs.mkdirSync(outCategoryDir, { recursive: true });
+fs.mkdirSync(outAreaDir, { recursive: true });
+
+// ============================================================================
+// 5 TRANG ĐÍCH ĐỊA PHƯƠNG THEO HUYỆN & KCN BẮC NINH (LOCAL PROGRAMMATIC SEO)
+// ============================================================================
+const LOCAL_AREA_PAGES = [
+  {
+    slug: 'thiet-bi-dien-tu-son',
+    areaName: 'TP. Từ Sơn & KCN VSIP Bắc Ninh',
+    title: 'Tổng Kho Thiết Bị Điện Tại TP. Từ Sơn Bắc Ninh — Giao Nhanh 2H',
+    h1: 'Tổng Kho Thiết Bị Điện Chính Hãng Tại TP. Từ Sơn, Bắc Ninh',
+    keywords: 'thiết bị điện từ sơn, dây điện trần phú từ sơn, cửa hàng thiết bị điện từ sơn bắc ninh, công tắc brena từ sơn, thiết bị điện duy phong',
+    description: 'Cung cấp 1.648+ mã dây điện Trần Phú, Cadisun, công tắc Brena, Panasonic, đèn LED Rạng Đông giao hỏa tốc 2H tới TP. Từ Sơn, Đồng Kỵ, Đình Bảng, KCN VSIP Bắc Ninh. Zalo 0968.599.951.',
+    intro: 'Tổng Kho Thiết Bị Điện Duy Phong (549 Ngô Gia Tự, TP. Bắc Ninh) phục vụ giao hỏa tốc trong 1–2 giờ tới toàn bộ phường/xã tại TP. Từ Sơn (Đình Bảng, Đồng Kỵ, Tân Hồng, Đông Ngàn, Phù Khê, Châu Khê) và KCN VSIP Bắc Ninh. Đầy đủ dây cáp Trần Phú, Cadisun, mặt kính Brena cao cấp cho nhà phố, biệt thự và showroom gỗ mỹ nghệ.',
+    focusBrands: ['Trần Phú', 'Brena', 'Panasonic', 'Rạng Đông', 'LS']
+  },
+  {
+    slug: 'vat-tu-dien-kcn-yen-phong',
+    areaName: 'KCN Yên Phong & Huyện Yên Phong',
+    title: 'Cung Cấp Vật Tư Điện KCN Yên Phong Bắc Ninh — Đầy Đủ CO/CQ',
+    h1: 'Cung Cấp Vật Tư Điện Công Trình & Nhà Xưởng KCN Yên Phong Bắc Ninh',
+    keywords: 'vật tư điện kcn yên phong, thiết bị điện yên phong bắc ninh, cáp điện 3 pha yên phong, aptomat ls yên phong, đèn highbay mpe yên phong',
+    description: 'Tổng kho phân phối cáp động lực 3 pha Cadisun, cáp ngầm DSTA, Aptomat MCCB LS, Schneider, đèn Highbay MPE & Rạng Đông giao hỏa tốc vào KCN Yên Phong I, II-C và thị trấn Chờ. Đủ CO/CQ. Zalo 0968.599.951.',
+    intro: 'Đáp ứng tiến độ khắt khe của các nhà thầu cơ điện M&E, xưởng phụ trợ Samsung và khu nhà trọ công nhân tại KCN Yên Phong (Yên Trung, Long Châu, Đông Phong, Thị trấn Chờ). Kho Duy Phong luôn sẵn cáp đồng Cadisun/Trần Phú, thiết bị đóng cắt LS/Schneider, đèn Highbay nhà xưởng kèm đầy đủ chứng chỉ CO/CQ.',
+    focusBrands: ['Cadisun', 'LS', 'MPE', 'Rạng Đông', 'Sino']
+  },
+  {
+    slug: 'vat-tu-dien-kcn-que-vo',
+    areaName: 'KCN Quế Võ 1, 2, 3 & TX. Quế Võ',
+    title: 'Cung Cấp Vật Tư Điện KCN Quế Võ 1, 2, 3 Bắc Ninh — Giá Tổng Kho',
+    h1: 'Tổng Kho Vật Tư Điện Nhà Xưởng & Dân Dụng Tại TX. Quế Võ, Bắc Ninh',
+    keywords: 'vật tư điện kcn quế võ, thiết bị điện quế võ bắc ninh, dây cáp điện quế võ, đèn nhà xưởng quế võ, thiết bị điện duy phong',
+    description: 'Giao vật tư điện hỏa tốc 30–90 phút tới KCN Quế Võ 1, 2, 3, Phố Mới, Phương Liễu, Nam Sơn. Sẵn 1.648+ mã dây Cadisun, Trần Phú, LS, Schneider, Rạng Đông, Sino, Brena. Zalo 0968.599.951.',
+    intro: 'Nằm ngay trục kết nối từ TP. Bắc Ninh đi TX. Quế Võ, đội xe kho Thiết Bị Điện Duy Phong giao hàng liên tục mỗi ngày tới KCN Quế Võ 1–2–3, Phố Mới, Phương Liễu, Bồng Lai, Đại Xuân. Hỗ trợ bóc tách bảng kê BOQ trong 30 phút, chiết khấu 5%–15% và thu hồi 100% vật tư nguyên hộp dư.',
+    focusBrands: ['Cadisun', 'Trần Phú', 'LS', 'Rạng Đông', 'Vinakip']
+  },
+  {
+    slug: 'thiet-bi-dien-tien-du-tien-son',
+    areaName: 'Huyện Tiên Du & KCN Tiên Sơn, Đại Đồng',
+    title: 'Thiết Bị Điện Tiên Du & KCN Tiên Sơn, Đại Đồng Hoàn Sơn Bắc Ninh',
+    h1: 'Tổng Kho Thiết Bị Điện Chính Hãng Tại Tiên Du & KCN Tiên Sơn Bắc Ninh',
+    keywords: 'thiết bị điện tiên du, vật tư điện kcn tiên sơn, vật tư điện đại đồng hoàn sơn, dây điện chính hãng tiên du, thiết bị điện duy phong',
+    description: 'Phân phối dây cáp điện, công tắc ổ cắm, đèn LED và thiết bị đóng cắt chính hãng giao nhanh tới Thị trấn Lim, Nội Duệ, Hoàn Sơn, KCN Tiên Sơn, KCN Đại Đồng – Hoàn Sơn. Zalo 0968.599.951.',
+    intro: 'Phục vụ nhanh chóng cho chủ nhà xây mới và các đội thợ điện tại Thị trấn Lim, Nội Duệ, Liên Bão, Tân Chi cùng các nhà máy trong KCN Tiên Sơn và KCN Đại Đồng – Hoàn Sơn. Cam kết 100% hàng chính hãng có tem QR xác thực nhà máy, báo giá minh bạch qua Zalo 0968.599.951.',
+    focusBrands: ['Trần Phú', 'Panasonic', 'Brena', 'Sino', 'Rạng Đông']
+  },
+  {
+    slug: 'thiet-bi-dien-thuan-thanh-bac-ninh',
+    areaName: 'TX. Thuận Thành & KCN Thuận Thành 2, 3',
+    title: 'Tổng Kho Thiết Bị Điện Tại Thuận Thành Bắc Ninh — Giao Tận Công Trình',
+    h1: 'Cung Cấp Thiết Bị Điện Xây Nhà & KCN Tại TX. Thuận Thành, Bắc Ninh',
+    keywords: 'thiết bị điện thuận thành, dây điện trần phú thuận thành, vật tư điện kcn thuận thành bắc ninh, cửa hàng thiết bị điện thuận thành',
+    description: 'Tổng kho Duy Phong giao vật tư điện chính hãng tận chân công trình tại Hồ, Gia Đông, Song Hồ, Thanh Khương, KCN Thuận Thành 2 & 3. Đủ 1.648+ mã Trần Phú, Cadisun, Brena, Rạng Đông. Zalo 0968.599.951.',
+    intro: 'Đáp ứng nhu cầu xây dựng nhà phố, biệt thự và nhà xưởng bùng nổ tại TX. Thuận Thành (Phường Hồ, Gia Đông, Xuân Lâm, Ninh Xá, KCN Thuận Thành 2 & 3). Đặt hàng trọn gói tại Tổng Kho Duy Phong giúp chủ nhà tiết kiệm 10%–15% so với mua lẻ, giao xe kho tận chân công trình.',
+    focusBrands: ['Trần Phú', 'Cadisun', 'Brena', 'Rạng Đông', 'Điện Cơ Thống Nhất']
+  }
+];
 
 const articlesWithSlugs = articles.map(a => {
   const s = getSlug(a);
@@ -282,6 +340,7 @@ const articlesWithSlugs = articles.map(a => {
 
 const generatedArticleFiles = [];
 const generatedCategoryFiles = [];
+const generatedAreaFiles = [];
 const slugMap = {};
 
 // Liên kết nhanh 10 danh mục (dùng ở footer/sidebar bài viết & chéo danh mục)
@@ -739,6 +798,211 @@ for (const cat of BRAND_LANDING_PAGES) {
 }
 
 // ============================================================================
+// PHẦN 2.5: SINH 5 TRANG ĐÍCH ĐỊA PHƯƠNG HUYỆN & KCN BẮC NINH (khu-vuc/<slug>.html)
+// ============================================================================
+for (const area of LOCAL_AREA_PAGES) {
+  const canonicalUrl = `${DOMAIN}/khu-vuc/${area.slug}.html`;
+  const areaProds = [];
+  for (const b of area.focusBrands) {
+    const matches = products.filter(p => p.brand === b && Number(p.price) > 0).slice(0, 3);
+    areaProds.push(...matches);
+  }
+  const topProds = areaProds.slice(0, 12);
+
+  const serviceJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    serviceType: 'Phân phối & Giao hỏa tốc thiết bị điện chính hãng',
+    name: area.title,
+    description: area.description,
+    areaServed: { '@type': 'Place', name: area.areaName + ', Bắc Ninh' },
+    provider: {
+      '@type': 'HardwareStore',
+      name: 'Thiết Bị Điện Duy Phong',
+      url: `${DOMAIN}/`,
+      telephone: '+84968599951',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '549 Ngô Gia Tự, Phường Ninh Xá',
+        addressLocality: 'TP. Bắc Ninh',
+        addressRegion: 'Bắc Ninh',
+        addressCountry: 'VN'
+      }
+    }
+  }, null, 2);
+
+  const breadcrumbJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang Chủ', item: `${DOMAIN}/` },
+      { '@type': 'ListItem', position: 2, name: area.areaName, item: canonicalUrl }
+    ]
+  }, null, 2);
+
+  const areaRowsHtml = topProds.map((p, i) => `
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.08);">
+      <td style="padding:9px 8px; color:#94A3B8; text-align:center;">${i + 1}</td>
+      <td style="padding:9px 8px; color:#FFF8F0; font-weight:600;">${escHtml(p.name)}</td>
+      <td style="padding:9px 8px; color:#FCD34D; white-space:nowrap;">${escHtml(p.brand)}</td>
+      <td style="padding:9px 8px; color:#CBD5E1; white-space:nowrap;">${escHtml(p.unit || 'Cái')}</td>
+      <td style="padding:9px 8px; text-align:right; color:#FDE68A; font-weight:800; white-space:nowrap;">${formatVnd(p.price)}</td>
+    </tr>
+  `).join('');
+
+  const areaHtml = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${escHtml(area.title)} | Thiết Bị Điện Duy Phong</title>
+    <meta name="description" content="${escHtml(area.description)}">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="${escHtml(area.keywords)}">
+    <link rel="canonical" href="${canonicalUrl}">
+    <link rel="alternate" type="application/rss+xml" title="Thiết Bị Điện Duy Phong RSS" href="${DOMAIN}/rss.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="${canonicalUrl}">
+    <meta property="og:title" content="${escHtml(area.title)}">
+    <meta property="og:description" content="${escHtml(area.description)}">
+    <meta property="og:image" content="${DOMAIN}/assets/images/cua-hang-mat-tien.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css?v=20261217_local">
+    <script type="application/ld+json">${serviceJsonLd}</script>
+    <script type="application/ld+json">${breadcrumbJsonLd}</script>
+    <style>
+        .area-hero { background: linear-gradient(145deg, #1A130F 0%, #261C15 100%); border-bottom: 1px solid var(--border-gold); padding: 28px 0 24px; }
+        .area-hero h1 { font-size: 1.72rem; font-weight: 800; color: #FFF8F0; margin: 10px 0; line-height: 1.35; }
+        .area-hero p { color: #E8D5C4; font-size: 0.94rem; line-height: 1.65; max-width: 840px; }
+        .area-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+        .area-card { background: #1C1612; border: 1px solid rgba(224,159,62,0.3); border-radius: 12px; padding: 16px; }
+        .area-box { margin: 20px 0 32px; padding: 20px; background: #1C1612; border: 1.5px solid var(--border-gold); border-radius: 14px; }
+        .area-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .area-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 540px; }
+        @media (max-width: 768px) {
+            .area-hero h1 { font-size: 1.3rem; }
+            .area-grid-3 { grid-template-columns: 1fr; }
+            .area-box { padding: 14px 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-left">
+                <span class="topbar-badge"><i class="fas fa-truck-fast"></i> GIAO HỎA TỐC 2H TẠI ${escHtml(area.areaName.toUpperCase())}</span>
+                <span class="topbar-item"><i class="fas fa-map-marker-alt"></i> ${ADDRESS}</span>
+                <a href="tel:${HOTLINE_TEL}" class="topbar-item"><i class="fas fa-phone-volume"></i> Hotline: <strong>${HOTLINE_DISPLAY}</strong></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../" class="brand-wrap"><img src="../assets/images/logo.svg" alt="Thiết Bị Điện Duy Phong" style="height: 46px; width: auto;"></a>
+            <nav class="header-nav">
+                <a href="../"><i class="fas fa-home"></i> Trang Chủ</a>
+                <a href="../#catalog-section"><i class="fas fa-boxes-stacked"></i> Sản Phẩm</a>
+                <a href="../#estimator-section"><i class="fas fa-ruler-combined"></i> Dự Toán m²</a>
+                <a href="../bai-viet/"><i class="fas fa-newspaper"></i> Bài Viết</a>
+                <a href="../#boq-section"><i class="fas fa-calculator"></i> Báo Giá</a>
+            </nav>
+            <div class="header-actions">
+                <a href="${ZALO_URL}" target="_blank" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Zalo: ${HOTLINE_DISPLAY}</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="area-hero">
+        <div class="container">
+            <nav style="font-size:0.84rem; color:#94A3B8; margin-bottom:8px;">
+                <a href="../" style="color:var(--primary-light); text-decoration:none;">Trang Chủ</a> &rsaquo; <span>Khu Vực Giao Hàng</span> &rsaquo; <span>${escHtml(area.areaName)}</span>
+            </nav>
+            <span style="display:inline-block; background:rgba(224,159,62,0.2); color:#FCD34D; padding:4px 12px; border-radius:999px; font-size:0.78rem; font-weight:700;">TỔNG KHO DUY PHONG • PHỤC VỤ ${escHtml(area.areaName.toUpperCase())}</span>
+            <h1>${escHtml(area.h1)}</h1>
+            <p>${escHtml(area.intro)}</p>
+            <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+                <a href="${ZALO_URL}" target="_blank" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Nhận Báo Giá Giao Tận Nơi (Zalo)</a>
+                <a href="../#estimator-section" class="btn btn-outline-gold"><i class="fas fa-ruler-combined"></i> Tính Dự Toán Vật Tư Theo m²</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="area-grid-3">
+            <div class="area-card">
+                <div style="color:#FCD34D; font-weight:800; margin-bottom:6px;"><i class="fas fa-truck-fast"></i> Giao Hỏa Tốc Trong 2 Giờ</div>
+                <div style="font-size:0.86rem; color:#E8D5C4; line-height:1.55;">Xe tải kho Duy Phong chạy tuyến hằng ngày tới ${escHtml(area.areaName)}, giao tận chân công trình dân dụng và cổng KCN.</div>
+            </div>
+            <div class="area-card">
+                <div style="color:#FCD34D; font-weight:800; margin-bottom:6px;"><i class="fas fa-qrcode"></i> 100% Tem QR &amp; Đủ CO/CQ</div>
+                <div style="font-size:0.86rem; color:#E8D5C4; line-height:1.55;">Đầy đủ giấy xuất xưởng, kiểm định chất lượng CO/CQ nhà máy Trần Phú, Cadisun, LS, Schneider, Rạng Đông, Brena.</div>
+            </div>
+            <div class="area-card">
+                <div style="color:#FCD34D; font-weight:800; margin-bottom:6px;"><i class="fas fa-rotate-left"></i> Thu Hồi Hàng Dư 100%</div>
+                <div style="font-size:0.86rem; color:#E8D5C4; line-height:1.55;">Chủ nhà &amp; thợ điện tại ${escHtml(area.areaName)} hoàn toàn yên tâm: dây nguyên cuộn hoặc thiết bị nguyên hộp dư được nhập lại 100%.</div>
+            </div>
+        </div>
+
+        <section class="area-box">
+            <h2 style="font-size:1.18rem; color:#FCD34D; margin:0 0 12px;"><i class="fas fa-tags"></i> Bảng Giá Vật Tư Điện Phổ Biến Giao Tại ${escHtml(area.areaName)}</h2>
+            <div class="area-table-wrap">
+                <table class="area-table">
+                    <thead>
+                        <tr style="border-bottom:1.5px solid rgba(224,159,62,0.45); color:#FCD34D; text-align:left;">
+                            <th style="padding:9px 8px; width:44px; text-align:center;">STT</th>
+                            <th style="padding:9px 8px;">Sản phẩm chính hãng</th>
+                            <th style="padding:9px 8px;">Thương hiệu</th>
+                            <th style="padding:9px 8px;">ĐVT</th>
+                            <th style="padding:9px 8px; text-align:right;">Giá tham khảo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${areaRowsHtml}
+                    </tbody>
+                </table>
+            </div>
+            <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+                <span style="font-size:0.86rem; color:#CBD5E1;">Chiết khấu riêng <strong>5% – 15%</strong> theo khối lượng công trình.</span>
+                <a href="${ZALO_URL}" target="_blank" class="btn btn-gold"><i class="fab fa-whatsapp"></i> Gửi Bảng Kê Nhận Giá Sỉ Zalo</a>
+            </div>
+        </section>
+
+        <section style="margin-bottom:28px;">
+            <h2 style="font-size:1.08rem; color:#FFF8F0; margin-bottom:10px;">Khu Vực Giao Hàng Khác Tại Bắc Ninh:</h2>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                ${LOCAL_AREA_PAGES.map(o => `<a href="${o.slug}.html" style="display:inline-block; padding:7px 14px; border-radius:999px; border:1px solid ${o.slug === area.slug ? '#FCD34D' : 'rgba(224,159,62,0.35)'}; background:${o.slug === area.slug ? 'rgba(224,159,62,0.22)' : '#1C1612'}; color:#FCD34D; font-size:0.82rem; font-weight:700; text-decoration:none;">${escHtml(o.areaName)}</a>`).join('\n')}
+            </div>
+        </section>
+
+        <section style="margin-bottom:40px;">
+            <h2 style="font-size:1.08rem; color:#FFF8F0; margin-bottom:10px;">Tra Cứu Bảng Giá Theo Thương Hiệu:</h2>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                ${categoryLinksHtml}
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div style="border-top: 1px solid var(--border-subtle); padding-top: 18px; text-align: center; font-size: 0.82rem; color: var(--text-muted);">
+                © 2026 Thiết Bị Điện Duy Phong • ${ADDRESS} • Hotline/Zalo: ${HOTLINE_DISPLAY}
+            </div>
+        </div>
+    </footer>
+</body>
+</html>`;
+
+  fs.writeFileSync(path.join(outAreaDir, `${area.slug}.html`), areaHtml, 'utf8');
+  generatedAreaFiles.push(`khu-vuc/${area.slug}.html`);
+}
+
+// ============================================================================
 // PHẦN 3: BƠM DANH SÁCH LINK TĨNH VÀO bai-viet/index.html ĐỂ GOOGLEBOT ĐỌC NGAY
 // ============================================================================
 const articlesIndexPath = path.join(outArticlesDir, 'index.html');
@@ -777,6 +1041,9 @@ const sitemapUrls = [
   `  <url>\n    <loc>${DOMAIN}/bai-viet/</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>`,
   ...BRAND_LANDING_PAGES.map(c =>
     `  <url>\n    <loc>${DOMAIN}/danh-muc/${c.slug}.html</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`
+  ),
+  ...LOCAL_AREA_PAGES.map(a =>
+    `  <url>\n    <loc>${DOMAIN}/khu-vuc/${a.slug}.html</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`
   ),
   ...articlesWithSlugs.map(art =>
     `  <url>\n    <loc>${DOMAIN}/bai-viet/${art.slug}.html</loc>\n    <lastmod>${art.isoDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`
@@ -819,11 +1086,13 @@ const manifest = {
   builtAt: new Date().toISOString(),
   articleCount: generatedArticleFiles.length,
   categoryCount: generatedCategoryFiles.length,
+  areaCount: generatedAreaFiles.length,
   sitemapUrlCount: sitemapUrls.length,
   slugMap,
   articleFiles: generatedArticleFiles,
-  categoryFiles: generatedCategoryFiles
+  categoryFiles: generatedCategoryFiles,
+  areaFiles: generatedAreaFiles
 };
 fs.writeFileSync(path.join(__dirname, '.seo_build_manifest.json'), JSON.stringify(manifest, null, 2), 'utf8');
 
-console.log(`Generated ${generatedArticleFiles.length} static articles + ${generatedCategoryFiles.length} brand landing pages + rss.xml + sitemap.xml (${sitemapUrls.length} URLs)!`);
+console.log(`Generated ${generatedArticleFiles.length} static articles + ${generatedCategoryFiles.length} brand pages + ${generatedAreaFiles.length} local area pages + rss.xml + sitemap.xml (${sitemapUrls.length} URLs)!`);

@@ -11,6 +11,8 @@ const INDEXNOW_KEY = 'duyphongbacninh2026indexnowkey0968599951';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || '';
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || '';
+const FB_PAGE_ID = (process.env.FB_PAGE_ID || '').trim();
+const FB_PAGE_ACCESS_TOKEN = (process.env.FB_PAGE_ACCESS_TOKEN || '').trim();
 
 const TOPICS = [
   'Thiết Bị Điện Duy Phong 549 Ngô Gia Tự Bắc Ninh: Địa chỉ tổng kho vật tư điện chính hãng giá gốc',
@@ -195,6 +197,45 @@ async function pingIndexNow(urls) {
   }
 }
 
+async function publishToFacebookPage(artObj, liveUrl) {
+  if (!FB_PAGE_ID || !FB_PAGE_ACCESS_TOKEN) {
+    console.log('[i] Chưa cấu hình FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN — bỏ qua đăng Fanpage Facebook.');
+    return '';
+  }
+  const message =
+    `⚡ ${artObj.title}\n\n` +
+    `${artObj.summary}\n\n` +
+    `👉 Xem chi tiết & bảng giá thực tế tại đây:\n${liveUrl}\n\n` +
+    `🏪 TỔNG KHO THIẾT BỊ ĐIỆN DUY PHONG — 1.648+ MÃ CHÍNH HÃNG\n` +
+    `📍 549 Ngô Gia Tự, P. Ninh Xá, TP. Bắc Ninh\n` +
+    `📞 Hotline / Zalo báo giá chiết khấu: 0968.599.951\n` +
+    `🚚 Giao hỏa tốc 2H TP. Bắc Ninh, Từ Sơn, KCN Yên Phong, Quế Võ, Tiên Sơn!\n\n` +
+    `#ThietBiDienDuyPhong #ThietBiDienBacNinh #DayDienTranPhu #DayDienCadisun #CongTacBrena #DenLedRangDong`;
+
+  try {
+    const body = new URLSearchParams({
+      message,
+      link: liveUrl,
+      access_token: FB_PAGE_ACCESS_TOKEN
+    });
+    const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body
+    });
+    const data = await res.json();
+    if (res.ok && data.id) {
+      const fbUrl = `https://www.facebook.com/${data.id}`;
+      console.log(`[✓] Đã tự động đăng Fanpage Facebook: ${fbUrl}`);
+      return fbUrl;
+    }
+    console.warn('[!] Facebook Graph API warning:', JSON.stringify(data).slice(0, 200));
+  } catch (e) {
+    console.warn('[!] Facebook auto-post warning:', e.message);
+  }
+  return '';
+}
+
 async function sendTelegram(msg) {
   if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_CHAT_ID) return;
   try {
@@ -274,7 +315,9 @@ async function main() {
   const liveUrl = slug ? `${DOMAIN}/bai-viet/${slug}.html` : `${DOMAIN}/bai-viet/`;
 
   await pingIndexNow([liveUrl, `${DOMAIN}/bai-viet/`, `${DOMAIN}/`]);
-  await sendTelegram(`☁️ <b>[CLOUD SEO] ĐÃ TỰ ĐỘNG ĐĂNG BÀI MỚI (${vnDate})</b>\n\n📰 <b>${newObj.title}</b>\n🔗 ${liveUrl}\n✅ Quality Gate: PASS (${plainWords} từ) • IndexNow: Đã ping`);
+  const fbUrl = await publishToFacebookPage(newObj, liveUrl);
+  const fbLine = fbUrl ? `\n📘 Fanpage: ${fbUrl}` : '';
+  await sendTelegram(`☁️ <b>[CLOUD SEO] ĐÃ TỰ ĐỘNG ĐĂNG BÀI MỚI (${vnDate})</b>\n\n📰 <b>${newObj.title}</b>\n🔗 ${liveUrl}${fbLine}\n✅ Quality Gate: PASS (${plainWords} từ) • IndexNow: Đã ping`);
   console.log(`[✓] Cloud SEO Publisher hoàn tất: ${liveUrl}`);
 }
 

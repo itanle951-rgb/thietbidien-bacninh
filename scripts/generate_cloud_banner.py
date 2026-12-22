@@ -64,6 +64,14 @@ def load_font(size: int, bold: bool = True):
 
 
 def pick_bg_path(title: str, category: str) -> Path:
+    # Ưu tiên ảnh chụp thật tại kho 549 Ngô Gia Tự nếu đã có trong assets/images/real-warehouse/
+    real_dir = ROOT / "assets" / "images" / "real-warehouse"
+    if real_dir.exists():
+        real_imgs = sorted([p for p in real_dir.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}])
+        if real_imgs:
+            idx = abs(hash(title)) % len(real_imgs)
+            return real_imgs[idx]
+
     hay = f"{title} {category}".lower()
     for keys, imgs in TOPIC_BG_RULES:
         if any(k in hay for k in keys):

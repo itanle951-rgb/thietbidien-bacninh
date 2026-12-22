@@ -592,24 +592,24 @@
                     <i class="fas fa-chart-line"></i> 1. Dữ Liệu Khách Vào Web
                     <span class="badge-count" id="badgeTrafficCount" style="background: var(--accent-cyan); color:#000;">0</span>
                 </button>
+                <button type="button" class="tab-btn" data-tab="tab-quotes" onclick="switchTab('tab-quotes')">
+                    <i class="fas fa-phone-volume"></i> 2. SĐT Khách &amp; Báo Giá
+                    <span class="badge-count" id="badgeQuoteCount">0</span>
+                </button>
                 <button type="button" class="tab-btn" data-tab="tab-products" onclick="switchTab('tab-products')">
-                    <i class="fas fa-boxes-stacked"></i> 2. Quản Lý Sản Phẩm & Ảnh
+                    <i class="fas fa-boxes-stacked"></i> 3. Quản Lý Sản Phẩm &amp; Ảnh
                     <span class="badge-count" id="badgeProductCount" style="background: var(--primary); color:#000;">0</span>
                 </button>
                 <button type="button" class="tab-btn" data-tab="tab-articles" onclick="switchTab('tab-articles')">
-                    <i class="fas fa-newspaper"></i> 3. Quản Lý Bài Viết / Cẩm Nang
+                    <i class="fas fa-newspaper"></i> 4. Quản Lý Bài Viết / Cẩm Nang
                     <span class="badge-count" id="badgeArticleCount" style="background: var(--accent-amber); color:#000;">0</span>
-                </button>
-                <button type="button" class="tab-btn" data-tab="tab-quotes" onclick="switchTab('tab-quotes')">
-                    <i class="fas fa-phone-volume"></i> 4. SĐT Khách &amp; Báo Giá
-                    <span class="badge-count" id="badgeQuoteCount">0</span>
                 </button>
                 <button type="button" class="tab-btn" data-tab="tab-agents" onclick="switchTab('tab-agents')">
                     <i class="fas fa-network-wired"></i> 5. Tổng Hành Dinh Agents
                     <span class="badge-count" style="background: #10B981; color:#000; font-weight:700;">5 TEAMS</span>
                 </button>
                 <button type="button" class="tab-btn" data-tab="tab-settings" onclick="switchTab('tab-settings')">
-                    <i class="fas fa-sliders"></i> 6. Cài Đặt & Đổi Mật Khẩu
+                    <i class="fas fa-sliders"></i> 6. Cài Đặt &amp; Đổi Mật Khẩu
                 </button>
             </div>
         </div>
@@ -979,16 +979,16 @@
                         </div>
 
                         <div class="table-wrap">
-                            <table class="admin-table" id="phoneLeadsTable">
+                            <table class="admin-table" id="phoneLeadsTable" style="min-width: 960px;">
                                 <thead>
-                                    <tr>
-                                        <th style="width: 48px; text-align: center;">STT</th>
-                                        <th>Thời Gian</th>
-                                        <th>Số Điện Thoại / Zalo</th>
-                                        <th>Vị Trí / Khu Vực Khách</th>
-                                        <th>Nguồn &amp; Nhu Cầu</th>
-                                        <th>Trạng Thái</th>
-                                        <th>Liên Hệ Nhanh</th>
+                                    <tr style="background: #251C16;">
+                                        <th style="width: 48px; text-align: center; background: #251C16; color: #FCD34D;">STT</th>
+                                        <th style="min-width: 120px; background: #251C16; color: #FCD34D;">Thời Gian</th>
+                                        <th style="min-width: 180px; background: #251C16; color: #FCD34D;">Số Điện Thoại / Zalo</th>
+                                        <th style="min-width: 230px; background: #251C16; color: #FCD34D;">Vị Trí / Khu Vực Khách</th>
+                                        <th style="min-width: 230px; background: #251C16; color: #FCD34D;">Nguồn &amp; Nhu Cầu</th>
+                                        <th style="min-width: 135px; background: #251C16; color: #FCD34D;">Trạng Thái</th>
+                                        <th style="min-width: 140px; background: #251C16; color: #FCD34D;">Liên Hệ Nhanh</th>
                                     </tr>
                                 </thead>
                                 <tbody id="phoneLeadsTableBody">
@@ -2221,8 +2221,8 @@
                         ${item.ipLocation && !item.location.includes(item.ipLocation) ? `<div style="font-size:0.74rem; color:var(--accent-cyan);">Vị trí IP: ${item.ipLocation}</div>` : ''}
                     </td>
                     <td>
-                        <span class="badge-pill" style="background:rgba(224,159,62,0.16); color:var(--primary-light); font-size:0.74rem;">${item.channel}</span>
-                        ${item.notes ? `<div style="font-size:0.76rem; color:var(--text-secondary); margin-top:3px; max-width:260px;">${item.notes}</div>` : ''}
+                        <span class="badge-pill" style="background:rgba(224,159,62,0.18); color:var(--primary-light); font-size:0.74rem; white-space:nowrap; display:inline-block;">${item.channel}</span>
+                        ${item.notes ? `<div style="font-size:0.78rem; color:var(--text-secondary); margin-top:5px; line-height:1.45;">${item.notes}</div>` : ''}
                     </td>
                     <td>
                         <select class="form-control" style="width:auto; padding:5px 8px; font-size:0.8rem;" onchange="updatePhoneLeadStatus('${item.id}', '${item.source}', this.value)">

@@ -14,6 +14,14 @@ const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || '';
 const FB_PAGE_ID = (process.env.FB_PAGE_ID || '').trim();
 const FB_PAGE_ACCESS_TOKEN = (process.env.FB_PAGE_ACCESS_TOKEN || '').trim();
 
+const PRIORITY_TOPICS = [
+  'Mặt ổ cắm và mặt công tắc âm tường: Cách chọn Brena, Panasonic, Sino bền đẹp chống lỏng phích',
+  'Quạt Điện Cơ Thống Nhất (Vinawind) chính hãng tại Bắc Ninh: Bảng giá quạt trần, quạt treo tường 2026',
+  'Thiết bị điện Bắc Ninh mua ở đâu uy tín? Top tiêu chí chọn tổng kho vật tư xây nhà giá gốc',
+  'Dây điện chính hãng Trần Phú, Cadisun, Cadivi: Bảng giá & cách chọn đúng tiết diện không lo hàng giả',
+  'Công tắc ổ cắm Sino S18A, S19 và ống luồn dây điện cứng Sino SP: Bảng giá vật tư điện Bắc Ninh'
+];
+
 const TOPICS = [
   'Thiết Bị Điện Duy Phong 549 Ngô Gia Tự Bắc Ninh: Địa chỉ tổng kho vật tư điện chính hãng giá gốc',
   'Bảng giá dây điện Trần Phú 1.5mm2, 2.5mm2, 4.0mm2 mới nhất tại Bắc Ninh',
@@ -108,6 +116,11 @@ function titleJaccard(a, b) {
 }
 
 function pickNextTopic(existingTitles) {
+  // Ưu tiên phủ sạch 5 từ khóa mục tiêu còn thiếu trước tiên
+  for (const pCand of PRIORITY_TOPICS) {
+    const isDup = existingTitles.some(old => titleJaccard(pCand, old) >= 0.35);
+    if (!isDup) return pCand;
+  }
   const dayIdx = Math.floor(Date.now() / 86400000) % TOPICS.length;
   const ordered = [...TOPICS.slice(dayIdx), ...TOPICS.slice(0, dayIdx)];
   for (const cand of ordered) {
@@ -115,6 +128,33 @@ function pickNextTopic(existingTitles) {
     if (!isDup) return cand;
   }
   return ordered[0];
+}
+
+function slugifyImgName(s) {
+  return String(s || '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
+}
+
+function generateCloudCoverImage(title, category, existingImages) {
+  const slug = slugifyImgName(title) || `bai-viet-${Math.floor(Date.now() / 1000)}`;
+  const relImg = `assets/images/${slug}-${Math.floor(Date.now() / 1000)}.jpg`;
+  const absImg = path.join(ROOT, relImg);
+  const pyScript = path.join(ROOT, 'scripts', 'generate_cloud_banner.py');
+  if (fs.existsSync(pyScript)) {
+    for (const pyBin of ['python3', 'python']) {
+      try {
+        execFileSync(pyBin, [pyScript, '--title', title, '--category', category || 'Kỹ Thuật Điện', '--out', absImg], { stdio: 'inherit' });
+        if (fs.existsSync(absImg) && fs.statSync(absImg).size > 10000) {
+          return relImg;
+        }
+      } catch (e) {
+        // Thử binary python tiếp theo
+      }
+    }
+  }
+  return pickUniqueImage(existingImages);
 }
 
 function pickUniqueImage(existingImages) {
@@ -276,6 +316,7 @@ async function main() {
   }
 
   const artId = `art-${Math.floor(Date.now() / 1000)}`;
+  const coverImageRel = generateCloudCoverImage(art.title.trim(), (art.category || 'Kỹ Thuật Điện').trim(), images);
   const newObj = {
     id: artId,
     title: art.title.trim(),
@@ -283,7 +324,7 @@ async function main() {
     author: 'A Thành BN',
     createdAt: vnDate,
     summary: art.summary.trim(),
-    image: pickUniqueImage(images),
+    image: coverImageRel,
     content: art.content_html
   };
 

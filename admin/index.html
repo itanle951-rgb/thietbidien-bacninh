@@ -601,7 +601,7 @@
                     <span class="badge-count" id="badgeArticleCount" style="background: var(--accent-amber); color:#000;">0</span>
                 </button>
                 <button type="button" class="tab-btn" data-tab="tab-quotes" onclick="switchTab('tab-quotes')">
-                    <i class="fas fa-envelope-open-text"></i> 4. Hộp Thư Báo Giá Khách Gửi
+                    <i class="fas fa-phone-volume"></i> 4. SĐT Khách &amp; Báo Giá
                     <span class="badge-count" id="badgeQuoteCount">0</span>
                 </button>
                 <button type="button" class="tab-btn" data-tab="tab-agents" onclick="switchTab('tab-agents')">
@@ -954,14 +954,56 @@
 
 
                 <!-- =====================================================
-                     TAB 4: HỘP THƯ BÁO GIÁ KHÁCH HÀNG GỬI VỀ
+                     TAB 4: DANH SÁCH SĐT KHÁCH ĐỂ LẠI (KÈM VỊ TRÍ) & HỘP THƯ BÁO GIÁ
                      ===================================================== -->
                 <div class="tab-pane" id="tab-quotes">
+                    <!-- BẢNG 1: DANH SÁCH SĐT KHÁCH ĐỂ LẠI KÈM VỊ TRÍ (REAL-TIME CLOUD + LOCAL) -->
+                    <div class="panel" style="margin-bottom: 22px; border: 1.5px solid var(--border-gold);">
+                        <div class="panel-header" style="flex-wrap: wrap; gap: 12px;">
+                            <div>
+                                <h3 class="panel-title"><i class="fas fa-phone-volume" style="color: var(--primary-light);"></i> Danh Sách Số Điện Thoại Khách Để Lại (Kèm Vị Trí)</h3>
+                                <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 3px;">
+                                    Tự động gom mọi SĐT khách để lại từ Popup Báo Giá &amp; Bảng Báo Giá trên web (đồng bộ Cloud 24/7 + báo Telegram).
+                                    <span id="cloudLeadsSyncStatus" style="margin-left: 8px; color: var(--accent-cyan); font-weight: 600;"></span>
+                                </p>
+                            </div>
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <input type="text" id="phoneLeadSearchInput" class="form-control" style="width: 220px; padding: 7px 12px; font-size: 0.84rem;" placeholder="Tìm SĐT, vị trí, khu vực..." oninput="renderPhoneLeadsTable()">
+                                <button type="button" class="btn btn-cyan" style="padding: 7px 14px; font-size: 0.82rem;" onclick="syncCloudPhoneLeads(true)">
+                                    <i class="fas fa-rotate"></i> Đồng Bộ Cloud
+                                </button>
+                                <button type="button" class="btn btn-gold" style="padding: 7px 14px; font-size: 0.82rem;" onclick="exportPhoneLeadsCsv()">
+                                    <i class="fas fa-file-csv"></i> Xuất DS SĐT (.CSV)
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="table-wrap">
+                            <table class="admin-table" id="phoneLeadsTable">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 48px; text-align: center;">STT</th>
+                                        <th>Thời Gian</th>
+                                        <th>Số Điện Thoại / Zalo</th>
+                                        <th>Vị Trí / Khu Vực Khách</th>
+                                        <th>Nguồn &amp; Nhu Cầu</th>
+                                        <th>Trạng Thái</th>
+                                        <th>Liên Hệ Nhanh</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="phoneLeadsTableBody">
+                                    <tr><td colspan="7" style="text-align:center; padding:24px; color:var(--text-muted);">Đang tải danh sách SĐT khách hàng từ Cloud...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- BẢNG 2: CHI TIẾT PHIẾU BÁO GIÁ VẬT TƯ -->
                     <div class="panel">
                         <div class="panel-header">
                             <div>
-                                <h3 class="panel-title"><i class="fas fa-inbox"></i> Hộp Thư Báo Giá Của Khách Hàng</h3>
-                                <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 3px;">Tất cả đơn do khách hàng tự lên danh sách và gửi từ website.</p>
+                                <h3 class="panel-title"><i class="fas fa-inbox"></i> Chi Tiết Phiếu Báo Giá Vật Tư</h3>
+                                <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 3px;">Chi tiết từng danh mục vật tư trong đơn báo giá khách tự lập trên website.</p>
                             </div>
                             <div style="display: flex; gap: 8px;">
                                 <button type="button" class="btn btn-gold" style="padding: 7px 14px; font-size: 0.82rem;" onclick="exportAllQuotesExcel()">
@@ -1578,6 +1620,7 @@
             renderProducts();
             renderArticles();
             renderQuotes();
+            syncCloudPhoneLeads(false);
         }
 
         function showLogin() {
@@ -1627,6 +1670,9 @@
         function switchTab(tabId) {
             document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
             document.querySelectorAll('.tab-pane').forEach(p => p.classList.toggle('active', p.id === tabId));
+            if (tabId === 'tab-quotes') {
+                syncCloudPhoneLeads(false);
+            }
         }
 
         function updateBadges() {
@@ -2054,7 +2100,183 @@
         }
 
         // =============================================================
-        // 4. MODULE HỘP THƯ BÁO GIÁ CỦA KHÁCH HÀNG
+        // 4A. BẢNG DANH SÁCH SĐT KHÁCH ĐỂ LẠI KÈM VỊ TRÍ (CLOUD + LOCAL)
+        // =============================================================
+        const CLOUD_LEADS_API = 'https://itan-telegram-bot.onrender.com/api/leads';
+        const CLOUD_LEADS_STATUS_API = 'https://itan-telegram-bot.onrender.com/api/leads/status';
+        const CLOUD_LEADS_KEY = 'duyphong_admin_2026';
+        let cloudPhoneLeads = [];
+
+        function formatIsoToVn(isoStr) {
+            if (!isoStr) return '-';
+            try {
+                const d = new Date(isoStr);
+                if (!isNaN(d.getTime())) {
+                    return d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' ' + d.toLocaleDateString('vi-VN');
+                }
+            } catch (e) {}
+            return String(isoStr);
+        }
+
+        function getMergedPhoneLeads() {
+            const merged = [];
+            const seen = new Set();
+
+            // 1. Dữ liệu từ Cloud Render 24/7 (khách từ mọi điện thoại/máy tính)
+            (cloudPhoneLeads || []).forEach(c => {
+                const phone = String(c.customer_phone || '').replace(/\D/g, '');
+                const timeKey = String(c.received_at || '').slice(0, 16);
+                const dedupKey = phone + '|' + timeKey;
+                if (!phone || seen.has(dedupKey)) return;
+                seen.add(dedupKey);
+                merged.push({
+                    id: c.id || ('cloud_' + phone),
+                    source: 'cloud',
+                    time: formatIsoToVn(c.received_at),
+                    phone: phone,
+                    name: c.customer_name || 'Khách Website',
+                    location: c.location_display || c.address || c.ip_location || 'Bắc Ninh',
+                    ipLocation: c.ip_location || '',
+                    channel: c.customer_type || 'Website',
+                    notes: c.notes || '',
+                    status: c.status || 'Chờ gọi'
+                });
+            });
+
+            // 2. Gộp thêm dữ liệu localStorage (nếu có)
+            (adminState.quotes || []).forEach(q => {
+                const phone = String(q.customerPhone || '').replace(/\D/g, '');
+                if (!phone) return;
+                // Tránh trùng nếu Cloud vừa nhận đúng SĐT này trong danh sách
+                const existsInCloud = merged.some(m => m.phone === phone && m.source === 'cloud');
+                if (existsInCloud) return;
+                merged.push({
+                    id: q.id || ('local_' + phone),
+                    source: 'local',
+                    time: q.createdAt || '-',
+                    phone: phone,
+                    name: q.customerName || 'Khách Website',
+                    location: q.projectAddress || q.ipLocation || 'Bắc Ninh',
+                    ipLocation: q.ipLocation || '',
+                    channel: q.customerTypeLabel || 'Popup / Báo Giá',
+                    notes: q.notes || '',
+                    status: q.status || 'Chờ gọi'
+                });
+            });
+
+            return merged;
+        }
+
+        async function syncCloudPhoneLeads(manual = false) {
+            const statusEl = document.getElementById('cloudLeadsSyncStatus');
+            if (statusEl) statusEl.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Đang đồng bộ Cloud...';
+            try {
+                const res = await fetch(`${CLOUD_LEADS_API}?project=a-thanh-bn&key=${encodeURIComponent(CLOUD_LEADS_KEY)}&_t=${Date.now()}`, { cache: 'no-store' });
+                if (res.ok) {
+                    const data = await res.json();
+                    cloudPhoneLeads = Array.isArray(data.leads) ? data.leads : [];
+                    if (statusEl) {
+                        statusEl.innerHTML = `<i class="fas fa-cloud-check" style="color:var(--accent-green);"></i> Cloud Online (${cloudPhoneLeads.length} SĐT)`;
+                    }
+                    if (manual) showToast(`Đã đồng bộ ${cloudPhoneLeads.length} SĐT khách hàng từ Cloud!`);
+                } else {
+                    if (statusEl) statusEl.innerHTML = '<i class="fas fa-circle-info"></i> Đang dùng dữ liệu cục bộ';
+                }
+            } catch (e) {
+                if (statusEl) statusEl.innerHTML = '<i class="fas fa-circle-info"></i> Đang dùng dữ liệu cục bộ (Cloud đang khởi động)';
+            }
+            renderPhoneLeadsTable();
+        }
+
+        function renderPhoneLeadsTable() {
+            const tbody = document.getElementById('phoneLeadsTableBody');
+            if (!tbody) return;
+            const qSearch = (document.getElementById('phoneLeadSearchInput')?.value || '').trim().toLowerCase();
+            const allLeads = getMergedPhoneLeads();
+
+            // Cập nhật badge Tab 4 hiển thị tổng số SĐT/báo giá
+            const badgeEl = document.getElementById('badgeQuoteCount');
+            if (badgeEl) badgeEl.textContent = Math.max(allLeads.length, adminState.quotes.length);
+
+            const filtered = allLeads.filter(item => {
+                if (!qSearch) return true;
+                return `${item.phone} ${item.name} ${item.location} ${item.channel} ${item.notes}`.toLowerCase().includes(qSearch);
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:28px; color:var(--text-muted);"><i class="fas fa-phone-slash" style="margin-right:6px;"></i>Chưa có số điện thoại khách nào phù hợp. Khi khách điền SĐT ở Popup hoặc Bảng Báo Giá, hệ thống sẽ tự hiện tại đây kèm vị trí!</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map((item, idx) => `
+                <tr>
+                    <td style="text-align:center; color:var(--text-muted); font-weight:600;">${idx + 1}</td>
+                    <td style="white-space:nowrap; font-size:0.82rem; color:var(--text-secondary);">${item.time}</td>
+                    <td style="white-space:nowrap;">
+                        <strong style="color:var(--primary-light); font-size:0.98rem; letter-spacing:0.3px;">${item.phone}</strong>
+                        <div style="font-size:0.75rem; color:var(--text-muted);">${item.name}</div>
+                    </td>
+                    <td>
+                        <div style="color:#FFF8F0; font-weight:600;"><i class="fas fa-map-marker-alt" style="color:var(--primary); margin-right:5px;"></i>${item.location}</div>
+                        ${item.ipLocation && !item.location.includes(item.ipLocation) ? `<div style="font-size:0.74rem; color:var(--accent-cyan);">Vị trí IP: ${item.ipLocation}</div>` : ''}
+                    </td>
+                    <td>
+                        <span class="badge-pill" style="background:rgba(224,159,62,0.16); color:var(--primary-light); font-size:0.74rem;">${item.channel}</span>
+                        ${item.notes ? `<div style="font-size:0.76rem; color:var(--text-secondary); margin-top:3px; max-width:260px;">${item.notes}</div>` : ''}
+                    </td>
+                    <td>
+                        <select class="form-control" style="width:auto; padding:5px 8px; font-size:0.8rem;" onchange="updatePhoneLeadStatus('${item.id}', '${item.source}', this.value)">
+                            <option value="Chờ gọi" ${item.status === 'Chờ gọi' || item.status === 'Mới nhận' || item.status === 'Mới nhận - Chờ báo giá' ? 'selected' : ''}>🟡 Chờ gọi</option>
+                            <option value="Đã gọi" ${item.status === 'Đã gọi' || item.status === 'Đã gửi Zalo' ? 'selected' : ''}>🔵 Đã gọi / Zalo</option>
+                            <option value="Đã chốt" ${item.status === 'Đã chốt' || item.status === 'Đã chốt đơn' ? 'selected' : ''}>🟢 Đã chốt đơn</option>
+                        </select>
+                    </td>
+                    <td style="white-space:nowrap;">
+                        <a href="tel:${item.phone}" class="btn btn-outline-gold" style="padding:5px 10px; font-size:0.78rem; margin-right:4px;" title="Gọi ngay"><i class="fas fa-phone"></i> Gọi</a>
+                        <a href="https://zalo.me/${item.phone}" target="_blank" class="btn btn-green" style="padding:5px 10px; font-size:0.78rem;" title="Nhắn Zalo"><i class="fas fa-comment-dots"></i> Zalo</a>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        async function updatePhoneLeadStatus(id, source, newStatus) {
+            if (source === 'cloud') {
+                const target = cloudPhoneLeads.find(x => String(x.id) === String(id));
+                if (target) target.status = newStatus;
+                try {
+                    await fetch(CLOUD_LEADS_STATUS_API, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ key: CLOUD_LEADS_KEY, id, status: newStatus })
+                    });
+                } catch (e) {}
+            } else {
+                const q = adminState.quotes.find(x => String(x.id) === String(id));
+                if (q) {
+                    q.status = newStatus;
+                    localStorage.setItem(STORAGE_KEYS.QUOTES, JSON.stringify(adminState.quotes));
+                }
+            }
+            showToast(`Đã cập nhật trạng thái SĐT sang "${newStatus}"`);
+        }
+
+        function exportPhoneLeadsCsv() {
+            const leads = getMergedPhoneLeads();
+            if (leads.length === 0) {
+                showToast('Chưa có SĐT khách hàng nào để xuất!', 'fa-info-circle');
+                return;
+            }
+            let csv = '\uFEFFSTT,Thoi Gian,So Dien Thoai,Ten Khach,Vi Tri / Khu Vuc,Nguon,Trang Thai,Ghi Chu\n';
+            leads.forEach((l, i) => {
+                const clean = s => String(s || '').replace(/"/g, '""').replace(/\r?\n/g, ' ');
+                csv += `${i + 1},"${clean(l.time)}","${clean(l.phone)}","${clean(l.name)}","${clean(l.location)}","${clean(l.channel)}","${clean(l.status)}","${clean(l.notes)}"\n`;
+            });
+            downloadBlob(csv, `DS-SDT-Khach-DuyPhong-${new Date().toISOString().slice(0, 10)}.csv`, 'text/csv;charset=utf-8;');
+            showToast(`Đã xuất ${leads.length} SĐT khách hàng ra file Excel (.CSV)!`);
+        }
+
+        // =============================================================
+        // 4B. MODULE HỘP THƯ BÁO GIÁ CỦA KHÁCH HÀNG
         // =============================================================
         function renderQuotes() {
             const container = document.getElementById('quotesListContainer');
@@ -2155,6 +2377,7 @@
                 adminState.quotes = adminState.quotes.filter(item => item.id !== id);
                 localStorage.setItem(STORAGE_KEYS.QUOTES, JSON.stringify(adminState.quotes));
                 renderQuotes();
+            syncCloudPhoneLeads(false);
                 updateBadges();
                 showToast('Đã xóa phiếu báo giá.');
             }

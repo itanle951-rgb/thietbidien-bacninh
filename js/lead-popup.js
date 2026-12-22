@@ -54,7 +54,10 @@
 
                 <form onsubmit="handleLeadSubmit(event)" style="margin: 0;">
                     <div style="margin-bottom: 8px;">
-                        <input type="tel" id="leadCustomerPhone" class="lead-input" style="width: 100%;" placeholder="Nhập số điện thoại / Zalo của bạn..." required pattern="[0-9]{9,11}">
+                        <input type="tel" id="leadCustomerPhone" class="lead-input" style="width: 100%;" placeholder="Nhập số điện thoại / Zalo của bạn..." required pattern="[0-9\s\.\-]{9,14}">
+                    </div>
+                    <div style="margin-bottom: 8px;">
+                        <input type="text" id="leadCustomerLocation" class="lead-input" style="width: 100%; font-size: 0.84rem;" placeholder="Khu vực / Địa chỉ (VD: TP. Bắc Ninh, Từ Sơn, Yên Phong...)">
                     </div>
                     <button type="submit" class="lead-submit-btn" style="width: 100%; justify-content: center; padding: 11px;">
                         <i class="fas fa-paper-plane"></i> Nhận Báo Giá Chiết Khấu Qua Zalo
@@ -85,11 +88,30 @@
         sessionStorage.setItem('duyphong_lead_dismissed', 'true');
     };
 
+    let detectedGeoLocation = '';
+    (function prefetchVisitorGeo() {
+        try {
+            fetch('https://ipwho.is/', { cache: 'no-store' })
+                .then(r => r.ok ? r.json() : null)
+                .then(d => {
+                    if (d && d.success) {
+                        const parts = [d.city, d.region, d.country].filter(Boolean);
+                        const uniq = parts.filter((v, i) => parts.indexOf(v) === i);
+                        detectedGeoLocation = uniq.join(', ');
+                    }
+                })
+                .catch(() => {});
+        } catch (e) {}
+    })();
+
     window.handleLeadSubmit = function(e) {
         e.preventDefault();
         const phoneInput = document.getElementById('leadCustomerPhone');
+        const locInput = document.getElementById('leadCustomerLocation');
         if (!phoneInput) return;
-        const phone = phoneInput.value.trim();
+        const phone = phoneInput.value.replace(/[\s.\-]+/g, '').trim();
+        const typedLoc = locInput ? locInput.value.trim() : '';
+        const finalLocation = typedLoc || detectedGeoLocation || 'Bắc Ninh & lân cận';
 
         if (!phone || phone.length < 9) {
             alert('Vui lòng nhập số điện thoại hoặc Zalo chính xác!');
@@ -97,35 +119,57 @@
             return;
         }
 
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + ' ' + now.toLocaleDateString('vi-VN');
+        const leadId = 'lead_' + Date.now();
+
+        // 1. Lưu localStorage (hộp thư báo giá + danh sách SĐT nội bộ)
         try {
             const QUOTES_KEY = 'duyphong_athanhbn_quotes_v1';
             let quotes = JSON.parse(localStorage.getItem(QUOTES_KEY) || '[]');
-            const now = new Date();
-            const timeStr = now.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + ' ' + now.toLocaleDateString('vi-VN');
-            
             quotes.unshift({
-                id: 'lead_' + Date.now(),
+                id: leadId,
                 code: 'LEAD-' + Math.floor(1000 + Math.random() * 9000),
                 createdAt: timeStr,
-                customerName: 'Khách hàng để lại SĐT qua Popup',
+                customerName: 'Khách để lại SĐT (Popup)',
                 customerPhone: phone,
-                customerType: 'Chu-nha-xay-moi',
-                customerTypeLabel: 'Chủ nhà xây mới / Hoàn thiện công trình',
-                projectAddress: 'Bắc Ninh & lân cận',
-                notes: 'Khách đăng ký nhận trọn bộ Bảng báo giá dự toán vật tư điện xây nhà 2026 (Dây cáp, công tắc, bóng đèn, aptomat)',
-                status: 'Mới nhận - Chờ báo giá',
+                customerType: 'Popup-Bao-Gia',
+                customerTypeLabel: 'Popup Báo Giá Xây Nhà',
+                projectAddress: finalLocation,
+                ipLocation: detectedGeoLocation,
+                sourceUrl: window.location.href,
+                notes: 'Khách đăng ký nhận trọn bộ Bảng báo giá dự toán vật tư điện xây nhà 2026',
+                status: 'Chờ gọi',
                 items: [
                     { name: 'Trọn gói vật tư điện xây nhà 2026 (Dây cáp, công tắc, đèn LED, Aptomat)', variant: 'Dự toán công trình', unit: 'Bộ hồ sơ', qty: 1, price: 0, isCustom: true }
                 ],
                 summary: { totalItems: 1, totalUnits: 1, subtotalListed: 0, estimatedDiscount: 0, finalEstimated: 0 }
             });
-
             localStorage.setItem(QUOTES_KEY, JSON.stringify(quotes));
         } catch(err){}
 
-        alert('Cảm ơn bạn! Tổng kho Thiết Bị Điện Duy Phong (Hotline/Zalo: 0968.599.951) đã nhận được thông tin và sẽ gửi trọn bộ file dự toán qua Zalo cho bạn ngay.');
+        // 2. Bắn đồng bộ thời gian thực lên Cloud Render 24/7 -> Báo Telegram Boss + Hiện ngay trong /admin/
+        try {
+            fetch('https://itan-telegram-bot.onrender.com/api/lead-alert', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                keepalive: true,
+                body: JSON.stringify({
+                    project: 'a-thanh-bn',
+                    customerName: 'Khách để lại SĐT (Popup)',
+                    customerPhone: phone,
+                    customerType: 'Popup Báo Giá Xây Nhà',
+                    projectAddress: finalLocation,
+                    ipLocation: detectedGeoLocation,
+                    pageUrl: window.location.href,
+                    notes: 'Khách đăng ký nhận file dự toán vật tư điện xây nhà 2026 qua Popup'
+                })
+            }).catch(() => {});
+        } catch(err){}
 
-        const zaloMsg = encodeURIComponent('Chào anh Thành Duy Phong, tôi đang hoàn thiện nhà và muốn nhận trọn bộ Báo giá chiết khấu vật tư điện xây nhà 2026 cho SĐT: ' + phone);
+        alert('Cảm ơn bạn! Tổng kho Thiết Bị Điện Duy Phong (Hotline/Zalo: 0968.599.951) đã nhận được SĐT của bạn và sẽ gửi bảng giá chiết khấu qua Zalo ngay.');
+
+        const zaloMsg = encodeURIComponent('Chào anh Thành Duy Phong, tôi ở ' + finalLocation + ', muốn nhận trọn bộ Báo giá chiết khấu vật tư điện xây nhà 2026 cho SĐT: ' + phone);
         window.open('https://zalo.me/0968599951?text=' + zaloMsg, '_blank');
 
         closeLeadPopup();

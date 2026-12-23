@@ -18203,7 +18203,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 49048,
     "catalogPrice": 49048,
     "spec": "Mã PF16 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-fdf603fw.jpg",
+    "image": "assets/images/products-sku/panasonic-chiet-ap-quat-ndf603.jpg",
     "desc": "Chiết áp quạt nano Full (FDF603FW) (Mã PF16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19481,7 +19481,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6354000,
     "catalogPrice": 6354000,
     "spec": "Mã PM40 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm F-YCT10V Pana (Mã PM40) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19499,7 +19499,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8071200,
     "catalogPrice": 8071200,
     "spec": "Mã PM41 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm F-YCT14V Pana (Mã PM41) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19517,7 +19517,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8772000,
     "catalogPrice": 8772000,
     "spec": "Mã PM42 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm F-YCT17V Pana (Mã PM42) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19535,7 +19535,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2796000,
     "catalogPrice": 2796000,
     "spec": "Mã PM43 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm NDH102 Nanoco (Mã PM43) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19553,7 +19553,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3816000,
     "catalogPrice": 3816000,
     "spec": "Mã PM44 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm NDH163 Nanoco (Mã PM44) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19571,7 +19571,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2580000,
     "catalogPrice": 2580000,
     "spec": "Mã PM45 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm NDH205 Nanoco (Mã PM45) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19589,7 +19589,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4584000,
     "catalogPrice": 4584000,
     "spec": "Mã PM46 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-may-hut-am.jpg",
     "desc": "Máy hút ẩm NDH256 Nanoco (Mã PM46) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21515,7 +21515,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 192793,
     "catalogPrice": 192793,
     "spec": "Mã PT14 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-weg8981.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-che-mua-wbc8981.jpg",
     "desc": "Hộp che mưa Pana (WEG8981) (Mã PT14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21533,7 +21533,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 189403,
     "catalogPrice": 189403,
     "spec": "Mã PT141 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-che-mua-wbc8981.jpg",
     "desc": "Mặt che mưa vuông xám Pana (WBG8981-P) (Mã PT141) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21551,7 +21551,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 179990,
     "catalogPrice": 179990,
     "spec": "Mã PT143 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-che-mua-wbc8981.jpg",
     "desc": "Mặt che mưa vuông trắng Pana (WBC8981SW) (Mã PT143) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21641,7 +21641,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13613,
     "catalogPrice": 13613,
     "spec": "Mã PB15 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-but-thu-dien-nep1501.jpg",
     "desc": "Bút thử điện NEP1501 Nano (Mã PB15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21659,7 +21659,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13613,
     "catalogPrice": 13613,
     "spec": "Mã PB16 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-but-thu-dien-nep1501.jpg",
     "desc": "Bút thử điện NEP1502 Nano (Mã PB16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22145,7 +22145,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 49048,
     "catalogPrice": 49048,
     "spec": "Mã PW16 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-chiet-ap-quat-ndf603.jpg",
     "desc": "Chiết áp quạt nano Wide (NDF603W) (Mã PW16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22919,7 +22919,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM00 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811MYH) xám Moderva (Mã PWM00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22937,7 +22937,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM01 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812MYH) xám Moderva (Mã PWM01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22955,7 +22955,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM02 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813MYH) xám Moderva (Mã PWM02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22973,7 +22973,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PWM04 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501MYH-VN) xám Moderva (Mã PWM04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22991,7 +22991,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 112754,
     "catalogPrice": 112754,
     "spec": "Mã PWM05 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502MYH-VN) xám Moderva (Mã PWM05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23009,7 +23009,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124886,
     "catalogPrice": 124886,
     "spec": "Mã PWM06 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503MYH-VN) xám Moderva (Mã PWM06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23027,7 +23027,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PWM07 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504MYH-VN) xám Moderva (Mã PWM07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23045,7 +23045,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 169846,
     "catalogPrice": 169846,
     "spec": "Mã PWM08 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505MYH-VN) xám Moderva (Mã PWM08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23063,7 +23063,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PWM09 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506MYH-VN) xám Moderva (Mã PWM09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23081,7 +23081,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246918,
     "catalogPrice": 246918,
     "spec": "Mã PWM10 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507MYH-VN) xám Moderva (Mã PWM10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23099,7 +23099,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204814,
     "catalogPrice": 204814,
     "spec": "Mã PWM11 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307MYH) xám ModervaChiếc (Mã PWM11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23117,7 +23117,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 276890,
     "catalogPrice": 276890,
     "spec": "Mã PWM12 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4CT 2 chiều (WMF508MYH-VN) xám Moderva (Mã PWM12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23135,7 +23135,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 305436,
     "catalogPrice": 305436,
     "spec": "Mã PWM13 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-nrv3160w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421MYH-VN0 xám ModervaChiếc (Mã PWM13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23153,7 +23153,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 263332,
     "catalogPrice": 263332,
     "spec": "Mã PWM14 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT đa chiều (WMF594MYH-VN) xám Moderva (Mã PWM14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23171,7 +23171,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM20 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt kín đơn xám (WMF6891MYH-VN) Moderva (Mã PWM20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23207,7 +23207,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV00 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811MYZ) vàng Moderva (Mã PMV00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23225,7 +23225,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV01 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812MYZ) vàng Moderva (Mã PMV01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23243,7 +23243,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV02 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813MYZ) vàng Moderva (Mã PMV02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23261,7 +23261,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PMV04 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501MYZ-VN) vàng Moderva (Mã PMV04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23279,7 +23279,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 112754,
     "catalogPrice": 112754,
     "spec": "Mã PMV05 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502MYZ-VN) vàng Moderva (Mã PMV05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23297,7 +23297,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124886,
     "catalogPrice": 124886,
     "spec": "Mã PMV06 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503MYZ-VN) vàng Moderva (Mã PMV06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23315,7 +23315,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PMV07 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504MYZ-VN) vàngModerva (Mã PMV07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23333,7 +23333,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 169846,
     "catalogPrice": 169846,
     "spec": "Mã PMV08 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505MYZ-VN) vàng Moderva (Mã PMV08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23351,7 +23351,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PMV09 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506MYZ-VN) vàng Moderva (Mã PMV09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23369,7 +23369,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246918,
     "catalogPrice": 246918,
     "spec": "Mã PMV10 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507MYZ-VN) vàng Moderva (Mã PMV10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23387,7 +23387,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 276890,
     "catalogPrice": 276890,
     "spec": "Mã PMV11 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4 CT 2 chiều (WMF508MYZ-VN) vàng Moderva (Mã PMV11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23405,7 +23405,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204814,
     "catalogPrice": 204814,
     "spec": "Mã PMV12 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307MYZ) vàng ModervaChiếc (Mã PMV12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23423,7 +23423,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 305436,
     "catalogPrice": 305436,
     "spec": "Mã PMV13 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-nrv3160w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421MYZ-VN) vàng ModervaChiếc (Mã PMV13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23441,7 +23441,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV20 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt kín đơn (WMF6891MYZ-VN) vàng Moderva (Mã PMV20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23459,7 +23459,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT00 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811) trắng Moderva (Mã PMT00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23477,7 +23477,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT01 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812)trắng Moderva (Mã PMT01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23495,7 +23495,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT02 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813) trắng Moderva (Mã PMT02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23513,7 +23513,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60659,
     "catalogPrice": 60659,
     "spec": "Mã PMT04 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501-VN) trắng Moderva (Mã PMT04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23531,7 +23531,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 80284,
     "catalogPrice": 80284,
     "spec": "Mã PMT05 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502-VN) trắngModerva (Mã PMT05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23549,7 +23549,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88848,
     "catalogPrice": 88848,
     "spec": "Mã PMT06 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503-VN) trắng Moderva (Mã PMT06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23567,7 +23567,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105618,
     "catalogPrice": 105618,
     "spec": "Mã PMT07 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504-VN) trắng Moderva (Mã PMT07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23585,7 +23585,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 295446,
     "catalogPrice": 295446,
     "spec": "Mã PMT072 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 2 CT 3 chiều (WMF596-VN) trắng Moderva (Mã PMT072) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23603,7 +23603,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119891,
     "catalogPrice": 119891,
     "spec": "Mã PMT08 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505-VN) trắng Moderva (Mã PMT08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23621,7 +23621,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135590,
     "catalogPrice": 135590,
     "spec": "Mã PMT09 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506-VN) trắng Moderva (Mã PMT09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23639,7 +23639,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177696,
     "catalogPrice": 177696,
     "spec": "Mã PMT10 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507-VN) trắng Moderva (Mã PMT10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23657,7 +23657,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 199104,
     "catalogPrice": 199104,
     "spec": "Mã PMT11 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 4 CT 2 chiều (WMF508-VN) trắng Moderva (Mã PMT11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23675,7 +23675,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PMT12 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307) trắng ModervaChiếc (Mã PMT12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23693,7 +23693,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 217660,
     "catalogPrice": 217660,
     "spec": "Mã PMT13 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-nrv3160w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421-VN) trắng Moderva (Mã PMT13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23711,7 +23711,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PMT14 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT 2 chiều có chỉ báo dạ quang (WMF512-1VN) trắng ModervaChiếc (Mã PMT14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23729,7 +23729,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PMT15 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Bộ 1 CT đa chiều (WMF594- 1VN) trắng Moderva (Mã PMT15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23747,7 +23747,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 610159,
     "catalogPrice": 610159,
     "spec": "Mã PMT16 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "Công tắc thẻ (WMF535-VN) trắng Moderva (Mã PMT16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23765,7 +23765,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT18 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-mat-vuong-moderva.jpg",
     "desc": "MẶt kín đơn (WMF6891-VN) trắng Moderva (Mã PMT18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23909,7 +23909,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145126,
     "catalogPrice": 145126,
     "spec": "Mã PO11 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-tron-nrp.jpg",
     "desc": "Ốp tròn tràn viền 15w (NRP1561R) Nanoco (Mã PO11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23927,7 +23927,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 191303,
     "catalogPrice": 191303,
     "spec": "Mã PO12 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-tron-nrp.jpg",
     "desc": "Ốp tròn tràn viền 22w (NRP2261R) Nanoco (Mã PO12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23945,7 +23945,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 267164,
     "catalogPrice": 267164,
     "spec": "Mã PO13 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-tron-nrp.jpg",
     "desc": "Ốp tròn tràn viền 30w (NRP3061R) Nanoco (Mã PO13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23963,7 +23963,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151723,
     "catalogPrice": 151723,
     "spec": "Mã PO14 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-vuong-nrp.jpg",
     "desc": "Ốp vuông tràn viền 15w (NRP1561S) Nanoco (Mã PO14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23981,7 +23981,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 197899,
     "catalogPrice": 197899,
     "spec": "Mã PO15 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-vuong-nrp.jpg",
     "desc": "Ốp vuông tràn viền 22w (NRP2261S) Nanoco (Mã PO15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23999,7 +23999,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 290252,
     "catalogPrice": 290252,
     "spec": "Mã PO16 - Chính hãng Panasonic",
-    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "image": "assets/images/products-sku/panasonic-den-op-tran-vuong-nrp.jpg",
     "desc": "Ốp vuông tràn viền 30w (NRP3061S) Nanoco (Mã PO16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [

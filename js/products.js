@@ -587,7 +587,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 165000,
     "catalogPrice": 165000,
     "spec": "Bán nguyệt 1.2m - 40W Trắng",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
     "desc": "Mẫu đèn bán nguyệt tràn viền siêu sáng Rạng Đông, thay thế hoàn toàn máng tuýp truyền thống cho phòng khách, văn phòng.",
     "inStock": true,
     "variants": [
@@ -605,7 +605,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215000,
     "catalogPrice": 215000,
     "spec": "Bán nguyệt 1.2m - 50W Siêu sáng",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
     "desc": "Đèn bán nguyệt 50W hiệu suất quang cao >100 lm/W, chiếu sáng mạnh mẽ cho showroom, cửa hàng, phòng làm việc rộng.",
     "inStock": true,
     "variants": [
@@ -641,7 +641,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115000,
     "catalogPrice": 115000,
     "spec": "Bán nguyệt 0.6m - 20W nhỏ gọn",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
     "desc": "Mẫu đèn bán nguyệt ngắn 60cm công suất 20W thích hợp lắp đặt bàn bếp, gương lavabo, cầu thang và hành lang hẹp.",
     "inStock": true,
     "variants": [
@@ -24269,7 +24269,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 70871,
     "catalogPrice": 70871,
     "spec": "Mã RP010 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-ruot-phich.jpg",
     "desc": "Ruột phích 2L loại 1 (Mã RP010) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24287,7 +24287,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 61800,
     "catalogPrice": 61800,
     "spec": "Mã RP065 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Ruột phích 1040 (Mã RP065) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24305,7 +24305,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 83369,
     "catalogPrice": 83369,
     "spec": "Mã RP031 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
     "desc": "Ruột phích 1055 (Mã RP031) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24323,7 +24323,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100333,
     "catalogPrice": 100333,
     "spec": "Mã RP020 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-3245.jpg",
     "desc": "Ruột phích 3245-3,2L (Mã RP020) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24341,7 +24341,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 74402,
     "catalogPrice": 74402,
     "spec": "Mã RP27 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
     "desc": "Ruột phích 2045 ST1.E-2.0L (Mã RP27) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24359,7 +24359,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 80825,
     "catalogPrice": 80825,
     "spec": "Mã RP26 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2545.jpg",
     "desc": "Ruột phích 2545 ST1.E-2,5L (Mã RP26) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24377,7 +24377,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47864,
     "catalogPrice": 47864,
     "spec": "Mã RP050 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
     "desc": "Ruột phích 04528 (Mã RP050) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24395,7 +24395,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87744,
     "catalogPrice": 87744,
     "spec": "Mã RP05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
     "desc": "Phích giữ nhiệt (RD 04528 ) 0,45L (Mã RP05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24413,7 +24413,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87744,
     "catalogPrice": 87744,
     "spec": "Mã RP11 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
     "desc": "Phích giữ nhiệt (RD 04528 N2) 0,45L (Mã RP11) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24431,7 +24431,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94614,
     "catalogPrice": 94614,
     "spec": "Mã RD-PHICH-GIU-NH - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
     "desc": "Phích giữ nhiệt (RD 04528 N2) 0,45L-QT (Mã RD-PHICH-GIU-NH) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24449,7 +24449,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87383,
     "catalogPrice": 87383,
     "spec": "Mã RP19 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
     "desc": "Phích đựng nước nóng (RD 0538 N1) 0,5L (Mã RP19) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24467,7 +24467,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145838,
     "catalogPrice": 145838,
     "spec": "Mã RP18 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
     "desc": "Phích cá nhân RD 0538 N2.E (Mã RP18) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24485,7 +24485,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 277214,
     "catalogPrice": 277214,
     "spec": "Mã RD-PHICH-DUNG-N - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
     "desc": "Phích đựng nước RD 0538 N3.E (Mã RD-PHICH-DUNG-N) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24503,7 +24503,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 229003,
     "catalogPrice": 229003,
     "spec": "Mã RP13 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0740.jpg",
     "desc": "Phích cà phê RD 0740 ST3.E (Mã RP13) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24521,7 +24521,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 139812,
     "catalogPrice": 139812,
     "spec": "Mã RP14 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0940.jpg",
     "desc": "Phích RD-0940 N1.E (Mã RP14) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24539,7 +24539,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119323,
     "catalogPrice": 119323,
     "spec": "Mã RP200 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1038.jpg",
     "desc": "Phích đựng nước nóng (RD-1038 N1)-1L (Mã RP200) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24557,7 +24557,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 121733,
     "catalogPrice": 121733,
     "spec": "Mã RP20 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1038.jpg",
     "desc": "Phích đựng nước nóng (RD-1038 N2)-1L (Mã RP20) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24575,7 +24575,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 125350,
     "catalogPrice": 125350,
     "spec": "Mã RD-PHICH-1040-1 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040-1L (Mã RD-PHICH-1040-1) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24593,7 +24593,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 125350,
     "catalogPrice": 125350,
     "spec": "Mã RP060 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040TS-1L HT (Mã RP060) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24611,7 +24611,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 147044,
     "catalogPrice": 147044,
     "spec": "Mã RP06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040 ST2-1L-Thân Inox (Mã RP06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24629,7 +24629,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 131376,
     "catalogPrice": 131376,
     "spec": "Mã RP062 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040 N1.E-1,0L-Pioneer (Mã RP062) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24647,7 +24647,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 167534,
     "catalogPrice": 167534,
     "spec": "Mã RD-PHICH-1040-S - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040 ST2.E-1,0L-Pioneer (Mã RD-PHICH-1040-S) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24665,7 +24665,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 179587,
     "catalogPrice": 179587,
     "spec": "Mã RP06A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040 ST2.E-1,0L-Pioneer-QT (Mã RP06A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24683,7 +24683,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142223,
     "catalogPrice": 142223,
     "spec": "Mã RP063 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích đựng nước RD 1040 TS4.E HT (Mã RP063) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24701,7 +24701,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 116430,
     "catalogPrice": 116430,
     "spec": "Mã RD-PHICH-1040-N - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1040 N2-1.0L (Mã RD-PHICH-1040-N) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24719,7 +24719,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 242261,
     "catalogPrice": 242261,
     "spec": "Mã RP061 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích cà phê RD 1040 ST3.E (Mã RP061) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24737,7 +24737,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 154276,
     "catalogPrice": 154276,
     "spec": "Mã RP10 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích 1045TS-E Pioneer (Mã RP10) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24755,7 +24755,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222977,
     "catalogPrice": 222977,
     "spec": "Mã RP100 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
     "desc": "Phích cao cấp 1045 N1.E-1.0L Pioneer (Mã RP100) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24773,7 +24773,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 227798,
     "catalogPrice": 227798,
     "spec": "Mã RP101 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
     "desc": "Phích cao cấp 1045 ST1.E-1,0L (Mã RP101) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24791,7 +24791,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 161508,
     "catalogPrice": 161508,
     "spec": "Mã RD-PHICH-TRA-10 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
     "desc": "Phích trà 1045 N2.E (Mã RD-PHICH-TRA-10) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24809,7 +24809,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 161508,
     "catalogPrice": 161508,
     "spec": "Mã RP03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích trà 1055TS-1L (Mã RP03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24827,7 +24827,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181997,
     "catalogPrice": 181997,
     "spec": "Mã RP21 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
     "desc": "Phích trà 1355 TS (Mã RP21) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24845,7 +24845,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 203693,
     "catalogPrice": 203693,
     "spec": "Mã RP030 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
     "desc": "Phích 1055 ST1.E-1L-Pioneer (Mã RP030) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24863,7 +24863,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 232619,
     "catalogPrice": 232619,
     "spec": "Mã RP032 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
     "desc": "Phích cao cấp 1055 N1.E-1.0L Pioneer (Mã RP032) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24881,7 +24881,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 284446,
     "catalogPrice": 284446,
     "spec": "Mã RD-PHICH-CAO-CA - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
     "desc": "Phích cao cấp 1055 N1.E-1.0L Pioneer-QT (Mã RD-PHICH-CAO-CA) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24899,7 +24899,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119323,
     "catalogPrice": 119323,
     "spec": "Mã RP24 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1235.jpg",
     "desc": "Phích 1235 N1-1,2Lít (Mã RP24) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24917,7 +24917,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 243467,
     "catalogPrice": 243467,
     "spec": "Mã RP251 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1542.jpg",
     "desc": "Phích pha trà 1542 N2.E-1.5L Pioneer (Mã RP251) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24935,7 +24935,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 491754,
     "catalogPrice": 491754,
     "spec": "Mã RP25 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1542.jpg",
     "desc": "Phích đựng nước RD 1542 N3.E (Mã RP25) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24953,7 +24953,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 169944,
     "catalogPrice": 169944,
     "spec": "Mã RP17 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1565.jpg",
     "desc": "Phích pha trà 1565 N1.E-1.5L (Mã RP17) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24971,7 +24971,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 127759,
     "catalogPrice": 127759,
     "spec": "Mã RP01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2035.jpg",
     "desc": "Phích 2035 N3-2Lít (MB) (Mã RP01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24989,7 +24989,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 248287,
     "catalogPrice": 248287,
     "spec": "Mã RP04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
     "desc": "Phích cao cấp RD-2045 TS.E-2,0L Pioneer (Mã RP04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25007,7 +25007,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 268777,
     "catalogPrice": 268777,
     "spec": "Mã RP15 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
     "desc": "Phích cao cấp 2045 ST1.E-2,0L (Mã RP15) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25025,7 +25025,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 297704,
     "catalogPrice": 297704,
     "spec": "Mã RP16 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2545.jpg",
     "desc": "Phích cao cấp 2545 ST1.E-2,5L (Mã RP16) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25043,7 +25043,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 398947,
     "catalogPrice": 398947,
     "spec": "Mã RP151 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
     "desc": "Phích cao cấp 2045 ST3.E-2,0L (Mã RP151) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25061,7 +25061,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221772,
     "catalogPrice": 221772,
     "spec": "Mã RP02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-3245.jpg",
     "desc": "Phích 3245 N1.E-3,2L-Pioneer (Mã RP02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25079,7 +25079,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 196460,
     "catalogPrice": 196460,
     "spec": "Mã RP102T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-0900.jpg",
     "desc": "Bình ủ RD 0900 TS1.E (Mã RP102T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25097,7 +25097,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 209719,
     "catalogPrice": 209719,
     "spec": "Mã RP12 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1800.jpg",
     "desc": "Bình ủ RD 1800 N1.E (Mã RP12) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25115,7 +25115,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 164521,
     "catalogPrice": 164521,
     "spec": "Mã RP122 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-bgn045st1.jpg",
     "desc": "Bình giữ nhiệt inox RD-BGN045ST1 (Mã RP122) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25133,7 +25133,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 175970,
     "catalogPrice": 175970,
     "spec": "Mã RD-BINH-GIU-NHI - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-bgn04st1.jpg",
     "desc": "Bình giữ nhiệt inox RD-BGN04ST1 (Mã RD-BINH-GIU-NHI) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25151,7 +25151,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 195256,
     "catalogPrice": 195256,
     "spec": "Mã RP124 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-bgn06st1.jpg",
     "desc": "Bình giữ nhiệt inox RD-BGN06ST1 (Mã RP124) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25169,7 +25169,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 208513,
     "catalogPrice": 208513,
     "spec": "Mã RP123 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-binh-giu-nhiet.jpg",
     "desc": "Bình giữ nhiệt inox RD-BGN05ST3.E (Mã RP123) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25187,7 +25187,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 224182,
     "catalogPrice": 224182,
     "spec": "Mã RP102 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1300.jpg",
     "desc": "Bình ủ RD 1300 TS1 (Mã RP102) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25205,7 +25205,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 380868,
     "catalogPrice": 380868,
     "spec": "Mã RP102A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-sku/rangdong-1300.jpg",
     "desc": "Bình ủ RD 1300 ST1.E (Mã RP102A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25223,7 +25223,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110168,
     "catalogPrice": 110168,
     "spec": "Mã RD54 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
     "desc": "Đèn LED Downlight AT04 110/12W 6500K (Mã RD54) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25241,7 +25241,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110168,
     "catalogPrice": 110168,
     "spec": "Mã RD540 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
     "desc": "Đèn LED Downlight AT04 110/12W 4000K (Mã RD540) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25259,7 +25259,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 191449,
     "catalogPrice": 191449,
     "spec": "Mã RD57 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-155-16w.jpg",
     "desc": "Đèn LED Downlight AT04 155/16W 6500K (Mã RD57) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25277,7 +25277,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222792,
     "catalogPrice": 222792,
     "spec": "Mã RD56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-155-25w.jpg",
     "desc": "Đèn LED Downlight AT04 155/25W 6500K (Mã RD56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25295,7 +25295,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105256,
     "catalogPrice": 105256,
     "spec": "Mã RD-DEN-LED-DOWN - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-155-25w.jpg",
     "desc": "Đèn LED Downlight AT04 155/25W 3000K SS (Mã RD-DEN-LED-DOWN) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25313,7 +25313,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD301 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 6500K (Mã RD301) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25331,7 +25331,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD3011 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 4000K (Mã RD3011) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25349,7 +25349,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD3012 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 3000K (Mã RD3012) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25367,7 +25367,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90988,
     "catalogPrice": 90988,
     "spec": "Mã RD49D - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-90-10w.jpg",
     "desc": "Đèn LED Downlight AT04 90/10W 6500K (Mã RD49D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25385,7 +25385,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90988,
     "catalogPrice": 90988,
     "spec": "Mã RD49J - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-90-10w.jpg",
     "desc": "Đèn LED Downlight AT04 90/10W 4000K (Mã RD49J) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25403,7 +25403,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 104905,
     "catalogPrice": 104905,
     "spec": "Mã RD450 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-110-10w.jpg",
     "desc": "Đèn LED Downlight AT04 110/10W 6500K (Mã RD450) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25421,7 +25421,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71808,
     "catalogPrice": 71808,
     "spec": "Mã RD285 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at06-90-8w.jpg",
     "desc": "Đèn LED Downlight AT06.V2 90/8W 6500K (Mã RD285) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25439,7 +25439,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 59645,
     "catalogPrice": 59645,
     "spec": "Mã RD284 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at06-90-8w.jpg",
     "desc": "Đèn LED Downlight AT06.V3 90/8W 6500K (Mã RD284) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25457,7 +25457,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD36 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
     "desc": "Đèn LED Downlight AT10 90/8W 6500K (G) (Mã RD36) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25475,7 +25475,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD360 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
     "desc": "Đèn LED Downlight AT10 90/8W 6500K (Mã RD360) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25493,7 +25493,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD362 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/8W (Mã RD362) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25511,7 +25511,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD361 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/8W (G) (Mã RD361) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25529,7 +25529,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD384 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/10W (Mã RD384) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25547,7 +25547,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD383 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/10W (G) (Mã RD383) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25565,7 +25565,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD39Q - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at02-90-7w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT02 90/7W (Mã RD39Q) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25583,7 +25583,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD39H - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at02-90-9w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT02 90/9W (Mã RD39H) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25601,7 +25601,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89996,
     "catalogPrice": 89996,
     "spec": "Mã RD26 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-7w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/7W (G) (Mã RD26) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25619,7 +25619,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94121,
     "catalogPrice": 94121,
     "spec": "Mã RD38 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-9w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/9W (G) (Mã RD38) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25637,7 +25637,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94121,
     "catalogPrice": 94121,
     "spec": "Mã RD381 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-90-9w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/9W (Mã RD381) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25655,7 +25655,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117748,
     "catalogPrice": 117748,
     "spec": "Mã RD3821 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-110-12w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 110/12W (Mã RD3821) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25673,7 +25673,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117748,
     "catalogPrice": 117748,
     "spec": "Mã RD382 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at10-110-12w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 110/12W (G) (Mã RD382) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25691,7 +25691,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90008,
     "catalogPrice": 90008,
     "spec": "Mã RD490 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at20-90-8w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 90/8W (G) (Mã RD490) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25709,7 +25709,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94198,
     "catalogPrice": 94198,
     "spec": "Mã RD491 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at20-90-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 90/10W (G) (Mã RD491) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25727,7 +25727,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 107105,
     "catalogPrice": 107105,
     "spec": "Mã RD492 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at20-110-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 110/10W (G) (Mã RD492) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25745,7 +25745,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110048,
     "catalogPrice": 110048,
     "spec": "Mã RD493 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at20-110-12w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 110/12W (G) (Mã RD493) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25763,7 +25763,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 306180,
     "catalogPrice": 306180,
     "spec": "Mã RD4932 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
     "desc": "Đèn LED Downlight diệt khuẩn AT21.UV 90/7W 6500K (Mã RD4932) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25781,7 +25781,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 593989,
     "catalogPrice": 593989,
     "spec": "Mã RD4931 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
     "desc": "Đèn LED Downlight diệt khuẩn AT21.UV 135/14W 6500K (Mã RD4931) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25799,7 +25799,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 172686,
     "catalogPrice": 172686,
     "spec": "Mã RD64 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at39-76-12w.jpg",
     "desc": "Đèn LED Downlight xoay góc AT39 76/12W 4000K (Mã RD64) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25817,7 +25817,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 149416,
     "catalogPrice": 149416,
     "spec": "Mã RD593 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at40-95-12w.jpg",
     "desc": "Đèn LED Downlight xoay góc AT40 95/12W 4000K (Mã RD593) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25835,7 +25835,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142068,
     "catalogPrice": 142068,
     "spec": "Mã RD591 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at41-86-12w.jpg",
     "desc": "Đèn LED Downlight AT41 86/12W 4000K (Mã RD591) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25853,7 +25853,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 85058,
     "catalogPrice": 85058,
     "spec": "Mã RD542 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at26-90-8w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 90/8W (G) (Mã RD542) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25871,7 +25871,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89017,
     "catalogPrice": 89017,
     "spec": "Mã RD543 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at26-90-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 90/10W (G) (Mã RD543) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25889,7 +25889,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 101214,
     "catalogPrice": 101214,
     "spec": "Mã RD544 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at26-110-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 110/10W (G) (Mã RD544) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25907,7 +25907,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103996,
     "catalogPrice": 103996,
     "spec": "Mã RD541 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at26-110-12w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 110/12W (G) (Mã RD541) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25925,7 +25925,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 65726,
     "catalogPrice": 65726,
     "spec": "Mã RD558 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-90-8w.jpg",
     "desc": "Đèn LED Downlight AT58 90/8W 6500K (Mã RD558) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25943,7 +25943,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71106,
     "catalogPrice": 71106,
     "spec": "Mã RD556 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
     "desc": "Đèn LED Downlight AT58 90/10W 3000K (Mã RD556) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25961,7 +25961,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71106,
     "catalogPrice": 71106,
     "spec": "Mã RD555 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
     "desc": "Đèn LED Downlight AT58 90/10W 6500K (Mã RD555) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25979,7 +25979,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 72007,
     "catalogPrice": 72007,
     "spec": "Mã RD552A - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-90-8w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 90/8W (G) (Mã RD552A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25997,7 +25997,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78574,
     "catalogPrice": 78574,
     "spec": "Mã RD552 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 90/10W (G) (Mã RD552) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26015,7 +26015,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100594,
     "catalogPrice": 100594,
     "spec": "Mã RD5521 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-at58-110-10w.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 110/10W (G) (Mã RD5521) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26159,7 +26159,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88468,
     "catalogPrice": 88468,
     "spec": "Mã RB30 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8-600-10w.jpg",
     "desc": "Bóng LED Tube T8 600/10W 6500K (Mã RB30) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26177,7 +26177,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 45680,
     "catalogPrice": 45680,
     "spec": "Mã RB32 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8-600-10w.jpg",
     "desc": "Bóng LED Tube T8 TT01 600/10W 6500K (Mã RB32) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26195,7 +26195,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135474,
     "catalogPrice": 135474,
     "spec": "Mã RB31 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
     "desc": "Bóng LED Tube T8 1200/20W 6500K (Mã RB31) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26213,7 +26213,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135474,
     "catalogPrice": 135474,
     "spec": "Mã RD-BONG-LED-TUB - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
     "desc": "Bóng LED Tube T8 1200/20W 3000K LPF SS (Mã RD-BONG-LED-TUB) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26231,7 +26231,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54118,
     "catalogPrice": 54118,
     "spec": "Mã RB33 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
     "desc": "Bóng LED Tube T8 TT01 1200/20W 6500K (Mã RB33) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26249,7 +26249,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130384,
     "catalogPrice": 130384,
     "spec": "Mã RM01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
     "desc": "Bộ đèn LED Tube T8 M11/10Wx1 6500K (Mã RM01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26267,7 +26267,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 192313,
     "catalogPrice": 192313,
     "spec": "Mã RM02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
     "desc": "Bộ đèn LED Tube T8 M11/20Wx1 6500K (LPF) (Mã RM02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26285,7 +26285,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 73748,
     "catalogPrice": 73748,
     "spec": "Mã RM04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 M21.1/10Wx1 6500K (Mã RM04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26303,7 +26303,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 93571,
     "catalogPrice": 93571,
     "spec": "Mã RM05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 M21.1/20Wx1 6500K (Mã RM05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26321,7 +26321,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 566093,
     "catalogPrice": 566093,
     "spec": "Mã RD-BO-DEN-LED-T - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
     "desc": "Bộ đèn LED Tube T8 N02 M21.1/20Wx1 6500K (Mã RD-BO-DEN-LED-T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26339,7 +26339,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115123,
     "catalogPrice": 115123,
     "spec": "Mã RM17A - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t5-16w.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 1200/16W 6500K SS (Mã RM17A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26357,7 +26357,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 81744,
     "catalogPrice": 81744,
     "spec": "Mã RM17 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t5-600-8w.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 600/8W 6500K SS (Mã RM17) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26375,7 +26375,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 73460,
     "catalogPrice": 73460,
     "spec": "Mã RM17B - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t5-300-4w.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 300/4W 6500K SS (Mã RM17B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26393,7 +26393,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 469333,
     "catalogPrice": 469333,
     "spec": "Mã RM43D - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CA01/20Wx1 6500K SS (Mã RM43D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26411,7 +26411,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 650320,
     "catalogPrice": 650320,
     "spec": "Mã RM43F - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CA01/20Wx2 6500K (Mã RM43F) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26429,7 +26429,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 422794,
     "catalogPrice": 422794,
     "spec": "Mã RM43H - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA01/20Wx1 6500K (Mã RM43H) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26447,7 +26447,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 555887,
     "catalogPrice": 555887,
     "spec": "Mã RM43T - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA01/20Wx2 6500K (Mã RM43T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26465,7 +26465,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 421070,
     "catalogPrice": 421070,
     "spec": "Mã RM45I - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA02/20Wx2 6500K (Mã RM45I) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26483,7 +26483,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316418,
     "catalogPrice": 316418,
     "spec": "Mã RM450 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA02/20Wx1 6500K (Mã RM450) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26501,7 +26501,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89094,
     "catalogPrice": 89094,
     "spec": "Mã RM12A - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-300-9w.jpg",
     "desc": "Bộ đèn LED M26 300/9W 6500K (Mã RM12A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26519,7 +26519,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 162774,
     "catalogPrice": 162774,
     "spec": "Mã RD-BO-DEN-LED-M - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-300-9w.jpg",
     "desc": "Bộ đèn LED M26 300/9W 3000K (Mã RD-BO-DEN-LED-M) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26537,7 +26537,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105480,
     "catalogPrice": 105480,
     "spec": "Mã RM12C - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-600-25w.jpg",
     "desc": "Bộ đèn LED M26 600/25W 6500K (Mã RM12C) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26555,7 +26555,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 162774,
     "catalogPrice": 162774,
     "spec": "Mã RM12B - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-50w.jpg",
     "desc": "Bộ đèn LED M26 1200/50W 6500K (Mã RM12B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26573,7 +26573,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 195545,
     "catalogPrice": 195545,
     "spec": "Mã RM13 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-40w.jpg",
     "desc": "Bộ đèn LED đổi màu M26 1200/40W (Mã RM13) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26591,7 +26591,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 195545,
     "catalogPrice": 195545,
     "spec": "Mã RD-BO-DEN-LED-D - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-m26-50w.jpg",
     "desc": "Bộ đèn LED đổi màu M26 1200/50W (Mã RD-BO-DEN-LED-D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26609,7 +26609,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105480,
     "catalogPrice": 105480,
     "spec": "Mã RM14C - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-m36-600-25w.jpg",
     "desc": "Bộ đèn LED M36 600/25W 6500K (Mã RM14C) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26627,7 +26627,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 162774,
     "catalogPrice": 162774,
     "spec": "Mã RM141 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-m36-50w.jpg",
     "desc": "Bộ đèn LED M36 1200/50W 6500K (Mã RM141) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26645,7 +26645,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187244,
     "catalogPrice": 187244,
     "spec": "Mã RM05D - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-m66-60w.jpg",
     "desc": "Bộ đèn LED M66 1200/60W 6500K (Mã RM05D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26663,7 +26663,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187244,
     "catalogPrice": 187244,
     "spec": "Mã RM05H - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-m66-60w.jpg",
     "desc": "Bộ đèn LED M66 1200/60W 3000K (Mã RM05H) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26681,7 +26681,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22297,
     "catalogPrice": 22297,
     "spec": "Mã RB03V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a45n1-3w.jpg",
     "desc": "Bóng LED Bulb A45N1/3W E27 3000K (Mã RB03V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26699,7 +26699,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22297,
     "catalogPrice": 22297,
     "spec": "Mã RB03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a45n1-3w.jpg",
     "desc": "Bóng LED Bulb A45N1/3W E27 6500K (Mã RB03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26717,7 +26717,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 32348,
     "catalogPrice": 32348,
     "spec": "Mã RD-LED-BULB-LED - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a60n-3w.jpg",
     "desc": "LED BULB (LED A60N 12VDC/3W)-Trắng S (Mã RD-LED-BULB-LED) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26735,7 +26735,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28420,
     "catalogPrice": 28420,
     "spec": "Mã RB04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a55n4-5w.jpg",
     "desc": "Bóng LED Bulb A55N4/5W E27 6500K (Mã RB04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26753,7 +26753,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28420,
     "catalogPrice": 28420,
     "spec": "Mã RB04V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a55n4-5w.jpg",
     "desc": "Bóng LED Bulb A55N4/5W E27 3000K (Mã RB04V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26771,7 +26771,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 32810,
     "catalogPrice": 32810,
     "spec": "Mã RB05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a60n3-7w.jpg",
     "desc": "Bóng LED Bulb A60N3/7W.H E27 6500K (Mã RB05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26789,7 +26789,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 32810,
     "catalogPrice": 32810,
     "spec": "Mã RB05V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a60n3-7w.jpg",
     "desc": "Bóng LED Bulb A60N3/7W.H E27 3000K (Mã RB05V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26807,7 +26807,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38356,
     "catalogPrice": 38356,
     "spec": "Mã RB06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a60n1-9w.jpg",
     "desc": "Bóng LED Bulb A60N1/9W.H E27 6500K (Mã RB06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26825,7 +26825,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38356,
     "catalogPrice": 38356,
     "spec": "Mã RB06V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a60n1-9w.jpg",
     "desc": "Bóng LED Bulb A60N1/9W.H E27 3000K (Mã RB06V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26843,7 +26843,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41821,
     "catalogPrice": 41821,
     "spec": "Mã RB04X - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr60n2-10w.jpg",
     "desc": "Bóng LED Bulb TR60N2/10W E27 6500K (Mã RB04X) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26861,7 +26861,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 260461,
     "catalogPrice": 260461,
     "spec": "Mã RD-BONG-LED-BUL - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr60n2-10w.jpg",
     "desc": "Bóng LED Bulb TR60N2/10W E27 3000K SS (Mã RD-BONG-LED-BUL) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26879,7 +26879,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47021,
     "catalogPrice": 47021,
     "spec": "Mã RB07 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a70n1-12w.jpg",
     "desc": "Bóng LED Bulb A70N1/12W E27 6500K (Mã RB07) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26897,7 +26897,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47021,
     "catalogPrice": 47021,
     "spec": "Mã RB07V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a70n1-12w.jpg",
     "desc": "Bóng LED Bulb A70N1/12W E27 3000K (Mã RB07V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26915,7 +26915,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60035,
     "catalogPrice": 60035,
     "spec": "Mã RB08 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a80n1-15w.jpg",
     "desc": "Bóng LED Bulb A80N1/15W E27 6500K (Mã RB08) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26933,7 +26933,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60035,
     "catalogPrice": 60035,
     "spec": "Mã RB08V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a80n1-15w.jpg",
     "desc": "Bóng LED Bulb A80N1/15W E27 3000K (Mã RB08V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26951,7 +26951,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78839,
     "catalogPrice": 78839,
     "spec": "Mã RB11 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a95n1-20w.jpg",
     "desc": "Bóng LED Bulb A95N1/20W E27 6500K (Mã RB11) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26969,7 +26969,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78839,
     "catalogPrice": 78839,
     "spec": "Mã RB11V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a95n1-20w.jpg",
     "desc": "Bóng LED Bulb A95N1/20W E27 3000K (Mã RB11V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26987,7 +26987,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78722,
     "catalogPrice": 78722,
     "spec": "Mã RB11T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr80n1-20w.jpg",
     "desc": "Bóng LED Bulb TR80N1/20W E27 6500K (Mã RB11T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27005,7 +27005,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105703,
     "catalogPrice": 105703,
     "spec": "Mã RB12 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a120n1-30w.jpg",
     "desc": "Bóng LED Bulb A120N1/30W E27 6500K (Mã RB12) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27023,7 +27023,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105703,
     "catalogPrice": 105703,
     "spec": "Mã RB12V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-a120n1-30w.jpg",
     "desc": "Bóng LED Bulb A120N1/30W E27 3000K (Mã RB12V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27041,7 +27041,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105703,
     "catalogPrice": 105703,
     "spec": "Mã RB12T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr100n1.jpg",
     "desc": "Bóng LED Bulb TR100N1/30W E27 6500K (Mã RB12T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27059,7 +27059,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 138757,
     "catalogPrice": 138757,
     "spec": "Mã RB13 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr120n1.jpg",
     "desc": "Bóng LED Bulb TR120N1/40W E27 6500K (Mã RB13) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27077,7 +27077,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 138757,
     "catalogPrice": 138757,
     "spec": "Mã RB13V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr120n1.jpg",
     "desc": "Bóng LED Bulb TR120N1/40W E27 3000K (Mã RB13V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27095,7 +27095,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 166205,
     "catalogPrice": 166205,
     "spec": "Mã RB14 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr140n1.jpg",
     "desc": "Bóng LED Bulb TR140N1/50W E27 6500K (Mã RB14) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27113,7 +27113,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 166205,
     "catalogPrice": 166205,
     "spec": "Mã RB14V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr140n1.jpg",
     "desc": "Bóng LED Bulb TR140N1/50W E27 3000K (Mã RB14V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27131,7 +27131,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 236167,
     "catalogPrice": 236167,
     "spec": "Mã RB15 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-e27-60w.jpg",
     "desc": "Bóng LED Bulb TR135NĐ1/60W E27 6500K (Mã RB15) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27149,7 +27149,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 260461,
     "catalogPrice": 260461,
     "spec": "Mã RB16 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-tr135-80w.jpg",
     "desc": "Bóng LED Bulb TR135/80W E27 6500K (Mã RB16) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27167,7 +27167,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP46B - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p06-600x600.jpg",
     "desc": "Đèn LED Panel P06 600x600/50W 6500K (Mã RP46B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27185,7 +27185,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 600904,
     "catalogPrice": 600904,
     "spec": "Mã RD-DEN-LED-PANE - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p06-600x600.jpg",
     "desc": "Đèn LED Panel P06 600x600/50W 3000K (Mã RD-DEN-LED-PANE) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27203,7 +27203,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP46V - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p06-300x1200.jpg",
     "desc": "Đèn LED Panel P06 300x1200/50W 6500K (Mã RP46V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27221,7 +27221,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p06-320x1280.jpg",
     "desc": "Đèn LED Panel P06 320x1280/50W 6500K (Nổi trần) (Mã RP56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27239,7 +27239,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP561 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p06-640x640.jpg",
     "desc": "Đèn LED Panel P06 640x640/50W 6500K (Nổi trần) (Mã RP561) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27257,7 +27257,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 715392,
     "catalogPrice": 715392,
     "spec": "Mã RP451 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p08-600x600.jpg",
     "desc": "Đèn LED Panel P08 600x600/50W 3000K (KPK) SS (Mã RP451) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27275,7 +27275,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 715392,
     "catalogPrice": 715392,
     "spec": "Mã RP33A - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p08-300x1200.jpg",
     "desc": "Đèn LED Panel P08 300x1200/50W 6500K (KPK) SS (Mã RP33A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27293,7 +27293,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1433117,
     "catalogPrice": 1433117,
     "spec": "Mã RP44 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-p08-600x1200.jpg",
     "desc": "Đèn LED Panel P08 600x1200/100W 6500K (KPK) (Mã RP44) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27311,7 +27311,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 158936,
     "catalogPrice": 158936,
     "spec": "Mã RO02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-170-15w.jpg",
     "desc": "Đèn LED ốp trần LN12 170/15W 6500K (Mã RO02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27329,7 +27329,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-220-22w.jpg",
     "desc": "Đèn LED ốp trần LN12 220/22W 6500K (Mã RO04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27347,7 +27347,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 263140,
     "catalogPrice": 263140,
     "spec": "Mã RO06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-300-30w.jpg",
     "desc": "Đèn LED ốp trần LN12 300/30W 6500K (Mã RO06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27365,7 +27365,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 158936,
     "catalogPrice": 158936,
     "spec": "Mã RO020 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-170x170.jpg",
     "desc": "Đèn LED ốp trần LN12 170x170/15W 6500K SS (Mã RO020) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27383,7 +27383,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222792,
     "catalogPrice": 222792,
     "spec": "Mã RO040 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-220x220.jpg",
     "desc": "Đèn LED ốp trần LN12 220x220/22W 6500K (Mã RO040) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27401,7 +27401,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 281852,
     "catalogPrice": 281852,
     "spec": "Mã RO060 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-300x300.jpg",
     "desc": "Đèn LED ốp trần LN12 300x300/30W 6500K (Mã RO060) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27419,7 +27419,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130166,
     "catalogPrice": 130166,
     "spec": "Mã RO01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
     "desc": "Đèn LED ốp trần LN12N 170/12W 6500K (Mã RO01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27437,7 +27437,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71280,
     "catalogPrice": 71280,
     "spec": "Mã RD-DEN-LED-OP-T - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
     "desc": "Đèn LED ốp trần LN12N 170/12W 4000K SS (Mã RD-DEN-LED-OP-T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27455,7 +27455,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130166,
     "catalogPrice": 130166,
     "spec": "Mã RO010 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-170x170.jpg",
     "desc": "Đèn LED ốp trần LN12N 170x170/12W 6500K (Mã RO010) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27473,7 +27473,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-220-18w.jpg",
     "desc": "Đèn LED ốp trần LN12N 220/18W 6500K (Mã RO03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27491,7 +27491,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO030 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-220x220.jpg",
     "desc": "Đèn LED ốp trần LN12N 220x220/18W 6500K (Mã RO030) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27509,7 +27509,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-300-24w.jpg",
     "desc": "Đèn LED ốp trần LN12N 300/24W 6500K (Mã RO05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27527,7 +27527,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO050 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-300x300.jpg",
     "desc": "Đèn LED ốp trần LN12N 300x300/24W 6500K (Mã RO050) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27545,7 +27545,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 550840,
     "catalogPrice": 550840,
     "spec": "Mã RO830 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln16-540x540.jpg",
     "desc": "Đèn LED ốp trần LN16 540x540/40W 6500K (Mã RO830) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27563,7 +27563,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135196,
     "catalogPrice": 135196,
     "spec": "Mã RO20 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-170-12w.jpg",
     "desc": "Đèn LED ốp trần LN29N 170/12W 6500K (Mã RO20) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27581,7 +27581,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO21 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-220-18w.jpg",
     "desc": "Đèn LED ốp trần LN29N 220/18W 6500K (Mã RO21) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27599,7 +27599,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO22 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-300-24w.jpg",
     "desc": "Đèn LED ốp trần LN29N 300/24W 6500K (Mã RO22) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27617,7 +27617,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135196,
     "catalogPrice": 135196,
     "spec": "Mã RO200 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-170x170.jpg",
     "desc": "Đèn LED ốp trần LN29N 170x170/12W 6500K (Mã RO200) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27635,7 +27635,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO210 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-220x220.jpg",
     "desc": "Đèn LED ốp trần LN29N 220x220/18W 6500K (Mã RO210) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27653,7 +27653,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO220 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-300x300.jpg",
     "desc": "Đèn LED ốp trần LN29N 300x300/24W 6500K (Mã RO220) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27671,7 +27671,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 322784,
     "catalogPrice": 322784,
     "spec": "Mã RO061 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-300-30w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12 300/30W (Mã RO061) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27689,7 +27689,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 322784,
     "catalogPrice": 322784,
     "spec": "Mã RO062 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-300x300.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12 300x300/30W (Mã RO062) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27707,7 +27707,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO01C - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 170/12W (Mã RO01C) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27725,7 +27725,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 225247,
     "catalogPrice": 225247,
     "spec": "Mã RO03A - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-220-18w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 220/18W (Mã RO03A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27743,7 +27743,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO051 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-300-24w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 300/24W (Mã RO051) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27761,7 +27761,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO01D - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-170x170.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 170x170/12W (Mã RO01D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27779,7 +27779,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 225247,
     "catalogPrice": 225247,
     "spec": "Mã RO031 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-220x220.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 220x220/18W (Mã RO031) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27797,7 +27797,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO052 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12n-300x300.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 300x300/24W (Mã RO052) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27815,7 +27815,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO201 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-170-12w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 170/12W (Mã RO201) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27833,7 +27833,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO211 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-220-18w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 220/18W (Mã RO211) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27851,7 +27851,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO221 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-300-24w.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 300/24W (Mã RO221) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27869,7 +27869,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO202 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-170x170.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 170x170/12W (Mã RO202) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27887,7 +27887,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO212 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-220x220.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 220x220/18W (Mã RO212) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27905,7 +27905,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO222 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln29n-300x300.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 300x300/24W (Mã RO222) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27923,7 +27923,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 287700,
     "catalogPrice": 287700,
     "spec": "Mã RO6712 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-220x220.jpg",
     "desc": "Đèn LED ốp trần LN12.RAD 220x220/18W (HL) 6500K (Mã RO6712) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27941,7 +27941,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 252614,
     "catalogPrice": 252614,
     "spec": "Mã RO6713 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-220-18w.jpg",
     "desc": "Đèn LED ốp trần LN12.RAD 220/18W (HL) 6500K (Mã RO6713) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27959,7 +27959,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124687,
     "catalogPrice": 124687,
     "spec": "Mã RD06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-19-5w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-19 5W 3000K SS (Mã RD06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27995,7 +27995,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 159175,
     "catalogPrice": 159175,
     "spec": "Mã RD051 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-16-5w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-16 5W 6500K SS (Mã RD051) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28013,7 +28013,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 128378,
     "catalogPrice": 128378,
     "spec": "Mã RD09 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-25-5w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-25 5W 3000K (Mã RD09) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28031,7 +28031,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 128378,
     "catalogPrice": 128378,
     "spec": "Mã RD10 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-26-5w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-26 5W 6500K (Mã RD10) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28049,7 +28049,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 159175,
     "catalogPrice": 159175,
     "spec": "Mã RD133 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-38-6w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-38 6W 6500K (Mã RD133) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28067,7 +28067,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 133338,
     "catalogPrice": 133338,
     "spec": "Mã RD131 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-32-5w.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-32 5W 3000K (Mã RD131) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28085,7 +28085,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 128378,
     "catalogPrice": 128378,
     "spec": "Mã RD11 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-27-v2.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-27.V2 5W 3000K (Mã RD11) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28103,7 +28103,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 128378,
     "catalogPrice": 128378,
     "spec": "Mã RD08 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-24-v2.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-24.V2 5W 3000K (Mã RD08) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28121,7 +28121,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119611,
     "catalogPrice": 119611,
     "spec": "Mã RD01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-01-v2.jpg",
     "desc": "Đèn bàn LED bảo vệ thị lực RD-RL-01.V2 5W 3000K (Mã RD01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28139,7 +28139,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 312582,
     "catalogPrice": 312582,
     "spec": "Mã RD1351 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-21-6w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-21 6W (Mã RD1351) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28157,7 +28157,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 290666,
     "catalogPrice": 290666,
     "spec": "Mã RD130 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-31-5w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-31 5W (Mã RD130) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28175,7 +28175,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 234494,
     "catalogPrice": 234494,
     "spec": "Mã RD135 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-20v2.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-20V2 6W SS (Mã RD135) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28193,7 +28193,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 209810,
     "catalogPrice": 209810,
     "spec": "Mã RD121 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-38-plus.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-38.Plus 6W (Mã RD121) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28211,7 +28211,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 209810,
     "catalogPrice": 209810,
     "spec": "Mã RD123 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-41-6w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-41 6W (Mã RD123) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28229,7 +28229,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 234494,
     "catalogPrice": 234494,
     "spec": "Mã RD1361 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-46-6w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-46 6W (Mã RD1361) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28247,7 +28247,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 216040,
     "catalogPrice": 216040,
     "spec": "Mã RD134 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-36-8w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-36 8W (Mã RD134) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28265,7 +28265,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 216040,
     "catalogPrice": 216040,
     "spec": "Mã RD136 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-45-8w.jpg",
     "desc": "Đèn bàn LED cảm ứng RD-RL-45 8W (Mã RD136) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28283,7 +28283,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 252604,
     "catalogPrice": 252604,
     "spec": "Mã RD-RD135-DEN-BA - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rl-20v2.jpg",
     "desc": "Rd135 Đèn bàn LED cảm ứng RD-RL-20V2 8W (Mã RD-RD135-DEN-BA) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28319,7 +28319,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 739710,
     "catalogPrice": 739710,
     "spec": "Mã RF04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-70w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 70W 6500K SS (Mã RF04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28337,7 +28337,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3969726,
     "catalogPrice": 3969726,
     "spec": "Mã RD-DEN-LED-CHIE - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-70w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 70W 5000K SS (Mã RD-DEN-LED-CHIE) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28355,7 +28355,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1025867,
     "catalogPrice": 1025867,
     "spec": "Mã RF05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-100w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 100W 6500K (Mã RF05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28373,7 +28373,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 357413,
     "catalogPrice": 357413,
     "spec": "Mã RF03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-50w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 50W 6500K (Mã RF03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28391,7 +28391,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 152466,
     "catalogPrice": 152466,
     "spec": "Mã RF00 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-10w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 10W 6500K SS (Mã RF00) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28409,7 +28409,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 212977,
     "catalogPrice": 212977,
     "spec": "Mã RF01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-20w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 20W 6500K SS (Mã RF01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28427,7 +28427,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1451143,
     "catalogPrice": 1451143,
     "spec": "Mã RF06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-150w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 150W 6500K SS (Mã RF06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28445,7 +28445,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2288123,
     "catalogPrice": 2288123,
     "spec": "Mã RF07 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-200w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 200W 6500K (Mã RF07) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28463,7 +28463,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246570,
     "catalogPrice": 246570,
     "spec": "Mã RF02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+    "image": "assets/images/products-sku/rangdong-cp06-30w.jpg",
     "desc": "Đèn LED Chiếu pha CP06 30W 6500K SS (Mã RF02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28481,7 +28481,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF22 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-30w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 30W 6500K SS (Mã RF22) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28499,7 +28499,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF23 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-50w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 50W 6500K SS (Mã RF23) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28517,7 +28517,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF25 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-100w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 100W 6500K SS (Mã RF25) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28535,7 +28535,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 444504,
     "catalogPrice": 444504,
     "spec": "Mã RF24 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-70w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 70W 6500K SS (Mã RF24) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28553,7 +28553,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 113671,
     "catalogPrice": 113671,
     "spec": "Mã RF20 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-10w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 10W 6500K SS (Mã RF20) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28571,7 +28571,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF21 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-20w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 20W 6500K SS (Mã RF21) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28589,7 +28589,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF220 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-30w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 30W 3000K SS (Mã RF220) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28607,7 +28607,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF230 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-50w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 50W 3000K SS (Mã RF230) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28625,7 +28625,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF250 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-100w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 100W 3000K SS (Mã RF250) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28643,7 +28643,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 988542,
     "catalogPrice": 988542,
     "spec": "Mã RF251 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-150w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 150W 6500K (Mã RF251) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28661,7 +28661,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1476026,
     "catalogPrice": 1476026,
     "spec": "Mã RF26 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-200w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 200W 6500K (Mã RF26) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28679,7 +28679,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF21V - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp10-20w.jpg",
     "desc": "Đèn LED Chiếu pha CP10 20W 3000K SS (Mã RF21V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28697,7 +28697,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 113671,
     "catalogPrice": 113671,
     "spec": "Mã RF50 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-10w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 10W 6500K (Mã RF50) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28715,7 +28715,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF51 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-20w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 20W 6500K (Mã RF51) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28733,7 +28733,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF52 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-30w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 30W 6500K (Mã RF52) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28751,7 +28751,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF53 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-50w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 50W 6500K (Mã RF53) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28769,7 +28769,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF55 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-100w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 100W 6500K (Mã RF55) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28787,7 +28787,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 988542,
     "catalogPrice": 988542,
     "spec": "Mã RF56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-150w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 150W 6500K (Mã RF56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28805,7 +28805,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1476026,
     "catalogPrice": 1476026,
     "spec": "Mã RF57 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp12-200w.jpg",
     "desc": "Đèn LED Chiếu pha CP12 200W 6500K (Mã RF57) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28823,7 +28823,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 251424,
     "catalogPrice": 251424,
     "spec": "Mã RD-DEN-LED-GAN- - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-gt16-220x100.jpg",
     "desc": "Đèn LED gắn tường cảm biến GT16.PIR 220x100/15W 3000K (Mã RD-DEN-LED-GAN-) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28841,7 +28841,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 207360,
     "catalogPrice": 207360,
     "spec": "Mã RO31 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-gt16-220x100.jpg",
     "desc": "Đèn LED gắn tường cảm biến GT16.PIR 220x100/15W 6500K (Mã RO31) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28859,7 +28859,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 251424,
     "catalogPrice": 251424,
     "spec": "Mã RO30 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-gt16-180-15w.jpg",
     "desc": "Đèn LED gắn tường cảm biến GT16.PIR 180/15W 6500K (Mã RO30) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28877,7 +28877,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88906,
     "catalogPrice": 88906,
     "spec": "Mã ROO02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+    "image": "assets/images/products-sku/rangdong-ln12-90x195.jpg",
     "desc": "Đèn LED ốp tường LN12 90x195/10W 6500K (Mã ROO02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28895,7 +28895,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1664077,
     "catalogPrice": 1664077,
     "spec": "Mã RD1741 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb02-430-150w.jpg",
     "desc": "Đèn LED Highbay HB02 430/150W 6500K (Mã RD1741) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28931,7 +28931,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 852677,
     "catalogPrice": 852677,
     "spec": "Mã RD171 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb02-350-70w.jpg",
     "desc": "Đèn LED Highbay HB02 350/70W 6500K (Mã RD171) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28949,7 +28949,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 813758,
     "catalogPrice": 813758,
     "spec": "Mã RD1711 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb02-350-50w.jpg",
     "desc": "Đèn LED Highbay HB02 350/50W 6500K (Mã RD1711) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28967,7 +28967,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1365698,
     "catalogPrice": 1365698,
     "spec": "Mã RD174 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb02-430-100w.jpg",
     "desc": "Đèn LED Highbay HB02 430/100W 3000K SS (Mã RD174) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28985,7 +28985,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2033216,
     "catalogPrice": 2033216,
     "spec": "Mã RD175 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb02-500-200w.jpg",
     "desc": "Đèn LED Highbay HB02 500/200W 6500K SS (Mã RD175) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29003,7 +29003,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1046093,
     "catalogPrice": 1046093,
     "spec": "Mã RD163 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb03-290-100w.jpg",
     "desc": "Đèn LED High Bay HB03 290/100W 6500K SS (Mã RD163) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29021,7 +29021,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2021423,
     "catalogPrice": 2021423,
     "spec": "Mã RD162 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb03-390-200w.jpg",
     "desc": "Đèn LED High Bay HB03 390/200W 6500K SS (Mã RD162) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29039,7 +29039,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1565011,
     "catalogPrice": 1565011,
     "spec": "Mã RD160 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb03-350-120w.jpg",
     "desc": "Đèn LED High Bay HB03 350/120W 6500K SS (Mã RD160) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29057,7 +29057,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1589777,
     "catalogPrice": 1589777,
     "spec": "Mã RD161 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb03-350-150w.jpg",
     "desc": "Đèn LED High Bay HB03 350/150W 6500K SS (Mã RD161) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29075,7 +29075,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2565108,
     "catalogPrice": 2565108,
     "spec": "Mã RD1621 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb03-390-250w.jpg",
     "desc": "Đèn LED High Bay HB03 390/250W 6500K (Mã RD1621) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29093,7 +29093,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 623881,
     "catalogPrice": 623881,
     "spec": "Mã RD176 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb04-300-100w.jpg",
     "desc": "Đèn LED Highbay HB04 300/100W 6500K (Mã RD176) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29111,7 +29111,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 855036,
     "catalogPrice": 855036,
     "spec": "Mã RD178 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb04-360-120w.jpg",
     "desc": "Đèn LED Highbay HB04 360/120W 6500K (Mã RD178) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29129,7 +29129,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 879803,
     "catalogPrice": 879803,
     "spec": "Mã RD177 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb04-360-150w.jpg",
     "desc": "Đèn LED Highbay HB04 360/150W 6500K (Mã RD177) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29147,7 +29147,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 970613,
     "catalogPrice": 970613,
     "spec": "Mã RD190 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb08-300-150w.jpg",
     "desc": "Đèn LED Highbay HB08 300/150W 6500K (Mã RD190) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29165,7 +29165,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1112136,
     "catalogPrice": 1112136,
     "spec": "Mã RD1900 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+    "image": "assets/images/products-sku/rangdong-hb08-300-200w.jpg",
     "desc": "Đèn LED Highbay HB08 300/200W 6500K (Mã RD1900) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29183,7 +29183,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2241964,
     "catalogPrice": 2241964,
     "spec": "Mã RD672 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd02-70w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 70W 5000K (Mã RD672) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29201,7 +29201,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2776213,
     "catalogPrice": 2776213,
     "spec": "Mã RD673 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd02-100w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 100W 5000K (Mã RD673) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29219,7 +29219,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4754000,
     "catalogPrice": 4754000,
     "spec": "Mã RD674 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd02-200w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 200W 5000K (Mã RD674) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29237,7 +29237,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2992037,
     "catalogPrice": 2992037,
     "spec": "Mã RD682 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd08-80w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 80W 5000K (Mã RD682) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29255,7 +29255,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3725598,
     "catalogPrice": 3725598,
     "spec": "Mã RD69 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd08-100w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 100W 5000K (Mã RD69) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29273,7 +29273,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4884910,
     "catalogPrice": 4884910,
     "spec": "Mã RD692 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd08-200w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 200W 5000K (Mã RD692) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29291,7 +29291,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3847073,
     "catalogPrice": 3847073,
     "spec": "Mã RD691 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd08-120w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 120W 5000K (Mã RD691) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29309,7 +29309,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3969726,
     "catalogPrice": 3969726,
     "spec": "Mã RD6933 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd10-150w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 150W 5000K (Mã RD6933) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29327,7 +29327,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4884910,
     "catalogPrice": 4884910,
     "spec": "Mã RD693 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd10-200w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 200W 5000K (Mã RD693) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29345,7 +29345,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5111346,
     "catalogPrice": 5111346,
     "spec": "Mã RD6934 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd10-250w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 250W 4000K (Mã RD6934) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29363,7 +29363,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1954200,
     "catalogPrice": 1954200,
     "spec": "Mã RD6938 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd12-100w.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD12 100W 5000K (Mã RD6938) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29381,7 +29381,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1928254,
     "catalogPrice": 1928254,
     "spec": "Mã RF162 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd05-300w.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 300W.V2 6500K (Mã RF162) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29399,7 +29399,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3108793,
     "catalogPrice": 3108793,
     "spec": "Mã RF1622 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd05-400w.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 400W.V2 6500K (Mã RF1622) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29417,7 +29417,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3760979,
     "catalogPrice": 3760979,
     "spec": "Mã RF1623 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+    "image": "assets/images/products-sku/rangdong-csd05-500w.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 500W.V2 6500K (Mã RF1623) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29435,7 +29435,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1154580,
     "catalogPrice": 1154580,
     "spec": "Mã RF35 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp03-200w.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 200W.V2 6500K (Mã RF35) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29453,7 +29453,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1576351,
     "catalogPrice": 1576351,
     "spec": "Mã RF36 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp03-300w.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 300W.V2 6500K (Mã RF36) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29471,7 +29471,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2295475,
     "catalogPrice": 2295475,
     "spec": "Mã RF37 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp03-400w.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 400W.V2 6500K (Mã RF37) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29489,7 +29489,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2852858,
     "catalogPrice": 2852858,
     "spec": "Mã RF371 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp03-500w.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 500W.V2 6500K (Mã RF371) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29507,7 +29507,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 855982,
     "catalogPrice": 855982,
     "spec": "Mã RF34 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+    "image": "assets/images/products-sku/rangdong-cp03-100w.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 100W.V2 6500K (Mã RF34) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29525,7 +29525,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
+    "image": "assets/images/products-sku/rangdong-rd-02.jpg",
     "desc": "Vợt bắt muỗi VBM RD.02 (Mã RV01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29543,7 +29543,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
+    "image": "assets/images/products-sku/rangdong-rd-03.jpg",
     "desc": "Vợt bắt muỗi VBM RD.03 (Mã RV02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29561,7 +29561,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RD-VOT-BAT-MUOI - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
+    "image": "assets/images/products-sku/rangdong-rd-05.jpg",
     "desc": "Vợt bắt muỗi VBM RD.05 (Mã RD-VOT-BAT-MUOI) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29579,7 +29579,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
+    "image": "assets/images/products-sku/rangdong-rd-06.jpg",
     "desc": "Vợt bắt muỗi VBM RD.06 (Mã RV05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29597,7 +29597,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 277344,
     "catalogPrice": 277344,
     "spec": "Mã RD07 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-dbm01-5w.jpg",
     "desc": "Đèn bắt muỗi DBM01 5W (Mã RD07) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29615,7 +29615,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 244063,
     "catalogPrice": 244063,
     "spec": "Mã RD-RD11-DEN-BAT - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-dbm02-400x250.jpg",
     "desc": "RĐ11 Đèn bắt muỗi DBM02 400x250/4W (Mã RD-RD11-DEN-BAT) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29633,7 +29633,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 277344,
     "catalogPrice": 277344,
     "spec": "Mã RD-RD12-DEN-BAT - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-dbm02-500x250.jpg",
     "desc": "RĐ12 Đèn bắt muỗi DBM02 500x250/4W (Mã RD-RD12-DEN-BAT) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29651,7 +29651,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 43675,
     "catalogPrice": 43675,
     "spec": "Mã RL7F - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+    "image": "assets/images/products-sku/rangdong-ld02-7w.jpg",
     "desc": "Bộ Driver LED dây LD02 1000/7W,9W (Mã RL7F) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29669,7 +29669,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28324,
     "catalogPrice": 28324,
     "spec": "Mã RL502 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+    "image": "assets/images/products-sku/rangdong-ld03-8w.jpg",
     "desc": "Đèn LED dây LD03 1000/8W 3000K (220V-100m) (Mã RL502) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29687,7 +29687,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42546,
     "catalogPrice": 42546,
     "spec": "Mã RL503 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
     "desc": "Đèn LED dây LD03 1000/10W 3000K (220V-100m) (Mã RL503) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29705,7 +29705,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42546,
     "catalogPrice": 42546,
     "spec": "Mã RD-DEN-LED-DAY- - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
     "desc": "Đèn LED dây LD03 1000/10W 6500K (220V-100m) (Mã RD-DEN-LED-DAY-) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29723,7 +29723,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 46765,
     "catalogPrice": 46765,
     "spec": "Mã RL51 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
     "desc": "Đèn LED dây LD03 đổi màu 1000/10W (220V-100m) (Mã RL51) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29741,7 +29741,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316678,
     "catalogPrice": 316678,
     "spec": "Mã RQ00 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhgt01-200x200.jpg",
     "desc": "Quạt hút gắn tường 1 chiều.QHGT01.1C 200x200 (Mã RQ00) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29759,7 +29759,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 380014,
     "catalogPrice": 380014,
     "spec": "Mã RQ01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhgt01-250x250.jpg",
     "desc": "Quạt hút gắn tường 1 chiều.QHGT01.1C 250x250 (Mã RQ01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29777,7 +29777,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 443348,
     "catalogPrice": 443348,
     "spec": "Mã RQ02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhgt01-300x300.jpg",
     "desc": "Quạt hút gắn tường 1 chiều.QHGT01.1C 300x300 (Mã RQ02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29795,7 +29795,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316678,
     "catalogPrice": 316678,
     "spec": "Mã RQ16 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhat01-200x200.jpg",
     "desc": "Quạt hút âm trần cổ đứng.QHAT01.CĐ 200x200 (Mã RQ16) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29813,7 +29813,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 443348,
     "catalogPrice": 443348,
     "spec": "Mã RD-QUAT-HUT-AM- - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhat01-250x250.jpg",
     "desc": "Quạt hút âm trần cổ đứng.QHAT01.CĐ 250x250 (Mã RD-QUAT-HUT-AM-) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29831,7 +29831,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316678,
     "catalogPrice": 316678,
     "spec": "Mã RQ10 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhat01-200x200.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 200x200 (Mã RQ10) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29849,7 +29849,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 380014,
     "catalogPrice": 380014,
     "spec": "Mã RQ11 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhat01-250x250.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 250x250 (Mã RQ11) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29867,7 +29867,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 443348,
     "catalogPrice": 443348,
     "spec": "Mã RQ12 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-qhat01-300x300.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 300x300 (Mã RQ12) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29885,7 +29885,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 166290,
     "catalogPrice": 166290,
     "spec": "Mã RTF00 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-wifi-oc-01.jpg",
     "desc": "Ổ cắm Wifi đơn OC.01.WF 16A (Mã RTF00) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29903,7 +29903,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117936,
     "catalogPrice": 117936,
     "spec": "Mã RO42 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
     "desc": "Ổ cắm đa năng OC02 4C/3M/10A (Mã RO42) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29921,7 +29921,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135626,
     "catalogPrice": 135626,
     "spec": "Mã RO421 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
     "desc": "Ổ cắm đa năng OC02 4C/5M/10A (Mã RO421) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29939,7 +29939,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 165110,
     "catalogPrice": 165110,
     "spec": "Mã RO40 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
     "desc": "Ổ cắm đa năng USB OC02.USB 3C/3M/10A (Mã RO40) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29957,7 +29957,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 182801,
     "catalogPrice": 182801,
     "spec": "Mã RO41 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
     "desc": "Ổ cắm đa năng USB OC02.USB 3C/5M/10A (Mã RO41) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29975,7 +29975,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 76658,
     "catalogPrice": 76658,
     "spec": "Mã RO62 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
     "desc": "Ổ cắm đa năng OC05 3C/2M/10A (Mã RO62) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29993,7 +29993,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 106142,
     "catalogPrice": 106142,
     "spec": "Mã RO63 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
     "desc": "Ổ cắm đa năng OC05 3C/5M/10A (Mã RO63) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30011,7 +30011,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 106142,
     "catalogPrice": 106142,
     "spec": "Mã RD-O-CAM-DA-NAN - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
     "desc": "Ổ cắm đa năng OC05.V2 3C/2M/10A (Mã RD-O-CAM-DA-NAN) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30029,7 +30029,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94349,
     "catalogPrice": 94349,
     "spec": "Mã RO60 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc06.jpg",
     "desc": "Ổ cắm đa năng OC06 6C/2M/10A (Mã RO60) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30047,7 +30047,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 123833,
     "catalogPrice": 123833,
     "spec": "Mã RO61 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc06.jpg",
     "desc": "Ổ cắm đa năng OC06 6C/5M/10A (Mã RO61) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30065,7 +30065,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 188934,
     "catalogPrice": 188934,
     "spec": "Mã RO50 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+    "image": "assets/images/products-sku/rangdong-oc03.jpg",
     "desc": "Ổ cắm máy bơm an toàn OC03.MB 16A (Mã RO50) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30083,7 +30083,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44815,
     "catalogPrice": 44815,
     "spec": "Mã RA50 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat gia dụng RD.HB 2P1E 15A (Mã RA50) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30101,7 +30101,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44815,
     "catalogPrice": 44815,
     "spec": "Mã RA51 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat gia dụng RD.HB 2P1E 20A (Mã RA51) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30119,7 +30119,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44815,
     "catalogPrice": 44815,
     "spec": "Mã RA52 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat gia dụng RD.HB 2P1E 30A (Mã RA52) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30137,7 +30137,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44815,
     "catalogPrice": 44815,
     "spec": "Mã RA53 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat gia dụng RD.HB 2P1E 40A (Mã RA53) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30155,7 +30155,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178084,
     "catalogPrice": 178084,
     "spec": "Mã RAC01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat chống giật RD.RCBO 1P+N 20A (Mã RAC01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30173,7 +30173,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178084,
     "catalogPrice": 178084,
     "spec": "Mã RAC02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat chống giật RD.RCBO 1P+N 25A (Mã RAC02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30191,7 +30191,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178084,
     "catalogPrice": 178084,
     "spec": "Mã RAC03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat chống giật RD.RCBO 1P+N 32A (Mã RAC03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30209,7 +30209,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178084,
     "catalogPrice": 178084,
     "spec": "Mã RAC04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat chống giật RD.RCBO 1P+N 40A (Mã RAC04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30227,7 +30227,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 217002,
     "catalogPrice": 217002,
     "spec": "Mã RAC05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
     "desc": "Aptomat chống giật RD.RCBO 1P+N 50A (Mã RAC05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30245,7 +30245,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4717,
     "catalogPrice": 4717,
     "spec": "Mã RD-VO-HOP-APTOM - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-hat01.jpg",
     "desc": "Vỏ hộp Aptomat nổi tường HAT01-1 (Mã RD-VO-HOP-APTOM) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30263,7 +30263,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1155773,
     "catalogPrice": 1155773,
     "spec": "Mã RD-APTOMAT-THON - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-rd-mcb.jpg",
     "desc": "Aptomat thông minh WiFi RD.MCB.WF 2P C63 (Mã RD-APTOMAT-THON) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30281,7 +30281,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 59914,
     "catalogPrice": 59914,
     "spec": "Mã RM08 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
     "desc": "Máng đèn FS-40/36x1-M9-k/balÁt(lắp Led Tube) (Mã RM08) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30299,7 +30299,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 53011,
     "catalogPrice": 53011,
     "spec": "Mã RM080 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
     "desc": "Máng đèn FS40/36x1-M9-koBL,ko nắp(lắp Led Tube) (Mã RM080) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30317,7 +30317,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 75283,
     "catalogPrice": 75283,
     "spec": "Mã RM09 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
     "desc": "Máng đèn FS-40/36x2-M9-k/balÁt(lắp Led Tube) (Mã RM09) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30335,7 +30335,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 65515,
     "catalogPrice": 65515,
     "spec": "Mã RM090 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
     "desc": "Máng đèn FS40/36x2-M9-koBL,ko nắp(lắp Led Tube) (Mã RM090) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30407,7 +30407,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 137278,
     "catalogPrice": 137278,
     "spec": "Mã RD-RD00-DUI-DEN - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/rangdong-e27-300w.jpg",
     "desc": "RĐ00 Đui đèn cảm biến ĐCB01.PIR E27/300W (Mã RD-RD00-DUI-DEN) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30425,7 +30425,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 401863,
     "catalogPrice": 401863,
     "spec": "Mã RM56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSBA /20Wx1 6500K (Mã RM56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30443,7 +30443,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 401863,
     "catalogPrice": 401863,
     "spec": "Mã RM531 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSLH/20Wx1 6500K (Mã RM531) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30461,7 +30461,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 566093,
     "catalogPrice": 566093,
     "spec": "Mã RM532 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSLH/20Wx2 6500K SS (Mã RM532) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30515,7 +30515,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 467804,
     "catalogPrice": 467804,
     "spec": "Mã RM561 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CSBA/20Wx1 6500K (Mã RM561) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30533,7 +30533,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 705439,
     "catalogPrice": 705439,
     "spec": "Mã RM55 - Chính hãng Rạng Đông",
-    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CSLH/20Wx2 6500K (Mã RM55) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [

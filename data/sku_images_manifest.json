@@ -583,5 +583,1600 @@
     "image": "assets/images/products-sku/panasonic-bqdx12g11av.jpg",
     "model": "BQDX12G11AV",
     "brand": "Panasonic"
+  },
+  "rang-dong-rp122": {
+    "image": "assets/images/products-sku/rangdong-bgn045st1.jpg",
+    "model": "BGN045ST1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-binh-giu-nhi": {
+    "image": "assets/images/products-sku/rangdong-bgn04st1.jpg",
+    "model": "BGN04ST1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp124": {
+    "image": "assets/images/products-sku/rangdong-bgn06st1.jpg",
+    "model": "BGN06ST1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd54": {
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
+    "model": "AT04-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd540": {
+    "image": "assets/images/products-sku/rangdong-at04-110-12w.jpg",
+    "model": "AT04-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd57": {
+    "image": "assets/images/products-sku/rangdong-at04-155-16w.jpg",
+    "model": "AT04-155-16W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd56": {
+    "image": "assets/images/products-sku/rangdong-at04-155-25w.jpg",
+    "model": "AT04-155-25W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-down": {
+    "image": "assets/images/products-sku/rangdong-at04-155-25w.jpg",
+    "model": "AT04-155-25W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd301": {
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
+    "model": "AT04-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd3011": {
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
+    "model": "AT04-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd3012": {
+    "image": "assets/images/products-sku/rangdong-at04-90-8w.jpg",
+    "model": "AT04-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd49d": {
+    "image": "assets/images/products-sku/rangdong-at04-90-10w.jpg",
+    "model": "AT04-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd49j": {
+    "image": "assets/images/products-sku/rangdong-at04-90-10w.jpg",
+    "model": "AT04-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd450": {
+    "image": "assets/images/products-sku/rangdong-at04-110-10w.jpg",
+    "model": "AT04-110-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd285": {
+    "image": "assets/images/products-sku/rangdong-at06-90-8w.jpg",
+    "model": "AT06-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd284": {
+    "image": "assets/images/products-sku/rangdong-at06-90-8w.jpg",
+    "model": "AT06-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd36": {
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
+    "model": "AT10-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd360": {
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
+    "model": "AT10-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd362": {
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
+    "model": "AT10-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd361": {
+    "image": "assets/images/products-sku/rangdong-at10-90-8w.jpg",
+    "model": "AT10-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd384": {
+    "image": "assets/images/products-sku/rangdong-at10-90-10w.jpg",
+    "model": "AT10-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd383": {
+    "image": "assets/images/products-sku/rangdong-at10-90-10w.jpg",
+    "model": "AT10-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd39q": {
+    "image": "assets/images/products-sku/rangdong-at02-90-7w.jpg",
+    "model": "AT02-90-7W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd39h": {
+    "image": "assets/images/products-sku/rangdong-at02-90-9w.jpg",
+    "model": "AT02-90-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd26": {
+    "image": "assets/images/products-sku/rangdong-at10-90-7w.jpg",
+    "model": "AT10-90-7W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd38": {
+    "image": "assets/images/products-sku/rangdong-at10-90-9w.jpg",
+    "model": "AT10-90-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd381": {
+    "image": "assets/images/products-sku/rangdong-at10-90-9w.jpg",
+    "model": "AT10-90-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd3821": {
+    "image": "assets/images/products-sku/rangdong-at10-110-12w.jpg",
+    "model": "AT10-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd382": {
+    "image": "assets/images/products-sku/rangdong-at10-110-12w.jpg",
+    "model": "AT10-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd490": {
+    "image": "assets/images/products-sku/rangdong-at20-90-8w.jpg",
+    "model": "AT20-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd491": {
+    "image": "assets/images/products-sku/rangdong-at20-90-10w.jpg",
+    "model": "AT20-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd492": {
+    "image": "assets/images/products-sku/rangdong-at20-110-10w.jpg",
+    "model": "AT20-110-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd493": {
+    "image": "assets/images/products-sku/rangdong-at20-110-12w.jpg",
+    "model": "AT20-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd64": {
+    "image": "assets/images/products-sku/rangdong-at39-76-12w.jpg",
+    "model": "AT39-76-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd593": {
+    "image": "assets/images/products-sku/rangdong-at40-95-12w.jpg",
+    "model": "AT40-95-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd591": {
+    "image": "assets/images/products-sku/rangdong-at41-86-12w.jpg",
+    "model": "AT41-86-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd542": {
+    "image": "assets/images/products-sku/rangdong-at26-90-8w.jpg",
+    "model": "AT26-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd543": {
+    "image": "assets/images/products-sku/rangdong-at26-90-10w.jpg",
+    "model": "AT26-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd544": {
+    "image": "assets/images/products-sku/rangdong-at26-110-10w.jpg",
+    "model": "AT26-110-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd541": {
+    "image": "assets/images/products-sku/rangdong-at26-110-12w.jpg",
+    "model": "AT26-110-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd558": {
+    "image": "assets/images/products-sku/rangdong-at58-90-8w.jpg",
+    "model": "AT58-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd552a": {
+    "image": "assets/images/products-sku/rangdong-at58-90-8w.jpg",
+    "model": "AT58-90-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd556": {
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
+    "model": "AT58-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd555": {
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
+    "model": "AT58-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd552": {
+    "image": "assets/images/products-sku/rangdong-at58-90-10w.jpg",
+    "model": "AT58-90-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd5521": {
+    "image": "assets/images/products-sku/rangdong-at58-110-10w.jpg",
+    "model": "AT58-110-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb30": {
+    "image": "assets/images/products-sku/rangdong-t8-600-10w.jpg",
+    "model": "T8-600-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb32": {
+    "image": "assets/images/products-sku/rangdong-t8-600-10w.jpg",
+    "model": "T8-600-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb31": {
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
+    "model": "T8-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-bong-led-tub": {
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
+    "model": "T8-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb33": {
+    "image": "assets/images/products-sku/rangdong-t8-20w.jpg",
+    "model": "T8-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm01": {
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
+    "model": "M11",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm02": {
+    "image": "assets/images/products-sku/rangdong-m11.jpg",
+    "model": "M11",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm04": {
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
+    "model": "M21",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm05": {
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
+    "model": "M21",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-bo-den-led-t": {
+    "image": "assets/images/products-sku/rangdong-m21.jpg",
+    "model": "M21",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm17a": {
+    "image": "assets/images/products-sku/rangdong-t5-16w.jpg",
+    "model": "T5-16W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm17": {
+    "image": "assets/images/products-sku/rangdong-t5-600-8w.jpg",
+    "model": "T5-600-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm17b": {
+    "image": "assets/images/products-sku/rangdong-t5-300-4w.jpg",
+    "model": "T5-300-4W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm43d": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm43f": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm43h": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm43t": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm45i": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm450": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm56": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm531": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm532": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm561": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm55": {
+    "image": "assets/images/products-sku/rangdong-t8.jpg",
+    "model": "T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm12a": {
+    "image": "assets/images/products-sku/rangdong-m26-300-9w.jpg",
+    "model": "M26-300-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-bo-den-led-m": {
+    "image": "assets/images/products-sku/rangdong-m26-300-9w.jpg",
+    "model": "M26-300-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm12c": {
+    "image": "assets/images/products-sku/rangdong-m26-600-25w.jpg",
+    "model": "M26-600-25W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm12b": {
+    "image": "assets/images/products-sku/rangdong-m26-50w.jpg",
+    "model": "M26-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-bo-den-led-d": {
+    "image": "assets/images/products-sku/rangdong-m26-50w.jpg",
+    "model": "M26-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm13": {
+    "image": "assets/images/products-sku/rangdong-m26-40w.jpg",
+    "model": "M26-40W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm14c": {
+    "image": "assets/images/products-sku/rangdong-m36-600-25w.jpg",
+    "model": "M36-600-25W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm141": {
+    "image": "assets/images/products-sku/rangdong-m36-50w.jpg",
+    "model": "M36-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm05d": {
+    "image": "assets/images/products-sku/rangdong-m66-60w.jpg",
+    "model": "M66-60W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm05h": {
+    "image": "assets/images/products-sku/rangdong-m66-60w.jpg",
+    "model": "M66-60W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb03v": {
+    "image": "assets/images/products-sku/rangdong-a45n1-3w.jpg",
+    "model": "A45N1-3W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb03": {
+    "image": "assets/images/products-sku/rangdong-a45n1-3w.jpg",
+    "model": "A45N1-3W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-led-bulb-led": {
+    "image": "assets/images/products-sku/rangdong-a60n-3w.jpg",
+    "model": "A60N-3W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb04": {
+    "image": "assets/images/products-sku/rangdong-a55n4-5w.jpg",
+    "model": "A55N4-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb04v": {
+    "image": "assets/images/products-sku/rangdong-a55n4-5w.jpg",
+    "model": "A55N4-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb05": {
+    "image": "assets/images/products-sku/rangdong-a60n3-7w.jpg",
+    "model": "A60N3-7W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb05v": {
+    "image": "assets/images/products-sku/rangdong-a60n3-7w.jpg",
+    "model": "A60N3-7W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb06": {
+    "image": "assets/images/products-sku/rangdong-a60n1-9w.jpg",
+    "model": "A60N1-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb06v": {
+    "image": "assets/images/products-sku/rangdong-a60n1-9w.jpg",
+    "model": "A60N1-9W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb04x": {
+    "image": "assets/images/products-sku/rangdong-tr60n2-10w.jpg",
+    "model": "TR60N2-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-bong-led-bul": {
+    "image": "assets/images/products-sku/rangdong-tr60n2-10w.jpg",
+    "model": "TR60N2-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb07": {
+    "image": "assets/images/products-sku/rangdong-a70n1-12w.jpg",
+    "model": "A70N1-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb07v": {
+    "image": "assets/images/products-sku/rangdong-a70n1-12w.jpg",
+    "model": "A70N1-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb08": {
+    "image": "assets/images/products-sku/rangdong-a80n1-15w.jpg",
+    "model": "A80N1-15W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb08v": {
+    "image": "assets/images/products-sku/rangdong-a80n1-15w.jpg",
+    "model": "A80N1-15W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb11": {
+    "image": "assets/images/products-sku/rangdong-a95n1-20w.jpg",
+    "model": "A95N1-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb11v": {
+    "image": "assets/images/products-sku/rangdong-a95n1-20w.jpg",
+    "model": "A95N1-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb11t": {
+    "image": "assets/images/products-sku/rangdong-tr80n1-20w.jpg",
+    "model": "TR80N1-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb12": {
+    "image": "assets/images/products-sku/rangdong-a120n1-30w.jpg",
+    "model": "A120N1-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb12v": {
+    "image": "assets/images/products-sku/rangdong-a120n1-30w.jpg",
+    "model": "A120N1-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb12t": {
+    "image": "assets/images/products-sku/rangdong-tr100n1.jpg",
+    "model": "TR100N1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb13": {
+    "image": "assets/images/products-sku/rangdong-tr120n1.jpg",
+    "model": "TR120N1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb13v": {
+    "image": "assets/images/products-sku/rangdong-tr120n1.jpg",
+    "model": "TR120N1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb14": {
+    "image": "assets/images/products-sku/rangdong-tr140n1.jpg",
+    "model": "TR140N1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb14v": {
+    "image": "assets/images/products-sku/rangdong-tr140n1.jpg",
+    "model": "TR140N1",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb15": {
+    "image": "assets/images/products-sku/rangdong-e27-60w.jpg",
+    "model": "E27-60W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rb16": {
+    "image": "assets/images/products-sku/rangdong-tr135-80w.jpg",
+    "model": "TR135-80W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp46b": {
+    "image": "assets/images/products-sku/rangdong-p06-600x600.jpg",
+    "model": "P06-600X600",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-pane": {
+    "image": "assets/images/products-sku/rangdong-p06-600x600.jpg",
+    "model": "P06-600X600",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp46v": {
+    "image": "assets/images/products-sku/rangdong-p06-300x1200.jpg",
+    "model": "P06-300X1200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp56": {
+    "image": "assets/images/products-sku/rangdong-p06-320x1280.jpg",
+    "model": "P06-320X1280",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp561": {
+    "image": "assets/images/products-sku/rangdong-p06-640x640.jpg",
+    "model": "P06-640X640",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp451": {
+    "image": "assets/images/products-sku/rangdong-p08-600x600.jpg",
+    "model": "P08-600X600",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp33a": {
+    "image": "assets/images/products-sku/rangdong-p08-300x1200.jpg",
+    "model": "P08-300X1200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp44": {
+    "image": "assets/images/products-sku/rangdong-p08-600x1200.jpg",
+    "model": "P08-600X1200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro02": {
+    "image": "assets/images/products-sku/rangdong-ln12-170-15w.jpg",
+    "model": "LN12-170-15W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro04": {
+    "image": "assets/images/products-sku/rangdong-ln12-220-22w.jpg",
+    "model": "LN12-220-22W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro06": {
+    "image": "assets/images/products-sku/rangdong-ln12-300-30w.jpg",
+    "model": "LN12-300-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro061": {
+    "image": "assets/images/products-sku/rangdong-ln12-300-30w.jpg",
+    "model": "LN12-300-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro020": {
+    "image": "assets/images/products-sku/rangdong-ln12-170x170.jpg",
+    "model": "LN12-170X170",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro040": {
+    "image": "assets/images/products-sku/rangdong-ln12-220x220.jpg",
+    "model": "LN12-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro6712": {
+    "image": "assets/images/products-sku/rangdong-ln12-220x220.jpg",
+    "model": "LN12-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro060": {
+    "image": "assets/images/products-sku/rangdong-ln12-300x300.jpg",
+    "model": "LN12-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro062": {
+    "image": "assets/images/products-sku/rangdong-ln12-300x300.jpg",
+    "model": "LN12-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro01": {
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
+    "model": "LN12N-170-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-op-t": {
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
+    "model": "LN12N-170-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro01c": {
+    "image": "assets/images/products-sku/rangdong-ln12n-170-12w.jpg",
+    "model": "LN12N-170-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro010": {
+    "image": "assets/images/products-sku/rangdong-ln12n-170x170.jpg",
+    "model": "LN12N-170X170",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro01d": {
+    "image": "assets/images/products-sku/rangdong-ln12n-170x170.jpg",
+    "model": "LN12N-170X170",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro03": {
+    "image": "assets/images/products-sku/rangdong-ln12n-220-18w.jpg",
+    "model": "LN12N-220-18W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro03a": {
+    "image": "assets/images/products-sku/rangdong-ln12n-220-18w.jpg",
+    "model": "LN12N-220-18W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro030": {
+    "image": "assets/images/products-sku/rangdong-ln12n-220x220.jpg",
+    "model": "LN12N-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro031": {
+    "image": "assets/images/products-sku/rangdong-ln12n-220x220.jpg",
+    "model": "LN12N-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro05": {
+    "image": "assets/images/products-sku/rangdong-ln12n-300-24w.jpg",
+    "model": "LN12N-300-24W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro051": {
+    "image": "assets/images/products-sku/rangdong-ln12n-300-24w.jpg",
+    "model": "LN12N-300-24W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro050": {
+    "image": "assets/images/products-sku/rangdong-ln12n-300x300.jpg",
+    "model": "LN12N-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro052": {
+    "image": "assets/images/products-sku/rangdong-ln12n-300x300.jpg",
+    "model": "LN12N-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro830": {
+    "image": "assets/images/products-sku/rangdong-ln16-540x540.jpg",
+    "model": "LN16-540X540",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro20": {
+    "image": "assets/images/products-sku/rangdong-ln29n-170-12w.jpg",
+    "model": "LN29N-170-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro201": {
+    "image": "assets/images/products-sku/rangdong-ln29n-170-12w.jpg",
+    "model": "LN29N-170-12W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro21": {
+    "image": "assets/images/products-sku/rangdong-ln29n-220-18w.jpg",
+    "model": "LN29N-220-18W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro211": {
+    "image": "assets/images/products-sku/rangdong-ln29n-220-18w.jpg",
+    "model": "LN29N-220-18W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro22": {
+    "image": "assets/images/products-sku/rangdong-ln29n-300-24w.jpg",
+    "model": "LN29N-300-24W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro221": {
+    "image": "assets/images/products-sku/rangdong-ln29n-300-24w.jpg",
+    "model": "LN29N-300-24W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro200": {
+    "image": "assets/images/products-sku/rangdong-ln29n-170x170.jpg",
+    "model": "LN29N-170X170",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro202": {
+    "image": "assets/images/products-sku/rangdong-ln29n-170x170.jpg",
+    "model": "LN29N-170X170",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro210": {
+    "image": "assets/images/products-sku/rangdong-ln29n-220x220.jpg",
+    "model": "LN29N-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro212": {
+    "image": "assets/images/products-sku/rangdong-ln29n-220x220.jpg",
+    "model": "LN29N-220X220",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro220": {
+    "image": "assets/images/products-sku/rangdong-ln29n-300x300.jpg",
+    "model": "LN29N-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro222": {
+    "image": "assets/images/products-sku/rangdong-ln29n-300x300.jpg",
+    "model": "LN29N-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro6713": {
+    "image": "assets/images/products-sku/rangdong-ln12-220-18w.jpg",
+    "model": "LN12-220-18W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd06": {
+    "image": "assets/images/products-sku/rangdong-rl-19-5w.jpg",
+    "model": "RL-19-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd051": {
+    "image": "assets/images/products-sku/rangdong-rl-16-5w.jpg",
+    "model": "RL-16-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd09": {
+    "image": "assets/images/products-sku/rangdong-rl-25-5w.jpg",
+    "model": "RL-25-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd10": {
+    "image": "assets/images/products-sku/rangdong-rl-26-5w.jpg",
+    "model": "RL-26-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd133": {
+    "image": "assets/images/products-sku/rangdong-rl-38-6w.jpg",
+    "model": "RL-38-6W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd131": {
+    "image": "assets/images/products-sku/rangdong-rl-32-5w.jpg",
+    "model": "RL-32-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd11": {
+    "image": "assets/images/products-sku/rangdong-rl-27-v2.jpg",
+    "model": "RL-27-V2",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd08": {
+    "image": "assets/images/products-sku/rangdong-rl-24-v2.jpg",
+    "model": "RL-24-V2",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd01": {
+    "image": "assets/images/products-sku/rangdong-rl-01-v2.jpg",
+    "model": "RL-01-V2",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1351": {
+    "image": "assets/images/products-sku/rangdong-rl-21-6w.jpg",
+    "model": "RL-21-6W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd130": {
+    "image": "assets/images/products-sku/rangdong-rl-31-5w.jpg",
+    "model": "RL-31-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd135": {
+    "image": "assets/images/products-sku/rangdong-rl-20v2.jpg",
+    "model": "RL-20V2",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-rd135-den-ba": {
+    "image": "assets/images/products-sku/rangdong-rl-20v2.jpg",
+    "model": "RL-20V2",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd121": {
+    "image": "assets/images/products-sku/rangdong-rl-38-plus.jpg",
+    "model": "RL-38-PLUS",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd123": {
+    "image": "assets/images/products-sku/rangdong-rl-41-6w.jpg",
+    "model": "RL-41-6W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1361": {
+    "image": "assets/images/products-sku/rangdong-rl-46-6w.jpg",
+    "model": "RL-46-6W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd134": {
+    "image": "assets/images/products-sku/rangdong-rl-36-8w.jpg",
+    "model": "RL-36-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd136": {
+    "image": "assets/images/products-sku/rangdong-rl-45-8w.jpg",
+    "model": "RL-45-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf04": {
+    "image": "assets/images/products-sku/rangdong-cp06-70w.jpg",
+    "model": "CP06-70W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-chie": {
+    "image": "assets/images/products-sku/rangdong-cp06-70w.jpg",
+    "model": "CP06-70W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf05": {
+    "image": "assets/images/products-sku/rangdong-cp06-100w.jpg",
+    "model": "CP06-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf03": {
+    "image": "assets/images/products-sku/rangdong-cp06-50w.jpg",
+    "model": "CP06-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf00": {
+    "image": "assets/images/products-sku/rangdong-cp06-10w.jpg",
+    "model": "CP06-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf01": {
+    "image": "assets/images/products-sku/rangdong-cp06-20w.jpg",
+    "model": "CP06-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf06": {
+    "image": "assets/images/products-sku/rangdong-cp06-150w.jpg",
+    "model": "CP06-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf07": {
+    "image": "assets/images/products-sku/rangdong-cp06-200w.jpg",
+    "model": "CP06-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf02": {
+    "image": "assets/images/products-sku/rangdong-cp06-30w.jpg",
+    "model": "CP06-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf22": {
+    "image": "assets/images/products-sku/rangdong-cp10-30w.jpg",
+    "model": "CP10-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf220": {
+    "image": "assets/images/products-sku/rangdong-cp10-30w.jpg",
+    "model": "CP10-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf23": {
+    "image": "assets/images/products-sku/rangdong-cp10-50w.jpg",
+    "model": "CP10-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf230": {
+    "image": "assets/images/products-sku/rangdong-cp10-50w.jpg",
+    "model": "CP10-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf25": {
+    "image": "assets/images/products-sku/rangdong-cp10-100w.jpg",
+    "model": "CP10-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf250": {
+    "image": "assets/images/products-sku/rangdong-cp10-100w.jpg",
+    "model": "CP10-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf24": {
+    "image": "assets/images/products-sku/rangdong-cp10-70w.jpg",
+    "model": "CP10-70W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf20": {
+    "image": "assets/images/products-sku/rangdong-cp10-10w.jpg",
+    "model": "CP10-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf21": {
+    "image": "assets/images/products-sku/rangdong-cp10-20w.jpg",
+    "model": "CP10-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf21v": {
+    "image": "assets/images/products-sku/rangdong-cp10-20w.jpg",
+    "model": "CP10-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf251": {
+    "image": "assets/images/products-sku/rangdong-cp10-150w.jpg",
+    "model": "CP10-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf26": {
+    "image": "assets/images/products-sku/rangdong-cp10-200w.jpg",
+    "model": "CP10-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf50": {
+    "image": "assets/images/products-sku/rangdong-cp12-10w.jpg",
+    "model": "CP12-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf51": {
+    "image": "assets/images/products-sku/rangdong-cp12-20w.jpg",
+    "model": "CP12-20W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf52": {
+    "image": "assets/images/products-sku/rangdong-cp12-30w.jpg",
+    "model": "CP12-30W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf53": {
+    "image": "assets/images/products-sku/rangdong-cp12-50w.jpg",
+    "model": "CP12-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf55": {
+    "image": "assets/images/products-sku/rangdong-cp12-100w.jpg",
+    "model": "CP12-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf56": {
+    "image": "assets/images/products-sku/rangdong-cp12-150w.jpg",
+    "model": "CP12-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf57": {
+    "image": "assets/images/products-sku/rangdong-cp12-200w.jpg",
+    "model": "CP12-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-gan": {
+    "image": "assets/images/products-sku/rangdong-gt16-220x100.jpg",
+    "model": "GT16-220X100",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro31": {
+    "image": "assets/images/products-sku/rangdong-gt16-220x100.jpg",
+    "model": "GT16-220X100",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro30": {
+    "image": "assets/images/products-sku/rangdong-gt16-180-15w.jpg",
+    "model": "GT16-180-15W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-roo02": {
+    "image": "assets/images/products-sku/rangdong-ln12-90x195.jpg",
+    "model": "LN12-90X195",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1741": {
+    "image": "assets/images/products-sku/rangdong-hb02-430-150w.jpg",
+    "model": "HB02-430-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd171": {
+    "image": "assets/images/products-sku/rangdong-hb02-350-70w.jpg",
+    "model": "HB02-350-70W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1711": {
+    "image": "assets/images/products-sku/rangdong-hb02-350-50w.jpg",
+    "model": "HB02-350-50W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd174": {
+    "image": "assets/images/products-sku/rangdong-hb02-430-100w.jpg",
+    "model": "HB02-430-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd175": {
+    "image": "assets/images/products-sku/rangdong-hb02-500-200w.jpg",
+    "model": "HB02-500-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd163": {
+    "image": "assets/images/products-sku/rangdong-hb03-290-100w.jpg",
+    "model": "HB03-290-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd162": {
+    "image": "assets/images/products-sku/rangdong-hb03-390-200w.jpg",
+    "model": "HB03-390-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd160": {
+    "image": "assets/images/products-sku/rangdong-hb03-350-120w.jpg",
+    "model": "HB03-350-120W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd161": {
+    "image": "assets/images/products-sku/rangdong-hb03-350-150w.jpg",
+    "model": "HB03-350-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1621": {
+    "image": "assets/images/products-sku/rangdong-hb03-390-250w.jpg",
+    "model": "HB03-390-250W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd176": {
+    "image": "assets/images/products-sku/rangdong-hb04-300-100w.jpg",
+    "model": "HB04-300-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd178": {
+    "image": "assets/images/products-sku/rangdong-hb04-360-120w.jpg",
+    "model": "HB04-360-120W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd177": {
+    "image": "assets/images/products-sku/rangdong-hb04-360-150w.jpg",
+    "model": "HB04-360-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd190": {
+    "image": "assets/images/products-sku/rangdong-hb08-300-150w.jpg",
+    "model": "HB08-300-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd1900": {
+    "image": "assets/images/products-sku/rangdong-hb08-300-200w.jpg",
+    "model": "HB08-300-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd672": {
+    "image": "assets/images/products-sku/rangdong-csd02-70w.jpg",
+    "model": "CSD02-70W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd673": {
+    "image": "assets/images/products-sku/rangdong-csd02-100w.jpg",
+    "model": "CSD02-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd674": {
+    "image": "assets/images/products-sku/rangdong-csd02-200w.jpg",
+    "model": "CSD02-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd682": {
+    "image": "assets/images/products-sku/rangdong-csd08-80w.jpg",
+    "model": "CSD08-80W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd69": {
+    "image": "assets/images/products-sku/rangdong-csd08-100w.jpg",
+    "model": "CSD08-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd692": {
+    "image": "assets/images/products-sku/rangdong-csd08-200w.jpg",
+    "model": "CSD08-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd691": {
+    "image": "assets/images/products-sku/rangdong-csd08-120w.jpg",
+    "model": "CSD08-120W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd6933": {
+    "image": "assets/images/products-sku/rangdong-csd10-150w.jpg",
+    "model": "CSD10-150W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd693": {
+    "image": "assets/images/products-sku/rangdong-csd10-200w.jpg",
+    "model": "CSD10-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd6934": {
+    "image": "assets/images/products-sku/rangdong-csd10-250w.jpg",
+    "model": "CSD10-250W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd6938": {
+    "image": "assets/images/products-sku/rangdong-csd12-100w.jpg",
+    "model": "CSD12-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf162": {
+    "image": "assets/images/products-sku/rangdong-csd05-300w.jpg",
+    "model": "CSD05-300W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf1622": {
+    "image": "assets/images/products-sku/rangdong-csd05-400w.jpg",
+    "model": "CSD05-400W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf1623": {
+    "image": "assets/images/products-sku/rangdong-csd05-500w.jpg",
+    "model": "CSD05-500W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf35": {
+    "image": "assets/images/products-sku/rangdong-cp03-200w.jpg",
+    "model": "CP03-200W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf36": {
+    "image": "assets/images/products-sku/rangdong-cp03-300w.jpg",
+    "model": "CP03-300W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf37": {
+    "image": "assets/images/products-sku/rangdong-cp03-400w.jpg",
+    "model": "CP03-400W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf371": {
+    "image": "assets/images/products-sku/rangdong-cp03-500w.jpg",
+    "model": "CP03-500W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rf34": {
+    "image": "assets/images/products-sku/rangdong-cp03-100w.jpg",
+    "model": "CP03-100W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rv01": {
+    "image": "assets/images/products-sku/rangdong-rd-02.jpg",
+    "model": "RD-02",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rv02": {
+    "image": "assets/images/products-sku/rangdong-rd-03.jpg",
+    "model": "RD-03",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-vot-bat-muoi": {
+    "image": "assets/images/products-sku/rangdong-rd-05.jpg",
+    "model": "RD-05",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rv05": {
+    "image": "assets/images/products-sku/rangdong-rd-06.jpg",
+    "model": "RD-06",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd07": {
+    "image": "assets/images/products-sku/rangdong-dbm01-5w.jpg",
+    "model": "DBM01-5W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-rd11-den-bat": {
+    "image": "assets/images/products-sku/rangdong-dbm02-400x250.jpg",
+    "model": "DBM02-400X250",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-rd12-den-bat": {
+    "image": "assets/images/products-sku/rangdong-dbm02-500x250.jpg",
+    "model": "DBM02-500X250",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rl7f": {
+    "image": "assets/images/products-sku/rangdong-ld02-7w.jpg",
+    "model": "LD02-7W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rl502": {
+    "image": "assets/images/products-sku/rangdong-ld03-8w.jpg",
+    "model": "LD03-8W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rl503": {
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
+    "model": "LD03-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-den-led-day": {
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
+    "model": "LD03-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rl51": {
+    "image": "assets/images/products-sku/rangdong-ld03-10w.jpg",
+    "model": "LD03-10W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq00": {
+    "image": "assets/images/products-sku/rangdong-qhgt01-200x200.jpg",
+    "model": "QHGT01-200X200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq01": {
+    "image": "assets/images/products-sku/rangdong-qhgt01-250x250.jpg",
+    "model": "QHGT01-250X250",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq02": {
+    "image": "assets/images/products-sku/rangdong-qhgt01-300x300.jpg",
+    "model": "QHGT01-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq16": {
+    "image": "assets/images/products-sku/rangdong-qhat01-200x200.jpg",
+    "model": "QHAT01-200X200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq10": {
+    "image": "assets/images/products-sku/rangdong-qhat01-200x200.jpg",
+    "model": "QHAT01-200X200",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-quat-hut-am": {
+    "image": "assets/images/products-sku/rangdong-qhat01-250x250.jpg",
+    "model": "QHAT01-250X250",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq11": {
+    "image": "assets/images/products-sku/rangdong-qhat01-250x250.jpg",
+    "model": "QHAT01-250X250",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rq12": {
+    "image": "assets/images/products-sku/rangdong-qhat01-300x300.jpg",
+    "model": "QHAT01-300X300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rtf00": {
+    "image": "assets/images/products-sku/rangdong-wifi-oc-01.jpg",
+    "model": "WIFI-OC-01",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro42": {
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
+    "model": "OC02",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro421": {
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
+    "model": "OC02",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro40": {
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
+    "model": "OC02",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro41": {
+    "image": "assets/images/products-sku/rangdong-oc02.jpg",
+    "model": "OC02",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro62": {
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
+    "model": "OC05",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro63": {
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
+    "model": "OC05",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-o-cam-da-nan": {
+    "image": "assets/images/products-sku/rangdong-oc05.jpg",
+    "model": "OC05",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro60": {
+    "image": "assets/images/products-sku/rangdong-oc06.jpg",
+    "model": "OC06",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro61": {
+    "image": "assets/images/products-sku/rangdong-oc06.jpg",
+    "model": "OC06",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-ro50": {
+    "image": "assets/images/products-sku/rangdong-oc03.jpg",
+    "model": "OC03",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-vo-hop-aptom": {
+    "image": "assets/images/products-sku/rangdong-hat01.jpg",
+    "model": "HAT01",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-aptomat-thon": {
+    "image": "assets/images/products-sku/rangdong-rd-mcb.jpg",
+    "model": "RD-MCB",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-rd00-dui-den": {
+    "image": "assets/images/products-sku/rangdong-e27-300w.jpg",
+    "model": "E27-300W",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp010": {
+    "image": "assets/images/products-sku/rangdong-ruot-phich.jpg",
+    "model": "RUOT-PHICH",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp065": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-1040-1": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp06": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp062": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-1040-s": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp06a": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp063": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-1040-n": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp061": {
+    "image": "assets/images/products-sku/rangdong-1040.jpg",
+    "model": "1040",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp031": {
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
+    "model": "1055",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp030": {
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
+    "model": "1055",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp032": {
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
+    "model": "1055",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-cao-ca": {
+    "image": "assets/images/products-sku/rangdong-1055.jpg",
+    "model": "1055",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp020": {
+    "image": "assets/images/products-sku/rangdong-3245.jpg",
+    "model": "3245",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp02": {
+    "image": "assets/images/products-sku/rangdong-3245.jpg",
+    "model": "3245",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp27": {
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
+    "model": "2045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp04": {
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
+    "model": "2045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp15": {
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
+    "model": "2045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp151": {
+    "image": "assets/images/products-sku/rangdong-2045.jpg",
+    "model": "2045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp26": {
+    "image": "assets/images/products-sku/rangdong-2545.jpg",
+    "model": "2545",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp16": {
+    "image": "assets/images/products-sku/rangdong-2545.jpg",
+    "model": "2545",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp050": {
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
+    "model": "04528",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp05": {
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
+    "model": "04528",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp11": {
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
+    "model": "04528",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-giu-nh": {
+    "image": "assets/images/products-sku/rangdong-04528.jpg",
+    "model": "04528",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp19": {
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
+    "model": "0538",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp18": {
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
+    "model": "0538",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-dung-n": {
+    "image": "assets/images/products-sku/rangdong-0538.jpg",
+    "model": "0538",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp13": {
+    "image": "assets/images/products-sku/rangdong-0740.jpg",
+    "model": "0740",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp14": {
+    "image": "assets/images/products-sku/rangdong-0940.jpg",
+    "model": "0940",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp200": {
+    "image": "assets/images/products-sku/rangdong-1038.jpg",
+    "model": "1038",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp20": {
+    "image": "assets/images/products-sku/rangdong-1038.jpg",
+    "model": "1038",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp100": {
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
+    "model": "1045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp101": {
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
+    "model": "1045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rd-phich-tra-10": {
+    "image": "assets/images/products-sku/rangdong-1045.jpg",
+    "model": "1045",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp24": {
+    "image": "assets/images/products-sku/rangdong-1235.jpg",
+    "model": "1235",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp251": {
+    "image": "assets/images/products-sku/rangdong-1542.jpg",
+    "model": "1542",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp25": {
+    "image": "assets/images/products-sku/rangdong-1542.jpg",
+    "model": "1542",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp17": {
+    "image": "assets/images/products-sku/rangdong-1565.jpg",
+    "model": "1565",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp01": {
+    "image": "assets/images/products-sku/rangdong-2035.jpg",
+    "model": "2035",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp102t": {
+    "image": "assets/images/products-sku/rangdong-0900.jpg",
+    "model": "0900",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp12": {
+    "image": "assets/images/products-sku/rangdong-1800.jpg",
+    "model": "1800",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp123": {
+    "image": "assets/images/products-sku/rangdong-binh-giu-nhiet.jpg",
+    "model": "BINH-GIU-NHIET",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp102": {
+    "image": "assets/images/products-sku/rangdong-1300.jpg",
+    "model": "1300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rp102a": {
+    "image": "assets/images/products-sku/rangdong-1300.jpg",
+    "model": "1300",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm08": {
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
+    "model": "MANG-DEN-T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm080": {
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
+    "model": "MANG-DEN-T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm09": {
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
+    "model": "MANG-DEN-T8",
+    "brand": "Rạng Đông"
+  },
+  "rang-dong-rm090": {
+    "image": "assets/images/products-sku/rangdong-mang-den-t8.jpg",
+    "model": "MANG-DEN-T8",
+    "brand": "Rạng Đông"
   }
 }

@@ -371,7 +371,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 75000,
     "catalogPrice": 75000,
     "spec": "Công tắc 1 hạt 1 chiều",
-    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Bộ công tắc 1 phím lớn thiết kế viền bo cong tinh tế, nhựa Polycarbonate chống cháy va đập.",
     "inStock": true,
     "variants": [
@@ -389,7 +389,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88000,
     "catalogPrice": 88000,
     "spec": "Công tắc 2 chiều (Cầu thang)",
-    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Công tắc 2 chiều đảo mạch cầu thang Vanni độ bền cao, bảo hành chính hãng 24 tháng.",
     "inStock": true,
     "variants": [
@@ -407,7 +407,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135000,
     "catalogPrice": 135000,
     "spec": "20A có đèn báo chuyên bình nóng lạnh",
-    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Bộ công tắc 2 cực chịu tải 20A chuyên dụng ngắt cả 2 dây pha và trung tính cho bình nóng lạnh an toàn.",
     "inStock": true,
     "variants": [

@@ -1,0 +1,587 @@
+{
+  "panasonic-pa51": {
+    "image": "assets/images/products-sku/panasonic-bs1111tv.jpg",
+    "model": "BS1111TV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pa52": {
+    "image": "assets/images/products-sku/panasonic-bs1112tv.jpg",
+    "model": "BS1112TV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pa53": {
+    "image": "assets/images/products-sku/panasonic-bs1113tv.jpg",
+    "model": "BS1113TV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pa54": {
+    "image": "assets/images/products-sku/panasonic-bs1114tv.jpg",
+    "model": "BS1114TV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pc11": {
+    "image": "assets/images/products-sku/panasonic-ebg888.jpg",
+    "model": "EBG888",
+    "brand": "Panasonic"
+  },
+  "panasonic-pc12": {
+    "image": "assets/images/products-sku/panasonic-egg331.jpg",
+    "model": "EGG331",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf01": {
+    "image": "assets/images/products-sku/panasonic-wzv7841w.jpg",
+    "model": "WZV7841W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf02": {
+    "image": "assets/images/products-sku/panasonic-wzv7842w.jpg",
+    "model": "WZV7842W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf02d": {
+    "image": "assets/images/products-sku/panasonic-wzv6842w.jpg",
+    "model": "WZV6842W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf03": {
+    "image": "assets/images/products-sku/panasonic-wzv7843w.jpg",
+    "model": "WZV7843W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf07": {
+    "image": "assets/images/products-sku/panasonic-wnv5001-7w.jpg",
+    "model": "WNV5001-7W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf08": {
+    "image": "assets/images/products-sku/panasonic-wng5021w-7.jpg",
+    "model": "WNG5021W-7",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf10": {
+    "image": "assets/images/products-sku/panasonic-wnv1081-7w.jpg",
+    "model": "WNV1081-7W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf13": {
+    "image": "assets/images/products-sku/panasonic-wz1201w.jpg",
+    "model": "WZ1201W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf14": {
+    "image": "assets/images/products-sku/panasonic-wntg15649w.jpg",
+    "model": "WNTG15649W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf15": {
+    "image": "assets/images/products-sku/panasonic-nrv3160w.jpg",
+    "model": "NRV3160W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf18": {
+    "image": "assets/images/products-sku/panasonic-wng5343w-761.jpg",
+    "model": "WNG5343W-761",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf19": {
+    "image": "assets/images/products-sku/panasonic-wng5004w-7.jpg",
+    "model": "WNG5004W-7",
+    "brand": "Panasonic"
+  },
+  "panasonic-pf16": {
+    "image": "assets/images/products-sku/panasonic-fdf603fw.jpg",
+    "model": "FDF603FW",
+    "brand": "Panasonic"
+  },
+  "panasonic-ph00": {
+    "image": "assets/images/products-sku/panasonic-wevh68010.jpg",
+    "model": "WEVH68010",
+    "brand": "Panasonic"
+  },
+  "panasonic-ph01": {
+    "image": "assets/images/products-sku/panasonic-wevh68020.jpg",
+    "model": "WEVH68020",
+    "brand": "Panasonic"
+  },
+  "panasonic-ph02": {
+    "image": "assets/images/products-sku/panasonic-wevh68030.jpg",
+    "model": "WEVH68030",
+    "brand": "Panasonic"
+  },
+  "panasonic-ph03": {
+    "image": "assets/images/products-sku/panasonic-wevh5531-7.jpg",
+    "model": "WEVH5531-7",
+    "brand": "Panasonic"
+  },
+  "panasonic-ph04": {
+    "image": "assets/images/products-sku/panasonic-wevh5532-7.jpg",
+    "model": "WEVH5532-7",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv03": {
+    "image": "assets/images/products-sku/panasonic-wevh5531-7myz.jpg",
+    "model": "WEVH5531-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv04": {
+    "image": "assets/images/products-sku/panasonic-wevh5532-7myz.jpg",
+    "model": "WEVH5532-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv05": {
+    "image": "assets/images/products-sku/panasonic-wev1081-7myz.jpg",
+    "model": "WEV1081-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv06": {
+    "image": "assets/images/products-sku/panasonic-wev1181-7myz.jpg",
+    "model": "WEV1181-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv07": {
+    "image": "assets/images/products-sku/panasonic-wev1582-7myz.jpg",
+    "model": "WEV1582-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-phv11": {
+    "image": "assets/images/products-sku/panasonic-wevh5033-7myz.jpg",
+    "model": "WEVH5033-7MYZ",
+    "brand": "Panasonic"
+  },
+  "panasonic-pm07": {
+    "image": "assets/images/products-sku/panasonic-wev5001-7h.jpg",
+    "model": "WEV5001-7H",
+    "brand": "Panasonic"
+  },
+  "panasonic-pm110": {
+    "image": "assets/images/products-sku/panasonic-wev1181-7h.jpg",
+    "model": "WEV1181-7H",
+    "brand": "Panasonic"
+  },
+  "panasonic-pm120": {
+    "image": "assets/images/products-sku/panasonic-weg3032rh.jpg",
+    "model": "WEG3032RH",
+    "brand": "Panasonic"
+  },
+  "panasonic-pm16": {
+    "image": "assets/images/products-sku/panasonic-weg5004kh.jpg",
+    "model": "WEG5004KH",
+    "brand": "Panasonic"
+  },
+  "panasonic-pm20": {
+    "image": "assets/images/products-sku/panasonic-weg3020h.jpg",
+    "model": "WEG3020H",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt00": {
+    "image": "assets/images/products-sku/panasonic-f-56ncl.jpg",
+    "model": "F-56NCL",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2-s.jpg",
+    "model": "F-60MZ2-S",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01d": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2.jpg",
+    "model": "F-60MZ2",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01e": {
+    "image": "assets/images/products-sku/panasonic-f-48czl.jpg",
+    "model": "F-48CZL",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01f": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2-k.jpg",
+    "model": "F-60MZ2-K",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01g": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2-kl.jpg",
+    "model": "F-60MZ2-KL",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01h": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2-kms.jpg",
+    "model": "F-60MZ2-KMS",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01i": {
+    "image": "assets/images/products-sku/panasonic-f-60mz2-ks.jpg",
+    "model": "F-60MZ2-KS",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt01k": {
+    "image": "assets/images/products-sku/panasonic-f-48dgl.jpg",
+    "model": "F-48DGL",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt02": {
+    "image": "assets/images/products-sku/panasonic-f-56mpg-go.jpg",
+    "model": "F-56MPG-GO",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt02d": {
+    "image": "assets/images/products-sku/panasonic-f-56mzg-go.jpg",
+    "model": "F-56MZG-GO",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt03d": {
+    "image": "assets/images/products-sku/panasonic-f-56mzg-s.jpg",
+    "model": "F-56MZG-S",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt03e": {
+    "image": "assets/images/products-sku/panasonic-f-56xpg.jpg",
+    "model": "F-56XPG",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt07": {
+    "image": "assets/images/products-sku/panasonic-f-60tan.jpg",
+    "model": "F-60TAN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt08c": {
+    "image": "assets/images/products-sku/panasonic-f-60dgn.jpg",
+    "model": "F-60DGN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt08e": {
+    "image": "assets/images/products-sku/panasonic-f-60dhn.jpg",
+    "model": "F-60DHN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt10": {
+    "image": "assets/images/products-sku/panasonic-f409mg.jpg",
+    "model": "F409MG",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt11": {
+    "image": "assets/images/products-sku/panasonic-f409mb.jpg",
+    "model": "F409MB",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt12": {
+    "image": "assets/images/products-sku/panasonic-f409qgo.jpg",
+    "model": "F409QGO",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt16": {
+    "image": "assets/images/products-sku/panasonic-fv-15egs1.jpg",
+    "model": "FV-15EGS1",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt17": {
+    "image": "assets/images/products-sku/panasonic-fv-32cd9.jpg",
+    "model": "FV-32CD9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt18": {
+    "image": "assets/images/products-sku/panasonic-fv-30al7.jpg",
+    "model": "FV-30AL7",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt19": {
+    "image": "assets/images/products-sku/panasonic-fv-27bv1.jpg",
+    "model": "FV-27BV1",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt20": {
+    "image": "assets/images/products-sku/panasonic-fv-20al9.jpg",
+    "model": "FV-20AL9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt21": {
+    "image": "assets/images/products-sku/panasonic-fv-20cut1.jpg",
+    "model": "FV-20CUT1",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt22": {
+    "image": "assets/images/products-sku/panasonic-fv-25al9.jpg",
+    "model": "FV-25AL9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt23": {
+    "image": "assets/images/products-sku/panasonic-fv-25au9.jpg",
+    "model": "FV-25AU9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt28": {
+    "image": "assets/images/products-sku/panasonic-fv-15aul.jpg",
+    "model": "FV-15AUL",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt292": {
+    "image": "assets/images/products-sku/panasonic-fv-32ch9.jpg",
+    "model": "FV-32CH9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt31": {
+    "image": "assets/images/products-sku/panasonic-fv-15tgu1.jpg",
+    "model": "FV-15TGU1",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt33": {
+    "image": "assets/images/products-sku/panasonic-fv-27ch9.jpg",
+    "model": "FV-27CH9",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqt37": {
+    "image": "assets/images/products-sku/panasonic-fv-12ns3.jpg",
+    "model": "FV-12NS3",
+    "brand": "Panasonic"
+  },
+  "panasonic-pqh01": {
+    "image": "assets/images/products-sku/panasonic-fv-38cd8.jpg",
+    "model": "FV-38CD8",
+    "brand": "Panasonic"
+  },
+  "panasonic-pr04": {
+    "image": "assets/images/products-sku/panasonic-wec5542-7.jpg",
+    "model": "WEC5542-7",
+    "brand": "Panasonic"
+  },
+  "panasonic-pr06": {
+    "image": "assets/images/products-sku/panasonic-weg51517h.jpg",
+    "model": "WEG51517H",
+    "brand": "Panasonic"
+  },
+  "panasonic-pr40": {
+    "image": "assets/images/products-sku/panasonic-weg55317mb.jpg",
+    "model": "WEG55317MB",
+    "brand": "Panasonic"
+  },
+  "panasonic-pr41": {
+    "image": "assets/images/products-sku/panasonic-weg55327mb.jpg",
+    "model": "WEG55327MB",
+    "brand": "Panasonic"
+  },
+  "panasonic-pr43": {
+    "image": "assets/images/products-sku/panasonic-weg55317mw.jpg",
+    "model": "WEG55317MW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt12": {
+    "image": "assets/images/products-sku/panasonic-wev68910w.jpg",
+    "model": "WEV68910W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt05": {
+    "image": "assets/images/products-sku/panasonic-fpca102.jpg",
+    "model": "FPCA102",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt14": {
+    "image": "assets/images/products-sku/panasonic-weg8981.jpg",
+    "model": "WEG8981",
+    "brand": "Panasonic"
+  },
+  "panasonic-yk08": {
+    "image": "assets/images/products-sku/panasonic-fkpc10.jpg",
+    "model": "FKPC10",
+    "brand": "Panasonic"
+  },
+  "panasonic-yk09": {
+    "image": "assets/images/products-sku/panasonic-fkpc20.jpg",
+    "model": "FKPC20",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwb01": {
+    "image": "assets/images/products-sku/panasonic-web7811sw.jpg",
+    "model": "WEB7811SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwb02": {
+    "image": "assets/images/products-sku/panasonic-web7812sw.jpg",
+    "model": "WEB7812SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwb03": {
+    "image": "assets/images/products-sku/panasonic-web7813sw.jpg",
+    "model": "WEB7813SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw07": {
+    "image": "assets/images/products-sku/panasonic-wev5001-7sw.jpg",
+    "model": "WEV5001-7SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw08": {
+    "image": "assets/images/products-sku/panasonic-wev5002-7sw.jpg",
+    "model": "WEV5002-7SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw09": {
+    "image": "assets/images/products-sku/panasonic-wev1081-7sw.jpg",
+    "model": "WEV1081-7SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw10": {
+    "image": "assets/images/products-sku/panasonic-wev1181-7sw.jpg",
+    "model": "WEV1181-7SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw15": {
+    "image": "assets/images/products-sku/panasonic-wev2488sw.jpg",
+    "model": "WEV2488SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw17": {
+    "image": "assets/images/products-sku/panasonic-weg5003k.jpg",
+    "model": "WEG5003K",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw18": {
+    "image": "assets/images/products-sku/panasonic-weg55337.jpg",
+    "model": "WEG55337",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw28": {
+    "image": "assets/images/products-sku/panasonic-fdf603w.jpg",
+    "model": "FDF603W",
+    "brand": "Panasonic"
+  },
+  "panasonic-pw30": {
+    "image": "assets/images/products-sku/panasonic-weg3020sw.jpg",
+    "model": "WEG3020SW",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx01": {
+    "image": "assets/images/products-sku/panasonic-wmt7811myh-vn.jpg",
+    "model": "WMT7811MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx02": {
+    "image": "assets/images/products-sku/panasonic-wmt7812myh-vn.jpg",
+    "model": "WMT7812MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx03": {
+    "image": "assets/images/products-sku/panasonic-wmt7813myh-vn.jpg",
+    "model": "WMT7813MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx04": {
+    "image": "assets/images/products-sku/panasonic-wmt501myh-vn.jpg",
+    "model": "WMT501MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx06": {
+    "image": "assets/images/products-sku/panasonic-wmt503myh-vn.jpg",
+    "model": "WMT503MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx07": {
+    "image": "assets/images/products-sku/panasonic-wmt504myh-vn.jpg",
+    "model": "WMT504MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx08": {
+    "image": "assets/images/products-sku/panasonic-wmt505myh-vn.jpg",
+    "model": "WMT505MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwx09": {
+    "image": "assets/images/products-sku/panasonic-wmt506myh-vn.jpg",
+    "model": "WMT506MYH-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv01": {
+    "image": "assets/images/products-sku/panasonic-wmt7811myz-vn.jpg",
+    "model": "WMT7811MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv02": {
+    "image": "assets/images/products-sku/panasonic-wmt7812myz-vn.jpg",
+    "model": "WMT7812MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv03": {
+    "image": "assets/images/products-sku/panasonic-wmt7813myz-vn.jpg",
+    "model": "WMT7813MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv04": {
+    "image": "assets/images/products-sku/panasonic-wmt501myz-vn.jpg",
+    "model": "WMT501MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv05": {
+    "image": "assets/images/products-sku/panasonic-wmt502myz-vn.jpg",
+    "model": "WMT502MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv06": {
+    "image": "assets/images/products-sku/panasonic-wmt503myz-vn.jpg",
+    "model": "WMT503MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv07": {
+    "image": "assets/images/products-sku/panasonic-wmt504myz-vn.jpg",
+    "model": "WMT504MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv08": {
+    "image": "assets/images/products-sku/panasonic-wmt505myz-vn.jpg",
+    "model": "WMT505MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv09": {
+    "image": "assets/images/products-sku/panasonic-wmt506myz-vn.jpg",
+    "model": "WMT506MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv10": {
+    "image": "assets/images/products-sku/panasonic-wmt507myz-vn.jpg",
+    "model": "WMT507MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pwv11": {
+    "image": "assets/images/products-sku/panasonic-wmt508myz-vn.jpg",
+    "model": "WMT508MYZ-VN",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt522": {
+    "image": "assets/images/products-sku/panasonic-bqdx24g11av.jpg",
+    "model": "BQDX24G11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt523": {
+    "image": "assets/images/products-sku/panasonic-bqdx16g11av.jpg",
+    "model": "BQDX16G11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt524": {
+    "image": "assets/images/products-sku/panasonic-bqdx08t11av.jpg",
+    "model": "BQDX08T11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt525": {
+    "image": "assets/images/products-sku/panasonic-bqdx12t11av.jpg",
+    "model": "BQDX12T11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt525a": {
+    "image": "assets/images/products-sku/panasonic-bqdx16t11av.jpg",
+    "model": "BQDX16T11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt525b": {
+    "image": "assets/images/products-sku/panasonic-bqdx24t11av.jpg",
+    "model": "BQDX24T11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt526": {
+    "image": "assets/images/products-sku/panasonic-bqdx08g11av.jpg",
+    "model": "BQDX08G11AV",
+    "brand": "Panasonic"
+  },
+  "panasonic-pt527": {
+    "image": "assets/images/products-sku/panasonic-bqdx12g11av.jpg",
+    "model": "BQDX12G11AV",
+    "brand": "Panasonic"
+  }
+}

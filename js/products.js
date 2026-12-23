@@ -263,7 +263,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145000,
     "catalogPrice": 145000,
     "spec": "Mặt Vàng Champagne viền kim loại",
-    "image": "assets/images/products/o-cam-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Dòng công tắc ổ cắm Luxury viền nhôm phay xước mạ vàng Champagne, mặt cắm chống lỏng, chịu tải 16A cho biệt thự.",
     "inStock": true,
     "variants": [
@@ -281,7 +281,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135000,
     "catalogPrice": 135000,
     "spec": "Công tắc 2 hạt mặt Vàng Champagne",
-    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Công tắc 2 phím bấm êm tay có dạ quang phát sáng ban đêm, tiếp điểm hợp kim bạc chống tia lửa điện.",
     "inStock": true,
     "variants": [
@@ -299,7 +299,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 165000,
     "catalogPrice": 165000,
     "spec": "Công tắc 3 hạt mặt Xám Titan",
-    "image": "assets/images/products/cong-tac-brenna-xam.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Mặt viền nhôm xước màu Xám Titan sang trọng cho nội thất hiện đại, 3 phím bấm độc lập 16A.",
     "inStock": true,
     "variants": [
@@ -317,7 +317,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 98000,
     "catalogPrice": 98000,
     "spec": "1 hạt 2 chiều (Cầu thang / Phòng ngủ)",
-    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Bộ công tắc đảo chiều chuyên dụng bật tắt 2 vị trí cầu thang và đầu giường ngủ, viền kim loại cao cấp.",
     "inStock": true,
     "variants": [
@@ -335,7 +335,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 185000,
     "catalogPrice": 185000,
     "spec": "Mạng LAN Cat6 + Cáp Tivi đồng bộ",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Bộ ổ cắm đa phương tiện mạng LAN tốc độ cao Gigabit kết hợp cổng cáp đồng trục Tivi gia đình.",
     "inStock": true,
     "variants": [
@@ -371,7 +371,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 75000,
     "catalogPrice": 75000,
     "spec": "Công tắc 1 hạt 1 chiều",
-    "image": "assets/images/products/cong-tac-vanni.jpg",
+    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
     "desc": "Bộ công tắc 1 phím lớn thiết kế viền bo cong tinh tế, nhựa Polycarbonate chống cháy va đập.",
     "inStock": true,
     "variants": [
@@ -389,7 +389,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88000,
     "catalogPrice": 88000,
     "spec": "Công tắc 2 chiều (Cầu thang)",
-    "image": "assets/images/products/cong-tac-vanni.jpg",
+    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
     "desc": "Công tắc 2 chiều đảo mạch cầu thang Vanni độ bền cao, bảo hành chính hãng 24 tháng.",
     "inStock": true,
     "variants": [
@@ -407,7 +407,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135000,
     "catalogPrice": 135000,
     "spec": "20A có đèn báo chuyên bình nóng lạnh",
-    "image": "assets/images/products/cong-tac-nong-lanh-vanni.jpg",
+    "image": "assets/images/products/cong-tac-brenna-vang.jpg",
     "desc": "Bộ công tắc 2 cực chịu tải 20A chuyên dụng ngắt cả 2 dây pha và trung tính cho bình nóng lạnh an toàn.",
     "inStock": true,
     "variants": [
@@ -11759,7 +11759,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88170,
     "catalogPrice": 88170,
     "spec": "Mã OB07 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Bảng điện 7 Vinakip (BD28 cầu dao) (Mã OB07) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11777,7 +11777,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44123,
     "catalogPrice": 44123,
     "spec": "Mã OC10 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-15A VinaKip cực đúc (Mã OC10) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11795,7 +11795,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 58430,
     "catalogPrice": 58430,
     "spec": "Mã OC11 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-20A Vinakip cực đúc (Mã OC11) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11813,7 +11813,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60530,
     "catalogPrice": 60530,
     "spec": "Mã OC12 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-30A Vinakip cực đúc (Mã OC12) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11831,7 +11831,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 113358,
     "catalogPrice": 113358,
     "spec": "Mã OC13 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-60A Vinakip cực đúc (Mã OC13) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11849,7 +11849,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71737,
     "catalogPrice": 71737,
     "spec": "Mã OC14 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-30A-2N Vinakip cực đúc (Mã OC14) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11867,7 +11867,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 131467,
     "catalogPrice": 131467,
     "spec": "Mã OC15 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-60A-2N Vinakip cực đúc (Mã OC15) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11885,7 +11885,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89792,
     "catalogPrice": 89792,
     "spec": "Mã OC32 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-30A Vinakip CĐ (Mã OC32) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11903,7 +11903,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 161382,
     "catalogPrice": 161382,
     "spec": "Mã OC33 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-60A Vinakip CĐ (Mã OC33) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11921,7 +11921,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100351,
     "catalogPrice": 100351,
     "spec": "Mã OC34 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-30A-2N Vinakip cực đúc (Mã OC34) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11939,7 +11939,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 191698,
     "catalogPrice": 191698,
     "spec": "Mã OC35 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-60A-2N Vinakip C.đúc (Mã OC35) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11957,7 +11957,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 344958,
     "catalogPrice": 344958,
     "spec": "Mã OC16 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-100A Vinakip cực đúc (Mã OC16) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11975,7 +11975,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 421603,
     "catalogPrice": 421603,
     "spec": "Mã OC17 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 2F-100A-2N Vinakip cực đúc (Mã OC17) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11993,7 +11993,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 538963,
     "catalogPrice": 538963,
     "spec": "Mã OC36 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-100A Vinakip C.đúc (Mã OC36) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12011,7 +12011,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 580315,
     "catalogPrice": 580315,
     "spec": "Mã OC37 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-150A Vinakip C.đúc (Mã OC37) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12029,7 +12029,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 648563,
     "catalogPrice": 648563,
     "spec": "Mã OC39 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD 3F-100A-2N Vinakip C.đúc (Mã OC39) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12047,7 +12047,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1327368,
     "catalogPrice": 1327368,
     "spec": "Mã OC51 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 100A-1ngả (Mã OC51) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12065,7 +12065,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1495069,
     "catalogPrice": 1495069,
     "spec": "Mã OC50 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 100A-2ngả (Mã OC50) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12083,7 +12083,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1495069,
     "catalogPrice": 1495069,
     "spec": "Mã OC54 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 150A-1ngả (Mã OC54) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12101,7 +12101,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1685790,
     "catalogPrice": 1685790,
     "spec": "Mã OC53 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 150A-2ngả (Mã OC53) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12119,7 +12119,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1627697,
     "catalogPrice": 1627697,
     "spec": "Mã OC541 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 200A-1ngả (Mã OC541) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12137,7 +12137,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2150532,
     "catalogPrice": 2150532,
     "spec": "Mã OC542 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F 200A-2ngả (Mã OC542) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12155,7 +12155,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1817321,
     "catalogPrice": 1817321,
     "spec": "Mã OC60 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 100A - 1 ngả (Mã OC60) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12173,7 +12173,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2011328,
     "catalogPrice": 2011328,
     "spec": "Mã OC601 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 100A - 2 ngả (Mã OC601) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12191,7 +12191,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2115457,
     "catalogPrice": 2115457,
     "spec": "Mã OC61 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 150A - 1 ngả (Mã OC61) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12209,7 +12209,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2220683,
     "catalogPrice": 2220683,
     "spec": "Mã OC611 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 150A - 2 ngả (Mã OC611) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12227,7 +12227,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2324812,
     "catalogPrice": 2324812,
     "spec": "Mã OC62 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 200A - 1 ngả (Mã OC62) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12245,7 +12245,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2754479,
     "catalogPrice": 2754479,
     "spec": "Mã OC621 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 200A - 2 ngả (Mã OC621) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12263,7 +12263,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6149076,
     "catalogPrice": 6149076,
     "spec": "Mã VINAKIP-34 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 250A - 1 ngả (Mã VINAKIP-34) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12281,7 +12281,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8450869,
     "catalogPrice": 8450869,
     "spec": "Mã VINAKIP-35 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 250A - 2 ngả (Mã VINAKIP-35) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12299,7 +12299,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6474616,
     "catalogPrice": 6474616,
     "spec": "Mã VINAKIP-36 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 300A - 1 ngả (Mã VINAKIP-36) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12317,7 +12317,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8718316,
     "catalogPrice": 8718316,
     "spec": "Mã OC63 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 300A - 2 ngả (Mã OC63) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12335,7 +12335,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7055544,
     "catalogPrice": 7055544,
     "spec": "Mã OC64 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 400A - 1 ngả (Mã OC64) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12353,7 +12353,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11194387,
     "catalogPrice": 11194387,
     "spec": "Mã OC641 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 400A - 2 ngả (Mã OC641) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12371,7 +12371,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8973706,
     "catalogPrice": 8973706,
     "spec": "Mã VINAKIP-40 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 500A - 1 ngả (Mã VINAKIP-40) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12389,7 +12389,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13286827,
     "catalogPrice": 13286827,
     "spec": "Mã VINAKIP-41 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 500A - 2 ngả (Mã VINAKIP-41) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12407,7 +12407,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17889318,
     "catalogPrice": 17889318,
     "spec": "Mã OC66 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 630A - 1 ngả (Mã OC66) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12425,7 +12425,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 19237511,
     "catalogPrice": 19237511,
     "spec": "Mã OC661 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 630A - 2 ngả (Mã OC661) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12443,7 +12443,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 20632836,
     "catalogPrice": 20632836,
     "spec": "Mã VINAKIP-44 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 800A - 1 ngả (Mã VINAKIP-44) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12461,7 +12461,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22051178,
     "catalogPrice": 22051178,
     "spec": "Mã VINAKIP-45 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 800A - 2 ngả (Mã VINAKIP-45) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12479,7 +12479,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22109272,
     "catalogPrice": 22109272,
     "spec": "Mã OC68 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 1000A - 1 ngả (Mã OC68) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12497,7 +12497,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 30560141,
     "catalogPrice": 30560141,
     "spec": "Mã OC681 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "CD hộp 3F-4 cực 1000A - 2 ngả (Mã OC681) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12569,7 +12569,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17813,
     "catalogPrice": 17813,
     "spec": "Mã OO14 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Æ ba Vinakip (Mã OO14) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12587,7 +12587,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 21104,
     "catalogPrice": 21104,
     "spec": "Mã OO14D - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Æ ba Vinakip - K3 (Mã OO14D) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12623,7 +12623,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 23825,
     "catalogPrice": 23825,
     "spec": "Mã OO15E - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Đầu nối 3 ngả đen ĐN kiểu 3 (DN06) (Mã OO15E) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12641,7 +12641,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 32360,
     "catalogPrice": 32360,
     "spec": "Mã OO15D - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Đầu nối 3 ngả ĐN kiểu 4 (DN07) (Mã OO15D) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12659,7 +12659,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 27482,
     "catalogPrice": 27482,
     "spec": "Mã OO15F - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Đầu nối 5 Ngả ĐN Vinakip (DN 08) (Mã OO15F) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12695,7 +12695,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 20917,
     "catalogPrice": 20917,
     "spec": "Mã OO17 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Æ bèn (OC13) Vinakip (Mã OO17) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12821,7 +12821,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28045,
     "catalogPrice": 28045,
     "spec": "Mã OD40 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Dây nồi Vinakip (Mã OD40) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12839,7 +12839,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 30390,
     "catalogPrice": 30390,
     "spec": "Mã OD41 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Dây ấm Vinakip (Mã OD41) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12857,7 +12857,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33767,
     "catalogPrice": 33767,
     "spec": "Mã OD44 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Bộ nối dây 3ngả ĐN 2m USA (ND07) Vinakip (Mã OD44) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12965,7 +12965,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7316,
     "catalogPrice": 7316,
     "spec": "Mã OO36 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Cầu trì 5A Vinakip (Mã OO36) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -12983,7 +12983,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7316,
     "catalogPrice": 7316,
     "spec": "Mã OO21 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Công tắc đơn (CT01) Vinakip (Mã OO21) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13001,7 +13001,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10600,
     "catalogPrice": 10600,
     "spec": "Mã OO22 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Công tắc đôi (CT02) Vinakip (Mã OO22) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13055,7 +13055,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5159,
     "catalogPrice": 5159,
     "spec": "Mã OO25 - Chính hãng Vinakip",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products/o-cam-day-tran-phu.webp",
     "desc": "Công tắc quả nhót (CT07) Vinakip (Mã OO25) chính hãng Vinakip, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16817,7 +16817,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22453,
     "catalogPrice": 22453,
     "spec": "Mã S18A2M1 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT2 chiều XD(A96MDB) (Mã S18A2M1) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16835,7 +16835,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22453,
     "catalogPrice": 22453,
     "spec": "Mã S18A2M2 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT2 chiều XL(A96MGR) (Mã S18A2M2) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16853,7 +16853,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22453,
     "catalogPrice": 22453,
     "spec": "Mã S18A2M3 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT2 chiều ĐR(A96MRD) (Mã S18A2M3) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16871,7 +16871,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22453,
     "catalogPrice": 22453,
     "spec": "Mã S18A2M4 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT2 chiều VN(A96MYL) (Mã S18A2M4) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16889,7 +16889,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13366,
     "catalogPrice": 13366,
     "spec": "Mã S18AM1 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT-XDương(A96/1/2MDB) (Mã S18AM1) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16907,7 +16907,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13366,
     "catalogPrice": 13366,
     "spec": "Mã S18AM2 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT-XLá (A96/1/2MGR) (Mã S18AM2) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16925,7 +16925,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13366,
     "catalogPrice": 13366,
     "spec": "Mã S18AM3 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT-đỏ(A96/1/2MRD) (Mã S18AM3) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16943,7 +16943,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13366,
     "catalogPrice": 13366,
     "spec": "Mã S18AM4 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT-vàng(A96/1/2MYL) (Mã S18AM4) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30812,7 +30812,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 95000,
     "catalogPrice": 95000,
     "spec": "Hạt mạng internet RJ45 – Màu Trắng",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products/mat-brenna-kinh-vang.jpg",
     "desc": "Hạt mạng internet RJ45 BRENA màu trắng, truyền dẫn tín hiệu mạng LAN ổn định, chuẩn âm tường.",
     "inStock": true,
     "variants": [

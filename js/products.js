@@ -83,7 +83,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 545000,
     "catalogPrice": 545000,
     "spec": "CV 1.5mm² - 450/750V",
-    "image": "assets/images/products/cap-cv-cadivi.jpg",
+    "image": "assets/images/products-sku/cadivi-day-cv.jpg",
     "desc": "Cáp điện lực hạ thế CV 1 lõi đồng cứng Cadivi cách điện PVC 450/750V tiêu chuẩn AS/NZS 5000.1 và TCVN 6610-3.",
     "inStock": true,
     "variants": [
@@ -101,7 +101,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 890000,
     "catalogPrice": 890000,
     "spec": "CV 2.5mm² - 450/750V",
-    "image": "assets/images/products/cap-cv-cadivi.jpg",
+    "image": "assets/images/products-sku/cadivi-day-cv.jpg",
     "desc": "Cáp đơn cứng Cadivi CV 2.5mm² dẫn điện tốt, chịu nhiệt vỏ 70°C, đi luồn ống gen cứng hoặc ống ruột gà an toàn tuyệt đối.",
     "inStock": true,
     "variants": [
@@ -119,7 +119,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1395000,
     "catalogPrice": 1395000,
     "spec": "CV 4.0mm² - 450/750V",
-    "image": "assets/images/products/cap-cv-cadivi.jpg",
+    "image": "assets/images/products-sku/cadivi-day-cv.jpg",
     "desc": "Cáp đơn cứng Cadivi CV 4.0mm² chuyên tải nặng, chống cháy chậm, giảm thiểu hao tổn điện năng.",
     "inStock": true,
     "variants": [
@@ -137,7 +137,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2080000,
     "catalogPrice": 2080000,
     "spec": "CV 6.0mm² - 450/750V",
-    "image": "assets/images/products/cap-cv-cadivi.jpg",
+    "image": "assets/images/products-sku/cadivi-day-cv.jpg",
     "desc": "Cáp đơn cứng Cadivi CV 6.0mm² dùng cho nguồn cấp điều hòa cây, thang máy gia đình, trục phân phối tầng.",
     "inStock": true,
     "variants": [
@@ -155,7 +155,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36500,
     "catalogPrice": 36500,
     "spec": "CV 10.0mm² - Cáp nguồn tổng",
-    "image": "assets/images/products/cap-cv-cadivi.jpg",
+    "image": "assets/images/products-sku/cadivi-day-cv.jpg",
     "desc": "Cáp đồng cứng Cadivi CV 10.0mm² kéo nguồn chính từ công tơ vào tủ điện tổng gia đình hoặc nhà xưởng.",
     "inStock": true,
     "variants": [
@@ -659,7 +659,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 650000,
     "catalogPrice": 650000,
     "spec": "Highbay Nhà xưởng 100W",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/mpe-den-highbay-nha-xuong.jpg",
     "desc": "Đèn treo trần xưởng công nghiệp MPE công suất 100W, chóa nhôm phản xạ tản quang rộng, vỏ nhôm đúc tản nhiệt tốt.",
     "inStock": true,
     "variants": [
@@ -677,7 +677,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 920000,
     "catalogPrice": 920000,
     "spec": "Highbay Nhà xưởng 150W",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/mpe-den-highbay-nha-xuong.jpg",
     "desc": "Đèn Highbay 150W chiếu sáng xưởng gia công cơ khí, kho bãi trần cao 5-8 mét, hoạt động bền bỉ trong môi trường công nghiệp.",
     "inStock": true,
     "variants": [
@@ -695,7 +695,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1280000,
     "catalogPrice": 1280000,
     "spec": "Highbay Nhà xưởng 200W",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-sku/mpe-den-highbay-nha-xuong.jpg",
     "desc": "Đèn Highbay công suất cực lớn 200W quang thông >24.000 lm, dành cho nhà máy sản xuất trần cao trên 7 mét.",
     "inStock": true,
     "variants": [
@@ -731,7 +731,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 68000,
     "catalogPrice": 68000,
     "spec": "MCB 1P 20A - Dòng cắt 4.5kA",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/schneider-mcb-1p.jpg",
     "desc": "Aptomat tép 1 pha Schneider Acti9 / Easy9 chính hãng Pháp, bảo vệ quá tải và ngắn mạch từng lộ chiếu sáng/ổ cắm.",
     "inStock": true,
     "variants": [
@@ -749,7 +749,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145000,
     "catalogPrice": 145000,
     "spec": "MCB 2P 32A - Dòng cắt 4.5kA",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/schneider-mcb-2p.jpg",
     "desc": "Aptomat tép 2 cực ngắt cả pha lửa và nguội Schneider 32A, dùng cho lộ điều hòa tổng và bếp từ an toàn.",
     "inStock": true,
     "variants": [
@@ -767,7 +767,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215000,
     "catalogPrice": 215000,
     "spec": "MCB 2P 63A - Dòng cắt 6.0kA",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/schneider-mcb-2p.jpg",
     "desc": "Aptomat tép 2P 63A Schneider làm aptomat tổng tầng cho nhà phố và biệt thự, khả năng cắt ngắn mạch 6kA bền bỉ.",
     "inStock": true,
     "variants": [
@@ -803,7 +803,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 850000,
     "catalogPrice": 850000,
     "spec": "MCCB 3P 63A dòng cắt 18kA",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-abn103c.jpg",
     "desc": "Aptomat khối 3 pha LS Metasol/Susol xuất xứ Hàn Quốc, dòng cắt 18kA bảo vệ phụ tải công nghiệp.",
     "inStock": true,
     "variants": [
@@ -821,7 +821,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 980000,
     "catalogPrice": 980000,
     "spec": "MCCB 3P 100A dòng cắt 18kA",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-abn103c.jpg",
     "desc": "Aptomat khối LS 3P 100A chuẩn công nghiệp, tiếp điểm chịu mài mòn cao, độ tin cậy tuyệt đối.",
     "inStock": true,
     "variants": [
@@ -839,7 +839,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1850000,
     "catalogPrice": 1850000,
     "spec": "MCCB 3P 150A dòng cắt 30kA",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-abn203c.jpg",
     "desc": "MCCB 3P 150A dòng cắt cực cao 30kA làm cầu dao tổng tủ điện nhà xưởng phân xưởng tại Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -857,7 +857,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 520000,
     "catalogPrice": 520000,
     "spec": "Contactor 3P 32A cuộn hút 380V",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 3 pha LS MC-32a điều khiển động cơ bơm nước công nghiệp, quạt hút thông gió nhà xưởng.",
     "inStock": true,
     "variants": [
@@ -13433,7 +13433,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 325944,
     "catalogPrice": 325944,
     "spec": "Mã YA01 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
+    "image": "assets/images/products-sku/ls-rcbo-chong-giat.jpg",
     "desc": "Át chống giật 20A LS (Mã YA01) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13451,7 +13451,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 325944,
     "catalogPrice": 325944,
     "spec": "Mã YA02 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-rcbo-schneider.jpg",
+    "image": "assets/images/products-sku/ls-rcbo-chong-giat.jpg",
     "desc": "Át chống giật 30A LS (Mã YA02) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13469,7 +13469,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119947,
     "catalogPrice": 119947,
     "spec": "Mã YA50 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen có vỏ 15A LS (Mã YA50) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13487,7 +13487,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119947,
     "catalogPrice": 119947,
     "spec": "Mã YA51 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen có vỏ 20A LS (Mã YA51) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13505,7 +13505,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119947,
     "catalogPrice": 119947,
     "spec": "Mã YA52 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen có vỏ 30A LS (Mã YA52) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13523,7 +13523,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 83442,
     "catalogPrice": 83442,
     "spec": "Mã YA53 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen không vỏ 15A LS (Mã YA53) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13541,7 +13541,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 83442,
     "catalogPrice": 83442,
     "spec": "Mã YA54 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen không vỏ 20A LS (Mã YA54) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13559,7 +13559,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 83442,
     "catalogPrice": 83442,
     "spec": "Mã YA55 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át đen không vỏ 30A LS (Mã YA55) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13577,7 +13577,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL201 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 15A (Mã YL201) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13595,7 +13595,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL202 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 20A (Mã YL202) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13613,7 +13613,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL203 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 25A (Mã YL203) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13631,7 +13631,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL204 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 30A (Mã YL204) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13649,7 +13649,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL205 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 40A (Mã YL205) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13667,7 +13667,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 717077,
     "catalogPrice": 717077,
     "spec": "Mã YL206 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 50A (Mã YL206) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13685,7 +13685,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 782266,
     "catalogPrice": 782266,
     "spec": "Mã YL207 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 60A (Mã YL207) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13703,7 +13703,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 912643,
     "catalogPrice": 912643,
     "spec": "Mã YL208 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 75A (Mã YL208) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13721,7 +13721,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 912643,
     "catalogPrice": 912643,
     "spec": "Mã YL209 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 100A (Mã YL209) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13739,7 +13739,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1734022,
     "catalogPrice": 1734022,
     "spec": "Mã YL210 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 125A (Mã YL210) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13757,7 +13757,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1734022,
     "catalogPrice": 1734022,
     "spec": "Mã YL211 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 150A (Mã YL211) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13775,7 +13775,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1734022,
     "catalogPrice": 1734022,
     "spec": "Mã YL212 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 175A (Mã YL212) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13793,7 +13793,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1734022,
     "catalogPrice": 1734022,
     "spec": "Mã YL213 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 200A (Mã YL213) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13811,7 +13811,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1734022,
     "catalogPrice": 1734022,
     "spec": "Mã YL214 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 2 pha 250A (Mã YL214) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13829,7 +13829,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 827898,
     "catalogPrice": 827898,
     "spec": "Mã YL300 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 20A (Mã YL300) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13847,7 +13847,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 827898,
     "catalogPrice": 827898,
     "spec": "Mã YL301 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 30A (Mã YL301) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13865,7 +13865,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 827898,
     "catalogPrice": 827898,
     "spec": "Mã YL302 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 40A (Mã YL302) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13883,7 +13883,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 827898,
     "catalogPrice": 827898,
     "spec": "Mã YL303 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 50A (Mã YL303) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13901,7 +13901,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 938719,
     "catalogPrice": 938719,
     "spec": "Mã YL304 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 60A (Mã YL304) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13919,7 +13919,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1082134,
     "catalogPrice": 1082134,
     "spec": "Mã YL305 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 75A (Mã YL305) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13937,7 +13937,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1082134,
     "catalogPrice": 1082134,
     "spec": "Mã YL306 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 100A (Mã YL306) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13955,7 +13955,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL307 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 125A (Mã YL307) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13973,7 +13973,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL308 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 150A (Mã YL308) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -13991,7 +13991,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL309 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 175A (Mã YL309) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14009,7 +14009,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL310 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 200A (Mã YL310) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14027,7 +14027,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL311 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 225A (Mã YL311) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14045,7 +14045,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2059966,
     "catalogPrice": 2059966,
     "spec": "Mã YL312 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 250A (Mã YL312) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14063,7 +14063,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5149915,
     "catalogPrice": 5149915,
     "spec": "Mã YL313 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 300A (Mã YL313) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14081,7 +14081,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5149915,
     "catalogPrice": 5149915,
     "spec": "Mã YL314 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 400A (Mã YL314) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14099,7 +14099,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9778320,
     "catalogPrice": 9778320,
     "spec": "Mã YL315 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 500A (Mã YL315) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14117,7 +14117,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9778320,
     "catalogPrice": 9778320,
     "spec": "Mã YL318 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 630A (Mã YL318) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14135,7 +14135,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 24119856,
     "catalogPrice": 24119856,
     "spec": "Mã YL319 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 1000A (Mã YL319) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14153,7 +14153,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1075615,
     "catalogPrice": 1075615,
     "spec": "Mã YL321 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 30A (Mã YL321) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14171,7 +14171,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1075615,
     "catalogPrice": 1075615,
     "spec": "Mã YL322 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 40A (Mã YL322) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14189,7 +14189,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1075615,
     "catalogPrice": 1075615,
     "spec": "Mã YL323 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 50A (Mã YL323) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14207,7 +14207,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1329852,
     "catalogPrice": 1329852,
     "spec": "Mã YL324 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 60A (Mã YL324) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14225,7 +14225,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1329852,
     "catalogPrice": 1329852,
     "spec": "Mã YL325 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 75A (Mã YL325) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14243,7 +14243,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1329852,
     "catalogPrice": 1329852,
     "spec": "Mã YL326 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 100A (Mã YL326) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14261,7 +14261,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2477174,
     "catalogPrice": 2477174,
     "spec": "Mã YL326D - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 125A (Mã YL326D) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14279,7 +14279,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2477174,
     "catalogPrice": 2477174,
     "spec": "Mã YL327 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 150A (Mã YL327) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14297,7 +14297,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2477174,
     "catalogPrice": 2477174,
     "spec": "Mã YL328 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-khoi-mccb-ls.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át LS 3 pha 4 cực 200A (Mã YL328) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14315,7 +14315,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 79530,
     "catalogPrice": 79530,
     "spec": "Mã YA12 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 10A 6kA LS (Mã YA12) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14333,7 +14333,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 79530,
     "catalogPrice": 79530,
     "spec": "Mã YA13 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 16A 6kA LS (Mã YA13) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14351,7 +14351,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 79530,
     "catalogPrice": 79530,
     "spec": "Mã YA14 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 20A 6kA LS (Mã YA14) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14369,7 +14369,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 79530,
     "catalogPrice": 79530,
     "spec": "Mã YA15 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 25A 6kA LS (Mã YA15) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14387,7 +14387,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 79530,
     "catalogPrice": 79530,
     "spec": "Mã YA16 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 32A 6kA LS (Mã YA16) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14405,7 +14405,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 82789,
     "catalogPrice": 82789,
     "spec": "Mã YA17 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 40A 6kA LS (Mã YA17) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14423,7 +14423,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 82789,
     "catalogPrice": 82789,
     "spec": "Mã YA18 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 50A 6kA LS (Mã YA18) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14441,7 +14441,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 82789,
     "catalogPrice": 82789,
     "spec": "Mã YA19 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 1 cực 63A 6kA LS (Mã YA19) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14459,7 +14459,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174706,
     "catalogPrice": 174706,
     "spec": "Mã YA22 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 10A 6kA LS (Mã YA22) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14477,7 +14477,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174706,
     "catalogPrice": 174706,
     "spec": "Mã YA23 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 16A 6kA LS (Mã YA23) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14495,7 +14495,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174706,
     "catalogPrice": 174706,
     "spec": "Mã YA24 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 20A 6kA LS (Mã YA24) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14513,7 +14513,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174706,
     "catalogPrice": 174706,
     "spec": "Mã YA25 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 25A 6kA LS (Mã YA25) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14531,7 +14531,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174706,
     "catalogPrice": 174706,
     "spec": "Mã YA26 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 32A 6kA LS (Mã YA26) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14549,7 +14549,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178618,
     "catalogPrice": 178618,
     "spec": "Mã YA27 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 40A 6kA LS (Mã YA27) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14567,7 +14567,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178618,
     "catalogPrice": 178618,
     "spec": "Mã YA28 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 50A 6kA LS (Mã YA28) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14585,7 +14585,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 178618,
     "catalogPrice": 178618,
     "spec": "Mã YA29 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 2 cực 63A 6kA LS (Mã YA29) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14603,7 +14603,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA31 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 6A 6kA LS (Mã YA31) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14621,7 +14621,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA32 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 10A 6kA LS (Mã YA32) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14639,7 +14639,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA33 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 16A 6kA LS (Mã YA33) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14657,7 +14657,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA34 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 20A 6kA LS (Mã YA34) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14675,7 +14675,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA35 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 25A 6kA LS (Mã YA35) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14693,7 +14693,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 279008,
     "catalogPrice": 279008,
     "spec": "Mã YA36 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 32A 6kA LS (Mã YA36) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14711,7 +14711,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 286831,
     "catalogPrice": 286831,
     "spec": "Mã YA37 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 40A 6kA LS (Mã YA37) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14729,7 +14729,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 286831,
     "catalogPrice": 286831,
     "spec": "Mã YA38 - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 50A 6kA LS (Mã YA38) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14747,7 +14747,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 286831,
     "catalogPrice": 286831,
     "spec": "Mã YA38A - Chính hãng LS",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-sku/ls-mcb-ls.jpg",
     "desc": "Át cài 3 cực 63A 6kA LS (Mã YA38A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14765,7 +14765,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YG00 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32 (2.5-4A) (Mã YG00) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14783,7 +14783,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YG01 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32 (4-6A) (Mã YG01) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14801,7 +14801,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YG02 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32 (5-8A) (Mã YG02) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14819,7 +14819,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YG03 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32 (7-10A) (Mã YG03) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14837,7 +14837,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YG08 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32 (16-22A) (Mã YG08) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14855,7 +14855,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã 21.5-40A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT32(21.5-40A) (Mã 21.5-40A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14873,7 +14873,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 730115,
     "catalogPrice": 730115,
     "spec": "Mã 34-65A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT63(34-65A) (Mã 34-65A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14891,7 +14891,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1225549,
     "catalogPrice": 1225549,
     "spec": "Mã 54-100A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT95(54-100A) (Mã 54-100A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14909,7 +14909,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1799210,
     "catalogPrice": 1799210,
     "spec": "Mã 80-150A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT150(80-150A) (Mã 80-150A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14927,7 +14927,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1225549,
     "catalogPrice": 1225549,
     "spec": "Mã 80-100A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT95(80-100A) (Mã 80-100A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14945,7 +14945,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2933496,
     "catalogPrice": 2933496,
     "spec": "Mã 85-240A - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT225(85-240A) (Mã 85-240A) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14963,7 +14963,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4198159,
     "catalogPrice": 4198159,
     "spec": "Mã 200-400 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT400(200-400) (Mã 200-400) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14981,7 +14981,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7887845,
     "catalogPrice": 7887845,
     "spec": "Mã 400-800 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-role-nhiet.jpg",
     "desc": "Rơ le nhiệt MT800(400-800) (Mã 400-800) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -14999,7 +14999,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 332462,
     "catalogPrice": 332462,
     "spec": "Mã YK19 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 9A-220V LS (Mã YK19) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15017,7 +15017,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YK20 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 12A-220V LS (Mã YK20) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15035,7 +15035,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 534548,
     "catalogPrice": 534548,
     "spec": "Mã YK21 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 18A-220V LS (Mã YK21) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15053,7 +15053,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 651888,
     "catalogPrice": 651888,
     "spec": "Mã YK22 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 22A-220V LS (Mã YK22) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15071,7 +15071,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 951756,
     "catalogPrice": 951756,
     "spec": "Mã YK23 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 32A-220V LS (Mã YK23) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15089,7 +15089,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1134286,
     "catalogPrice": 1134286,
     "spec": "Mã YK24 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 40A-220V LS (Mã YK24) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15107,7 +15107,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1473266,
     "catalogPrice": 1473266,
     "spec": "Mã YK25 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 50A-220V LS (Mã YK25) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15125,7 +15125,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1668833,
     "catalogPrice": 1668833,
     "spec": "Mã YK26 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 65A-220V LS (Mã YK26) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15143,7 +15143,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1890475,
     "catalogPrice": 1890475,
     "spec": "Mã YK26D - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 75A-220V LS (Mã YK26D) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15161,7 +15161,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2255532,
     "catalogPrice": 2255532,
     "spec": "Mã YK27 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 85A-220V LS (Mã YK27) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15179,7 +15179,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2972609,
     "catalogPrice": 2972609,
     "spec": "Mã YK28 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 100A-220V LS (Mã YK28) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15197,7 +15197,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3650573,
     "catalogPrice": 3650573,
     "spec": "Mã YK29 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 130A-220V LS (Mã YK29) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15215,7 +15215,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5736614,
     "catalogPrice": 5736614,
     "spec": "Mã YK30 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 185A-220V LS (Mã YK30) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15233,7 +15233,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4628405,
     "catalogPrice": 4628405,
     "spec": "Mã YK31 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 150A-220V LS (Mã YK31) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15251,7 +15251,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6844824,
     "catalogPrice": 6844824,
     "spec": "Mã YK32 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 225A-220V LS (Mã YK32) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15269,7 +15269,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10039075,
     "catalogPrice": 10039075,
     "spec": "Mã YK33 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 330A-220V LS (Mã YK33) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15287,7 +15287,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11799173,
     "catalogPrice": 11799173,
     "spec": "Mã YK34 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 400A-220V LS (Mã YK34) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15305,7 +15305,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 332462,
     "catalogPrice": 332462,
     "spec": "Mã YK38 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 9A-380V LS (Mã YK38) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15323,7 +15323,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 378095,
     "catalogPrice": 378095,
     "spec": "Mã YK39 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 12A-380V LS (Mã YK39) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15341,7 +15341,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 534548,
     "catalogPrice": 534548,
     "spec": "Mã YK40 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 18A-380V LS (Mã YK40) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15359,7 +15359,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 651888,
     "catalogPrice": 651888,
     "spec": "Mã YK41 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 22A-380V LS (Mã YK41) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15377,7 +15377,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 951756,
     "catalogPrice": 951756,
     "spec": "Mã YK42 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 32A-380V LS (Mã YK42) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15395,7 +15395,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1134286,
     "catalogPrice": 1134286,
     "spec": "Mã YK43 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 40A-380V LS (Mã YK43) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15413,7 +15413,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1473266,
     "catalogPrice": 1473266,
     "spec": "Mã YK44 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 50A-380V LS (Mã YK44) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15431,7 +15431,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1668833,
     "catalogPrice": 1668833,
     "spec": "Mã YK45 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 65A-380V LS (Mã YK45) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15449,7 +15449,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1890475,
     "catalogPrice": 1890475,
     "spec": "Mã YK451 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 75A-480V LS (Mã YK451) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15467,7 +15467,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2255532,
     "catalogPrice": 2255532,
     "spec": "Mã YK46 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 85A-380V LS (Mã YK46) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15485,7 +15485,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2972609,
     "catalogPrice": 2972609,
     "spec": "Mã YK47 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 100A-380V LS (Mã YK47) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15503,7 +15503,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2998685,
     "catalogPrice": 2998685,
     "spec": "Mã LS-116 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 130A-380V LS (Mã LS-116) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15521,7 +15521,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4628405,
     "catalogPrice": 4628405,
     "spec": "Mã YK47D - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 150A-380V LS (Mã YK47D) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15539,7 +15539,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6844824,
     "catalogPrice": 6844824,
     "spec": "Mã YK48 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 225A-380V LS (Mã YK48) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -15557,7 +15557,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11799173,
     "catalogPrice": 11799173,
     "spec": "Mã YK49 - Chính hãng LS",
-    "image": "assets/images/products/khoi-dong-tu-contactor-ls.jpg",
+    "image": "assets/images/products-sku/ls-contactor-mc.jpg",
     "desc": "Khởi động từ 400A-380V LS (Mã YK49) chính hãng LS, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16259,7 +16259,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A01 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 1 lỗ S18A (S18A1X) (Mã S18A01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16277,7 +16277,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A02 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 2 lỗ S18A (S18A2X) (Mã S18A02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16295,7 +16295,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A03 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 3 lỗ S18A (S18A3X) (Mã S18A03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16313,7 +16313,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13925,
     "catalogPrice": 13925,
     "spec": "Mã S18A04 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 4 lỗ S18A (S18A4X) (Mã S18A04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16331,7 +16331,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14154,
     "catalogPrice": 14154,
     "spec": "Mã S18A05 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 5 lỗ S18A (S18A5X) (Mã S18A05) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16349,7 +16349,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14154,
     "catalogPrice": 14154,
     "spec": "Mã S18A06 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 6 lỗ S18A (S18A6X) (Mã S18A06) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16367,7 +16367,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44491,
     "catalogPrice": 44491,
     "spec": "Mã S18A08 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đôi S18A (S18AU2/M) (Mã S18A08) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16385,7 +16385,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54719,
     "catalogPrice": 54719,
     "spec": "Mã S18A12 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ cắm ba S18A (S18AU3) (Mã S18A12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16403,7 +16403,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 56965,
     "catalogPrice": 56965,
     "spec": "Mã S18A14 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đôi 3 chấu S18A (S18AUE2) (Mã S18A14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16421,7 +16421,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 62620,
     "catalogPrice": 62620,
     "spec": "Mã S18A143 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ 2 3 chấu S18A (S18AUAM2) (Mã S18A143) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16439,7 +16439,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28636,
     "catalogPrice": 28636,
     "spec": "Mã S18A07 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đơn S18A (S18AU/M) (Mã S18A07) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16457,7 +16457,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 40494,
     "catalogPrice": 40494,
     "spec": "Mã S18A13 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đơn 3 chấu S18A (S18AUE) (Mã S18A13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16475,7 +16475,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33880,
     "catalogPrice": 33880,
     "spec": "Mã S18A09 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ và 1 lỗ S18A (S18AU/X/M) (Mã S18A09) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16493,7 +16493,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33880,
     "catalogPrice": 33880,
     "spec": "Mã S18A10 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ và 2 lỗ S18A (S18AU/XX/M) (Mã S18A10) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16511,7 +16511,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41946,
     "catalogPrice": 41946,
     "spec": "Mã S18A11 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "2 ổ và 2 lỗ S18A (S18AU2/XX) (Mã S18A11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16529,7 +16529,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41946,
     "catalogPrice": 41946,
     "spec": "Mã S18A110 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "2 ổ và 1 lỗ S18A (S18AU2/X) (Mã S18A110) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16547,7 +16547,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42914,
     "catalogPrice": 42914,
     "spec": "Mã S18A141 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu + 1 lỗ S18A (S18AUE/X) (Mã S18A141) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16565,7 +16565,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42914,
     "catalogPrice": 42914,
     "spec": "Mã S18A142 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu + 2 lỗ S18A (S18AUE/XX) (Mã S18A142) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16583,7 +16583,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10692,
     "catalogPrice": 10692,
     "spec": "Mã S18A15 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT S19+18A (A96/1/2M) (Mã S18A15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16601,7 +16601,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 18818,
     "catalogPrice": 18818,
     "spec": "Mã S18A16 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT 2 chiều S19+18A (A96M) (Mã S18A16) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16619,7 +16619,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17107,
     "catalogPrice": 17107,
     "spec": "Mã S18A17 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "H ĐB đỏ S19+18A ko dây (A96NRD) (Mã S18A17) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16637,7 +16637,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36353,
     "catalogPrice": 36353,
     "spec": "Mã S18A18 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt tivi S19+18A (A96TV) (Mã S18A18) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16655,7 +16655,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 53460,
     "catalogPrice": 53460,
     "spec": "Mã S18A19 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt ĐT S19+S18A (S19RJ) (Mã S18A19) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16673,7 +16673,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42768,
     "catalogPrice": 42768,
     "spec": "Mã S18A19D - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt ĐTcó dây S19+S18A (A96RJ40/W) (Mã S18A19D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16691,7 +16691,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103801,
     "catalogPrice": 103801,
     "spec": "Mã S18A20 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "H CAQ S19+18A (A96/400V.X) (Mã S18A20) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16709,7 +16709,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103801,
     "catalogPrice": 103801,
     "spec": "Mã S18A21 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "H CAĐ 500W S19+18A (A96/500V.X) (Mã S18A21) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16727,7 +16727,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124740,
     "catalogPrice": 124740,
     "spec": "Mã S18A22 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "H CAĐ 1000W S19+18A (A96/1000V.X) (Mã S18A22) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16745,7 +16745,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 61657,
     "catalogPrice": 61657,
     "spec": "Mã S18A23 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT 20A S19+18A (A96MD20) (Mã S18A23) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16763,7 +16763,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17107,
     "catalogPrice": 17107,
     "spec": "Mã S18A24 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "H đèn có dây S19+18A (A96NRD/W) (Mã S18A24) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16781,7 +16781,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 109237,
     "catalogPrice": 109237,
     "spec": "Mã S18A25 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Hạt CT 3chiều S18A (A96MI) (Mã S18A25) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16799,7 +16799,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 64865,
     "catalogPrice": 64865,
     "spec": "Mã S18A28 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ cắm máy tính 8 dây S18A+S19 (A96RJ88) (Mã S18A28) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16961,7 +16961,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 463,
     "catalogPrice": 463,
     "spec": "Mã S1927 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Nút đậy lỗ vít (S19CAP) (Mã S1927) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16979,7 +16979,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1901 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 1 lỗ S19 (S191) (Mã S1901) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16997,7 +16997,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1902 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 2 lỗ S19 (S192) (Mã S1902) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17015,7 +17015,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1903 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 3 lỗ S19 (S193) (Mã S1903) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17033,7 +17033,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12125,
     "catalogPrice": 12125,
     "spec": "Mã S1904 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 4 lỗ S19 (S194) (Mã S1904) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17051,7 +17051,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12574,
     "catalogPrice": 12574,
     "spec": "Mã S1905 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 5 lỗ S19 (S195) (Mã S1905) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17069,7 +17069,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12574,
     "catalogPrice": 12574,
     "spec": "Mã S1906 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Mặt 6 lỗ S19 (S196) (Mã S1906) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17087,7 +17087,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22079,
     "catalogPrice": 22079,
     "spec": "Mã S1907 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ cắm đơn S19 (S1981) (Mã S1907) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17105,7 +17105,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37048,
     "catalogPrice": 37048,
     "spec": "Mã S1908 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ cắm đôi S19 (S1982) (Mã S1908) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17123,7 +17123,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28890,
     "catalogPrice": 28890,
     "spec": "Mã S1909 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ và 1 lỗ S19 (S198X) (Mã S1909) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17141,7 +17141,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28890,
     "catalogPrice": 28890,
     "spec": "Mã S1910 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ và 2 lỗ S19 (S198XX) (Mã S1910) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17159,7 +17159,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36673,
     "catalogPrice": 36673,
     "spec": "Mã S1911 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "2 ổ và 2 lỗ S19 (S1982XX) (Mã S1911) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17177,7 +17177,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36673,
     "catalogPrice": 36673,
     "spec": "Mã S1911D - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "2 ổ và 1 lỗ S19 (S1982X) (Mã S1911D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17195,7 +17195,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 45505,
     "catalogPrice": 45505,
     "spec": "Mã S1912 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ cắm ba S19 (S1983) (Mã S1912) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17213,7 +17213,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34877,
     "catalogPrice": 34877,
     "spec": "Mã S1913 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đơn 3 chấu S19 (S1981E) (Mã S1913) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17231,7 +17231,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47750,
     "catalogPrice": 47750,
     "spec": "Mã S1914 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ đôi 3 chấu S19 (S1982E) (Mã S1914) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17249,7 +17249,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37272,
     "catalogPrice": 37272,
     "spec": "Mã S1925 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu và 1 lỗ S19 (S198EX) (Mã S1925) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17267,7 +17267,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37272,
     "catalogPrice": 37272,
     "spec": "Mã S1926 - Chính hãng Sino",
-    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+    "image": "assets/images/products-sku/sino-mat-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu và 2 lỗ S19 (S198EXX) (Mã S1926) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [

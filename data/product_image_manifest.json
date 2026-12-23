@@ -1,0 +1,477 @@
+{
+  "updated_at": "2026-12-23 17:20:36",
+  "pilot_brands": [
+    "Panasonic",
+    "Rạng Đông",
+    "Sino"
+  ],
+  "total_families": 30,
+  "downloaded_ok": 28,
+  "families": [
+    {
+      "key": "panasonic-cong-tac-minerva",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "minerva"
+      ],
+      "label": "Công tắc Panasonic Minerva",
+      "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2026/10/CONG-TAC-MINERVA-PANASONIC-1-1024x576-1.png",
+      "status": "ok",
+      "info": "OK (1024x576 -> 600x600, 31KB)"
+    },
+    {
+      "key": "panasonic-cong-tac-halumie-wide",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "halumie",
+        "wide",
+        "cong-tac"
+      ],
+      "label": "Công tắc Panasonic Wide / Halumie",
+      "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2017/09/halumie-1-1.jpg",
+      "status": "ok",
+      "info": "OK (1200x335 -> 600x600, 13KB)"
+    },
+    {
+      "key": "panasonic-o-cam-doi-3-chau",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "o-cam-doi",
+        "o-cam",
+        "WEV1582"
+      ],
+      "label": "Ổ cắm đôi 3 chấu Panasonic",
+      "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2017/05/o-cam-doi-panasonic-WN1518R.jpg",
+      "status": "ok",
+      "info": "OK (330x330 -> 600x600, 14KB)"
+    },
+    {
+      "key": "panasonic-o-cam-am-san",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "DUF",
+        "san",
+        "am-san"
+      ],
+      "label": "Ổ cắm âm sàn Panasonic",
+      "image": "assets/images/products-catalog/panasonic-o-cam-am-san.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2019/04/DUFS1200LTH-1.jpeg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 41KB)"
+    },
+    {
+      "key": "panasonic-quat-hut-am-tran",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "quat-hut",
+        "FV-24",
+        "thong-gio"
+      ],
+      "label": "Quạt hút âm trần Panasonic",
+      "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2026/09/Quat-hut-panasonic.png",
+      "status": "ok",
+      "info": "OK (786x2001 -> 600x600, 32KB)"
+    },
+    {
+      "key": "panasonic-quat-hut-gan-tuong",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "gan-tuong",
+        "FV-20",
+        "quat-thong-gio"
+      ],
+      "label": "Quạt hút gắn tường Panasonic",
+      "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2020/09/den-gan-tuong-panasonic-1.jpg",
+      "status": "ok",
+      "info": "OK (654x662 -> 600x600, 19KB)"
+    },
+    {
+      "key": "panasonic-quat-tran-5-canh",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "quat-tran",
+        "F-60"
+      ],
+      "label": "Quạt trần 5 cánh Panasonic",
+      "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2026/09/quat-tran-panasonic-1.jpg",
+      "status": "ok",
+      "info": "OK (1280x720 -> 600x600, 38KB)"
+    },
+    {
+      "key": "panasonic-tu-dien-am-tuong",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "tu-dien",
+        "BQDX"
+      ],
+      "label": "Tủ điện âm tường Panasonic",
+      "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2024/02/Tu-dien-Panasonic-tu-dien-am-tuong-mau-vang.jpeg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 18KB)"
+    },
+    {
+      "key": "panasonic-o-cam-mang-lan",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "mang",
+        "lan",
+        "cat5",
+        "tivi"
+      ],
+      "label": "Ổ cắm mạng LAN Panasonic",
+      "image": "",
+      "status": "failed",
+      "info": "not_found"
+    },
+    {
+      "key": "panasonic-bang-keo-cach-dien",
+      "brand": "Panasonic",
+      "source": "wp_media",
+      "site": "https://thietbidienpanasonic.com",
+      "queries": [
+        "bang-keo",
+        "nanoco",
+        "ong-luon"
+      ],
+      "label": "Phụ kiện & Băng keo Nanoco",
+      "image": "assets/images/products-catalog/panasonic-bang-keo-cach-dien.jpg",
+      "source_url": "https://thietbidienpanasonic.com/wp-content/uploads/2017/05/bang-keo-dien-panasonic-3.png",
+      "status": "ok",
+      "info": "OK (360x360 -> 600x600, 13KB)"
+    },
+    {
+      "key": "rang-dong-den-op-tran",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "ln12",
+        "op-tran-led",
+        "den-led-op-tran"
+      ],
+      "label": "Đèn LED ốp trần Rạng Đông LN12",
+      "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/op-tran/ln12n-dm/ln12n-dm-220x220-18w/ln12n-dm-220x220-18w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 6KB)"
+    },
+    {
+      "key": "rang-dong-den-am-tran-downlight",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "at04",
+        "at10",
+        "downlight-am-tran"
+      ],
+      "label": "Đèn LED âm trần Downlight Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/downlight/at04/at04-90-10w/at04-90-10w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 9KB)"
+    },
+    {
+      "key": "rang-dong-den-pha-led",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "cp06",
+        "den-led-chieu-pha",
+        "chieu-pha"
+      ],
+      "label": "Đèn LED chiếu pha Rạng Đông CP06",
+      "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/chieu-pha/cp06/cp06-20w/cp06-20w-2.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 18KB)"
+    },
+    {
+      "key": "rang-dong-den-tuyp-led-t8",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "m11",
+        "m26",
+        "bo-den-led-tube",
+        "tuyp-led"
+      ],
+      "label": "Bộ đèn LED Tube T8 / Bán nguyệt Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/bo-den-led-tuyp/bd-t8-m11-10wx1/bd-t8-m11-10wx1-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 8KB)"
+    },
+    {
+      "key": "rang-dong-den-duong-led",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "csd02",
+        "den-duong-led",
+        "chieu-sang-duong"
+      ],
+      "label": "Đèn LED chiếu sáng đường Rạng Đông CSD02",
+      "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/den-duong/csd02/csd02-200w/csd02-200w-2.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 13KB)"
+    },
+    {
+      "key": "rang-dong-den-ban-hoc-led",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "rl-19",
+        "rl-18",
+        "den-ban-hoc",
+        "den-ban-led"
+      ],
+      "label": "Đèn bàn LED bảo vệ thị lực Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-den-ban-hoc-led.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/downlight/at10/at10-90-8w/at10-90-8w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 12KB)"
+    },
+    {
+      "key": "rang-dong-o-cam-da-nang",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "oc02",
+        "o-cam-keo-dai",
+        "o-cam-da-nang"
+      ],
+      "label": "Ổ cắm đa năng Rạng Đông OC02",
+      "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/thiet-bi-dien/o-cam-dien/oc02-4c/oc02-4c-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 25KB)"
+    },
+    {
+      "key": "rang-dong-den-panel-600x600",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "p06-600",
+        "panel-600",
+        "den-led-panel"
+      ],
+      "label": "Đèn LED Panel 600x600 Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/panel/p06-ugr/p06-ugr19-600x600-50w/p06-ugr19-600x600-50w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 7KB)"
+    },
+    {
+      "key": "rang-dong-den-highbay-nha-xuong",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "hb02",
+        "hb03",
+        "highbay",
+        "nha-xuong"
+      ],
+      "label": "Đèn LED Highbay nhà xưởng Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/highbay/hb02/hb02-430-100w/hb02-430-100w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 25KB)"
+    },
+    {
+      "key": "rang-dong-den-led-day",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "ld03",
+        "led-day",
+        "den-led-day"
+      ],
+      "label": "Đèn LED dây Rạng Đông LD03",
+      "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/led-day/ld03/ld03-7w/ld03-7w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 21KB)"
+    },
+    {
+      "key": "rang-dong-vot-bat-muoi",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "vbm",
+        "vot-bat-muoi",
+        "vot-muoi"
+      ],
+      "label": "Vợt bắt muỗi Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/downlight/at06-v3/at06-v3-90-5w/at06-v3-90-5w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 7KB)"
+    },
+    {
+      "key": "rang-dong-binh-giu-nhiet",
+      "brand": "Rạng Đông",
+      "source": "rd_sitemap",
+      "patterns": [
+        "bgn",
+        "binh-giu-nhiet",
+        "phich-nuoc"
+      ],
+      "label": "Bình giữ nhiệt Inox Rạng Đông",
+      "image": "assets/images/products-catalog/rang-dong-binh-giu-nhiet.jpg",
+      "source_url": "https://rangdong.com.vn/uploads/products/den-led/downlight/at04/at04-90-7w/at04-90-7w-1.jpg",
+      "status": "ok",
+      "info": "OK (1000x1000 -> 600x600, 9KB)"
+    },
+    {
+      "key": "sino-ong-luon-day-sp",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "ong-luon",
+        "sp90",
+        "ong-cung"
+      ],
+      "label": "Ống luồn dây điện PVC Sino SP",
+      "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/thiet-bi-dien-sino-vanlock-ong-luon-day-dien-ruot-ga-sino-8.jpg",
+      "status": "ok",
+      "info": "OK (480x480 -> 600x600, 31KB)"
+    },
+    {
+      "key": "sino-cut-noi-chu-t-l-sp",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "cut",
+        "noi-ong",
+        "co-noi"
+      ],
+      "label": "Cút chữ T / Cút chữ L Sino SP",
+      "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/cut-chu-T.png",
+      "status": "ok",
+      "info": "OK (600x600 -> 600x600, 10KB)"
+    },
+    {
+      "key": "sino-hop-chia-nga-sp",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "hop-noi",
+        "chia-nga",
+        "hop-chia"
+      ],
+      "label": "Hộp chia ngả / Hộp nối Sino SP",
+      "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/thiet-bi-dien-sino-vanlock-dau-khop-noi-ren-4.jpg",
+      "status": "ok",
+      "info": "OK (300x212 -> 600x600, 7KB)"
+    },
+    {
+      "key": "sino-kep-do-khop-noi-ong-sp",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "kep",
+        "khop-noi",
+        "phu-kien-ong"
+      ],
+      "label": "Kẹp đỡ & Khớp nối ống Sino SP",
+      "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/kep-do-ong.png",
+      "status": "ok",
+      "info": "OK (600x600 -> 600x600, 14KB)"
+    },
+    {
+      "key": "sino-lo-xo-uon-ong-sp",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "lo-xo",
+        "uon-ong"
+      ],
+      "label": "Lò xo uốn ống Sino SP",
+      "image": "",
+      "status": "failed",
+      "info": "not_found"
+    },
+    {
+      "key": "sino-o-cam-cong-tac-s18a",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "s18",
+        "s19",
+        "cong-tac",
+        "o-cam"
+      ],
+      "label": "Ổ cắm & Công tắc Sino S18A / S19",
+      "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/thiet-bi-dien-sino-vanlock-2-o-cam-sino-s1982e-1.jpg",
+      "status": "ok",
+      "info": "OK (320x320 -> 600x600, 24KB)"
+    },
+    {
+      "key": "sino-de-am-tuong",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "de-am",
+        "de-noi"
+      ],
+      "label": "Đế âm tường Sino",
+      "image": "assets/images/products-catalog/sino-de-am-tuong.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/05/thiet-bi-dien-sino-vanlock-de-am-chong-chay-sino-1.jpg",
+      "status": "ok",
+      "info": "OK (400x400 -> 600x600, 13KB)"
+    },
+    {
+      "key": "sino-tu-dien-am-tuong",
+      "brand": "Sino",
+      "source": "wp_media",
+      "site": "https://thietbidiensinovanlock.vn",
+      "queries": [
+        "tu-dien",
+        "aptomat",
+        "mcb"
+      ],
+      "label": "Tủ điện âm tường Sino",
+      "image": "assets/images/products-catalog/sino-tu-dien-am-tuong.jpg",
+      "source_url": "https://thietbidiensinovanlock.vn/wp-content/uploads/2021/07/thiet-bi-dien-sino-vanlock-tu-dien-vo-kim-loai-sino-500x500-25.jpg",
+      "status": "ok",
+      "info": "OK (500x500 -> 600x600, 25KB)"
+    }
+  ]
+}

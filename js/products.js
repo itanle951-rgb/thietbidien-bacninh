@@ -1,7 +1,4 @@
-/**
- * Danh mục sản phẩm Thiết Bị Điện Cao Cấp Duy Phong - A Thành BN
- * Tổng số: 1648 sản phẩm (Cập nhật bảng giá Brena 10/12/2026)
- */
+// Dữ liệu 1.648+ sản phẩm Tổng Kho Thiết Bị Điện Duy Phong Bắc Ninh
 window.ALL_PRODUCTS_DATA = [
   {
     "id": "dp-tp-vcm-15",
@@ -428,7 +425,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 118000,
     "catalogPrice": 118000,
     "spec": "Đôi 3 chấu có màn che an toàn",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Dòng Panasonic Wide quốc dân bền bỉ, màn che an toàn chống giật cho trẻ nhỏ, cắm chân tròn hoặc dẹt.",
     "inStock": true,
     "variants": [
@@ -446,7 +443,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 98000,
     "catalogPrice": 98000,
     "spec": "1 công tắc + 1 ổ cắm tiện dụng",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Thiết kế kết hợp 1 công tắc đèn và 1 ổ cắm tiện lợi cho khu vực nhà vệ sinh, ban công, hành lang.",
     "inStock": true,
     "variants": [
@@ -464,7 +461,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 92000,
     "catalogPrice": 92000,
     "spec": "2 công tắc 1 chiều",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ công tắc đôi Panasonic Wide màu trắng tuyết thanh lịch, phím gạt nhẹ nhàng, tuổi thọ trên 40.000 lần bật tắt.",
     "inStock": true,
     "variants": [
@@ -482,7 +479,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 125000,
     "catalogPrice": 125000,
     "spec": "3 công tắc 1 chiều",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 công tắc 1 chiều Panasonic dòng Wide chuyên lắp cửa ra vào phòng khách, phòng ngủ điều khiển 3 nhóm đèn.",
     "inStock": true,
     "variants": [
@@ -500,7 +497,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 148000,
     "catalogPrice": 148000,
     "spec": "2 cực 20A đóng cắt an toàn",
-    "image": "assets/images/products/cong-tac-nong-lanh-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đóng ngắt 2 cực 20A Panasonic có đèn báo ON/OFF, chuyên dụng cho bình nóng lạnh và điều hòa nhiệt độ.",
     "inStock": true,
     "variants": [
@@ -590,7 +587,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 165000,
     "catalogPrice": 165000,
     "spec": "Bán nguyệt 1.2m - 40W Trắng",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Mẫu đèn bán nguyệt tràn viền siêu sáng Rạng Đông, thay thế hoàn toàn máng tuýp truyền thống cho phòng khách, văn phòng.",
     "inStock": true,
     "variants": [
@@ -608,7 +605,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215000,
     "catalogPrice": 215000,
     "spec": "Bán nguyệt 1.2m - 50W Siêu sáng",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Đèn bán nguyệt 50W hiệu suất quang cao >100 lm/W, chiếu sáng mạnh mẽ cho showroom, cửa hàng, phòng làm việc rộng.",
     "inStock": true,
     "variants": [
@@ -626,7 +623,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 185000,
     "catalogPrice": 185000,
     "spec": "Máng đôi 1.2m - 2x20W kèm bóng",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ máng đèn đôi 2 bóng tuýp T8 nhôm nhựa Rạng Đông, ánh sáng tập trung cho nhà kho, lớp học, xưởng sản xuất.",
     "inStock": true,
     "variants": [
@@ -644,7 +641,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115000,
     "catalogPrice": 115000,
     "spec": "Bán nguyệt 0.6m - 20W nhỏ gọn",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Mẫu đèn bán nguyệt ngắn 60cm công suất 20W thích hợp lắp đặt bàn bếp, gương lavabo, cầu thang và hành lang hẹp.",
     "inStock": true,
     "variants": [
@@ -1022,7 +1019,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4650000,
     "catalogPrice": 4650000,
     "spec": "5 cánh động cơ DC tiết kiệm điện",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần cao cấp Panasonic động cơ DC êm ái, 9 cấp độ gió, chế độ gió tự nhiên 1/f Yuragi, điều khiển từ xa có màn hình LCD.",
     "inStock": true,
     "variants": [
@@ -1040,7 +1037,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2480000,
     "catalogPrice": 2480000,
     "spec": "4 cánh có remote điều khiển",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 4 cánh Panasonic sải cánh 140cm, công tắc an toàn tự ngắt dòng khi rung lắc, điều khiển từ xa 3 tốc độ.",
     "inStock": true,
     "variants": [
@@ -1058,7 +1055,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 850000,
     "catalogPrice": 850000,
     "spec": "Âm trần 240x240mm hút mùi êm",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt hút âm trần Panasonic độ ồn cực thấp <26dB, động cơ bạc đạn bôi trơn vĩnh viễn, van đóng ngược ngăn mùi hiệu quả.",
     "inStock": true,
     "variants": [
@@ -9602,7 +9599,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5843,
     "catalogPrice": 5843,
     "spec": "Mã SGH01 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 16 (3 ngả) (E240/16/3) (Mã SGH01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9620,7 +9617,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6343,
     "catalogPrice": 6343,
     "spec": "Mã SGH02 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 20 (3 ngả) (E240/20/3) (Mã SGH02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9638,7 +9635,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17778,
     "catalogPrice": 17778,
     "spec": "Mã SGH02C - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 20 (3 ngả-cao) (E240/20/3D) (Mã SGH02C) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9656,7 +9653,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGH03 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 25 (3 ngả) (E240/25/3) (Mã SGH03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9674,7 +9671,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 20448,
     "catalogPrice": 20448,
     "spec": "Mã SGH03C - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 25 (3 ngả-cao) (E240/25/3D) (Mã SGH03C) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9692,7 +9689,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9431,
     "catalogPrice": 9431,
     "spec": "Mã SGH03D - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia SP 32 (3 ngả) (V240/32/3) (Mã SGH03D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9710,7 +9707,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1669,
     "catalogPrice": 1669,
     "spec": "Mã SGH04 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Nắp đậy hộp chia tròn SP (E240LS) (Mã SGH04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9728,7 +9725,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5843,
     "catalogPrice": 5843,
     "spec": "Mã SGH05 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 16 SP (4ngả) (E240/16/4) (Mã SGH05) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9746,7 +9743,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6343,
     "catalogPrice": 6343,
     "spec": "Mã SGH06 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 20 SP (4ngả) (E240/20/4) (Mã SGH06) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9764,7 +9761,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGH07 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 25 SP (4ngả) (E240/25/4) (Mã SGH07) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9782,7 +9779,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9431,
     "catalogPrice": 9431,
     "spec": "Mã SGH07D - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 32 SP (4ngả) (V240/32/4) (Mã SGH07D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9800,7 +9797,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5843,
     "catalogPrice": 5843,
     "spec": "Mã SGH08 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 16 SP (2ngả-vuông) (E240/16/2A) (Mã SGH08) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9818,7 +9815,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5843,
     "catalogPrice": 5843,
     "spec": "Mã SGH08T - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 16 SP (2ngả-thẳng) (E240/16/2) (Mã SGH08T) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9836,7 +9833,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6343,
     "catalogPrice": 6343,
     "spec": "Mã SGH09 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 20 SP (2ngả-vuông) (E240/20/2A) (Mã SGH09) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9854,7 +9851,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6343,
     "catalogPrice": 6343,
     "spec": "Mã SGH09T - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 20 SP (2ngả-thẳng) (E240/20/2) (Mã SGH09T) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9872,7 +9869,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGH10 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 25 SP (2ngả-vuông) (E240/25/2A) (Mã SGH10) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9890,7 +9887,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGH10T - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 25 SP (2ngả-thẳng) (E240/25/2) (Mã SGH10T) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9908,7 +9905,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9431,
     "catalogPrice": 9431,
     "spec": "Mã SGH11 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 32 SP (2ngả-vuông) (V240/32/2A) (Mã SGH11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9926,7 +9923,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9431,
     "catalogPrice": 9431,
     "spec": "Mã SGH12 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 32 SP (2ngả-thẳng) (E240/32/2) (Mã SGH12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9944,7 +9941,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5843,
     "catalogPrice": 5843,
     "spec": "Mã SGH13 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 16 SP (1ngả) (E240/16/1) (Mã SGH13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9962,7 +9959,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6343,
     "catalogPrice": 6343,
     "spec": "Mã SGH14 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 20 SP (1ngả) (E240/20/1) (Mã SGH14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9980,7 +9977,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGH15 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 25 SP (1ngả) (E240/25/1) (Mã SGH15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -9998,7 +9995,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9431,
     "catalogPrice": 9431,
     "spec": "Mã SGH16 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp chia 32 SP (1ngả) (V240/32/1) (Mã SGH16) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10016,7 +10013,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 918,
     "catalogPrice": 918,
     "spec": "Mã SGK01 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 16 (E242/16) (Mã SGK01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10034,7 +10031,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1002,
     "catalogPrice": 1002,
     "spec": "Mã SGK02 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 20 (E242/20) (Mã SGK02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10052,7 +10049,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1669,
     "catalogPrice": 1669,
     "spec": "Mã SGK03 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 25 (E242/25) (Mã SGK03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10070,7 +10067,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2921,
     "catalogPrice": 2921,
     "spec": "Mã SGK04 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 32 (E242/32) (Mã SGK04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10088,7 +10085,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7928,
     "catalogPrice": 7928,
     "spec": "Mã SGK05 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 40 (E242/40) (Mã SGK05) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10106,7 +10103,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10850,
     "catalogPrice": 10850,
     "spec": "Mã SGK06 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối SP 50 (E242/50) (Mã SGK06) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10124,7 +10121,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2754,
     "catalogPrice": 2754,
     "spec": "Mã SGK07 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối vặn răng SP 16 (E258+281/16) (Mã SGK07) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10142,7 +10139,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2921,
     "catalogPrice": 2921,
     "spec": "Mã SGK08 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối vặn răng SP 20 (E258+281/20) (Mã SGK08) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10160,7 +10157,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3338,
     "catalogPrice": 3338,
     "spec": "Mã SGK09 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối vặn răng SP 25 (E258+281/25) (Mã SGK09) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10178,7 +10175,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4423,
     "catalogPrice": 4423,
     "spec": "Mã SGK10 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối vặn răng SP 32 (E258+281/32) (Mã SGK10) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10196,7 +10193,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8764,
     "catalogPrice": 8764,
     "spec": "Mã SGK10D - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Khớp nối vặn răng SP 40 (E258+281/40) (Mã SGK10D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10214,7 +10211,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 793,
     "catalogPrice": 793,
     "spec": "Mã SGK11 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Kẹp đỡ ống PVC 16 (E280/16) (Mã SGK11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10232,7 +10229,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1002,
     "catalogPrice": 1002,
     "spec": "Mã SGK12 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Kẹp đỡ ống PVC 20 (E280/20) (Mã SGK12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10250,7 +10247,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1669,
     "catalogPrice": 1669,
     "spec": "Mã SGK13 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Kẹp đỡ ống PVC 25 (E280/25) (Mã SGK13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10268,7 +10265,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2504,
     "catalogPrice": 2504,
     "spec": "Mã SGK14 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Kẹp đỡ ống PVC 32 (E280/32) (Mã SGK14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10286,7 +10283,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4174,
     "catalogPrice": 4174,
     "spec": "Mã SGK15 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-kep-do-khop-noi-ong-sp.jpg",
     "desc": "Kẹp đỡ ống PVC 40 (E280/40) (Mã SGK15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10394,7 +10391,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2821,
     "catalogPrice": 2821,
     "spec": "Mã SGL11 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" SP 16 có nắp (E244/16) (Mã SGL11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10412,7 +10409,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5008,
     "catalogPrice": 5008,
     "spec": "Mã SGL12 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" SP 20 có nắp (E244/20) (Mã SGL12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10430,7 +10427,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8764,
     "catalogPrice": 8764,
     "spec": "Mã SGL13 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" SP 25 có nắp (E244/25) (Mã SGL13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10448,7 +10445,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13354,
     "catalogPrice": 13354,
     "spec": "Mã SGL14 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" SP 32 có nắp (E244/32) (Mã SGL14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10466,7 +10463,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1836,
     "catalogPrice": 1836,
     "spec": "Mã SGL17 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 16 ko nắp (E244/16S) (Mã SGL17) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10484,7 +10481,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2671,
     "catalogPrice": 2671,
     "spec": "Mã SGL18 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 20 ko nắp (E244/20S) (Mã SGL18) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10502,7 +10499,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4340,
     "catalogPrice": 4340,
     "spec": "Mã SGL19 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 25 ko nắp (E244/25S) (Mã SGL19) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10520,7 +10517,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6259,
     "catalogPrice": 6259,
     "spec": "Mã SGL20 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 32 ko nắp (E244/32S) (Mã SGL20) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10538,7 +10535,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10850,
     "catalogPrice": 10850,
     "spec": "Mã SGL21 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 40 ko nắp (E244/40S) (Mã SGL21) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10556,7 +10553,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14856,
     "catalogPrice": 14856,
     "spec": "Mã SGL22 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"L\" 50 ko nắp (E244/50S) (Mã SGL22) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10574,7 +10571,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4090,
     "catalogPrice": 4090,
     "spec": "Mã SGT01 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 16 có nắp (E246/16) (Mã SGT01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10592,7 +10589,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7928,
     "catalogPrice": 7928,
     "spec": "Mã SGT02 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 20 có nắp (E246/20) (Mã SGT02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10610,7 +10607,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12520,
     "catalogPrice": 12520,
     "spec": "Mã SGT03 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 25 có nắp (E246/25) (Mã SGT03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10628,7 +10625,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15023,
     "catalogPrice": 15023,
     "spec": "Mã SGT04 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 32 có nắp (E246/32) (Mã SGT04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10646,7 +10643,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2545,
     "catalogPrice": 2545,
     "spec": "Mã SGT11 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 16 ko nắp (E246/16S) (Mã SGT11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10664,7 +10661,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3338,
     "catalogPrice": 3338,
     "spec": "Mã SGT12 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 20 ko nắp (E246/20S) (Mã SGT12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10682,7 +10679,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4841,
     "catalogPrice": 4841,
     "spec": "Mã SGT13 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 25 ko nắp (E246/25S) (Mã SGT13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10700,7 +10697,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6677,
     "catalogPrice": 6677,
     "spec": "Mã SGT14 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 32 ko nắp (E246/32S) (Mã SGT14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10718,7 +10715,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12520,
     "catalogPrice": 12520,
     "spec": "Mã SGT15 - Chính hãng Sino",
-    "image": "assets/images/products/ong-luon-tran-phu.jpg",
+    "image": "assets/images/products-catalog/sino-cut-noi-chu-t-l-sp.jpg",
     "desc": "Cút chữ \"T\" SP 40 ko nắp (E246/40S) (Mã SGT15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10736,7 +10733,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12472,
     "catalogPrice": 12472,
     "spec": "Mã SH01 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 80x80x50 (E265/1X) (Mã SH01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10754,7 +10751,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12472,
     "catalogPrice": 12472,
     "spec": "Mã SH11 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 80x80x50 kín (E265/1) (Mã SH11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10772,7 +10769,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15984,
     "catalogPrice": 15984,
     "spec": "Mã SH02 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 110x110x50 (E265/2X) (Mã SH02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10790,7 +10787,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15984,
     "catalogPrice": 15984,
     "spec": "Mã SH12 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 110x110x50 kín (E265/2) (Mã SH12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10808,7 +10805,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33023,
     "catalogPrice": 33023,
     "spec": "Mã SH03 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 160x160x50 (E265/3X) (Mã SH03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10826,7 +10823,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33023,
     "catalogPrice": 33023,
     "spec": "Mã SH13 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 160x160x50 kín (E265/3) (Mã SH13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10844,7 +10841,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 59722,
     "catalogPrice": 59722,
     "spec": "Mã SH04 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 185x185x80 (E265/43) (Mã SH04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10862,7 +10859,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 91339,
     "catalogPrice": 91339,
     "spec": "Mã SH05 - Chính hãng Sino",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/sino-hop-chia-nga-sp.jpg",
     "desc": "Hộp nối SP 235x235x80 (E265/53) (Mã SH05) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10880,7 +10877,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14630,
     "catalogPrice": 14630,
     "spec": "Mã SGS11 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 16 (SP 9016) (Mã SGS11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10898,7 +10895,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 21479,
     "catalogPrice": 21479,
     "spec": "Mã SGS12 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 20 (SP 9020) (Mã SGS12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10916,7 +10913,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 29339,
     "catalogPrice": 29339,
     "spec": "Mã SGS13 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 25 (SP 9025) (Mã SGS13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10934,7 +10931,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60934,
     "catalogPrice": 60934,
     "spec": "Mã SGS14 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 32 (SP 9032) (Mã SGS14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10952,7 +10949,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86381,
     "catalogPrice": 86381,
     "spec": "Mã SGS15 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 40 (SP 9040) (Mã SGS15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10970,7 +10967,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115175,
     "catalogPrice": 115175,
     "spec": "Mã SGS16 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP tròn 50 (SP 9050) (Mã SGS16) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -10988,7 +10985,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11906,
     "catalogPrice": 11906,
     "spec": "Mã SGS18 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP 16LS (SP 9016LS) (Mã SGS18) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11006,7 +11003,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15564,
     "catalogPrice": 15564,
     "spec": "Mã SGS180 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP 20LS (SP 9020LS) (Mã SGS180) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11024,7 +11021,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 24125,
     "catalogPrice": 24125,
     "spec": "Mã SGS181 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP 25LS (SP 9025LS) (Mã SGS181) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -11042,7 +11039,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47082,
     "catalogPrice": 47082,
     "spec": "Mã SGS182 - Chính hãng Sino",
-    "image": "assets/images/products/ong-cung-luon-day-pvc.jpg",
+    "image": "assets/images/products-catalog/sino-ong-luon-day-sp.jpg",
     "desc": "Ống ghen SP 32LS (SP 9032LS) (Mã SGS182) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16262,7 +16259,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A01 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 1 lỗ S18A (S18A1X) (Mã S18A01) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16280,7 +16277,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A02 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 2 lỗ S18A (S18A2X) (Mã S18A02) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16298,7 +16295,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10328,
     "catalogPrice": 10328,
     "spec": "Mã S18A03 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 3 lỗ S18A (S18A3X) (Mã S18A03) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16316,7 +16313,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13925,
     "catalogPrice": 13925,
     "spec": "Mã S18A04 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 4 lỗ S18A (S18A4X) (Mã S18A04) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16334,7 +16331,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14154,
     "catalogPrice": 14154,
     "spec": "Mã S18A05 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 5 lỗ S18A (S18A5X) (Mã S18A05) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16352,7 +16349,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14154,
     "catalogPrice": 14154,
     "spec": "Mã S18A06 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 6 lỗ S18A (S18A6X) (Mã S18A06) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16370,7 +16367,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44491,
     "catalogPrice": 44491,
     "spec": "Mã S18A08 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đôi S18A (S18AU2/M) (Mã S18A08) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16388,7 +16385,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54719,
     "catalogPrice": 54719,
     "spec": "Mã S18A12 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ cắm ba S18A (S18AU3) (Mã S18A12) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16406,7 +16403,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 56965,
     "catalogPrice": 56965,
     "spec": "Mã S18A14 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đôi 3 chấu S18A (S18AUE2) (Mã S18A14) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16424,7 +16421,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 62620,
     "catalogPrice": 62620,
     "spec": "Mã S18A143 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ 2 3 chấu S18A (S18AUAM2) (Mã S18A143) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16442,7 +16439,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28636,
     "catalogPrice": 28636,
     "spec": "Mã S18A07 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đơn S18A (S18AU/M) (Mã S18A07) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16460,7 +16457,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 40494,
     "catalogPrice": 40494,
     "spec": "Mã S18A13 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đơn 3 chấu S18A (S18AUE) (Mã S18A13) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16478,7 +16475,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33880,
     "catalogPrice": 33880,
     "spec": "Mã S18A09 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ và 1 lỗ S18A (S18AU/X/M) (Mã S18A09) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16496,7 +16493,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 33880,
     "catalogPrice": 33880,
     "spec": "Mã S18A10 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ và 2 lỗ S18A (S18AU/XX/M) (Mã S18A10) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16514,7 +16511,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41946,
     "catalogPrice": 41946,
     "spec": "Mã S18A11 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "2 ổ và 2 lỗ S18A (S18AU2/XX) (Mã S18A11) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16532,7 +16529,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41946,
     "catalogPrice": 41946,
     "spec": "Mã S18A110 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "2 ổ và 1 lỗ S18A (S18AU2/X) (Mã S18A110) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16550,7 +16547,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42914,
     "catalogPrice": 42914,
     "spec": "Mã S18A141 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu + 1 lỗ S18A (S18AUE/X) (Mã S18A141) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16568,7 +16565,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42914,
     "catalogPrice": 42914,
     "spec": "Mã S18A142 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu + 2 lỗ S18A (S18AUE/XX) (Mã S18A142) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16586,7 +16583,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 10692,
     "catalogPrice": 10692,
     "spec": "Mã S18A15 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt CT S19+18A (A96/1/2M) (Mã S18A15) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16604,7 +16601,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 18818,
     "catalogPrice": 18818,
     "spec": "Mã S18A16 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt CT 2 chiều S19+18A (A96M) (Mã S18A16) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16622,7 +16619,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17107,
     "catalogPrice": 17107,
     "spec": "Mã S18A17 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "H ĐB đỏ S19+18A ko dây (A96NRD) (Mã S18A17) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16640,7 +16637,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36353,
     "catalogPrice": 36353,
     "spec": "Mã S18A18 - Chính hãng Sino",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt tivi S19+18A (A96TV) (Mã S18A18) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16658,7 +16655,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 53460,
     "catalogPrice": 53460,
     "spec": "Mã S18A19 - Chính hãng Sino",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt ĐT S19+S18A (S19RJ) (Mã S18A19) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16676,7 +16673,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42768,
     "catalogPrice": 42768,
     "spec": "Mã S18A19D - Chính hãng Sino",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt ĐTcó dây S19+S18A (A96RJ40/W) (Mã S18A19D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16694,7 +16691,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103801,
     "catalogPrice": 103801,
     "spec": "Mã S18A20 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "H CAQ S19+18A (A96/400V.X) (Mã S18A20) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16712,7 +16709,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103801,
     "catalogPrice": 103801,
     "spec": "Mã S18A21 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "H CAĐ 500W S19+18A (A96/500V.X) (Mã S18A21) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16730,7 +16727,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124740,
     "catalogPrice": 124740,
     "spec": "Mã S18A22 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "H CAĐ 1000W S19+18A (A96/1000V.X) (Mã S18A22) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16748,7 +16745,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 61657,
     "catalogPrice": 61657,
     "spec": "Mã S18A23 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt CT 20A S19+18A (A96MD20) (Mã S18A23) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16766,7 +16763,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 17107,
     "catalogPrice": 17107,
     "spec": "Mã S18A24 - Chính hãng Sino",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "H đèn có dây S19+18A (A96NRD/W) (Mã S18A24) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16784,7 +16781,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 109237,
     "catalogPrice": 109237,
     "spec": "Mã S18A25 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Hạt CT 3chiều S18A (A96MI) (Mã S18A25) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16802,7 +16799,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 64865,
     "catalogPrice": 64865,
     "spec": "Mã S18A28 - Chính hãng Sino",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ cắm máy tính 8 dây S18A+S19 (A96RJ88) (Mã S18A28) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16964,7 +16961,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 463,
     "catalogPrice": 463,
     "spec": "Mã S1927 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Nút đậy lỗ vít (S19CAP) (Mã S1927) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -16982,7 +16979,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1901 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 1 lỗ S19 (S191) (Mã S1901) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17000,7 +16997,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1902 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 2 lỗ S19 (S192) (Mã S1902) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17018,7 +17015,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9580,
     "catalogPrice": 9580,
     "spec": "Mã S1903 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 3 lỗ S19 (S193) (Mã S1903) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17036,7 +17033,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12125,
     "catalogPrice": 12125,
     "spec": "Mã S1904 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 4 lỗ S19 (S194) (Mã S1904) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17054,7 +17051,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12574,
     "catalogPrice": 12574,
     "spec": "Mã S1905 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 5 lỗ S19 (S195) (Mã S1905) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17072,7 +17069,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12574,
     "catalogPrice": 12574,
     "spec": "Mã S1906 - Chính hãng Sino",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Mặt 6 lỗ S19 (S196) (Mã S1906) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17090,7 +17087,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 22079,
     "catalogPrice": 22079,
     "spec": "Mã S1907 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ cắm đơn S19 (S1981) (Mã S1907) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17108,7 +17105,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37048,
     "catalogPrice": 37048,
     "spec": "Mã S1908 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ cắm đôi S19 (S1982) (Mã S1908) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17126,7 +17123,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28890,
     "catalogPrice": 28890,
     "spec": "Mã S1909 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ và 1 lỗ S19 (S198X) (Mã S1909) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17144,7 +17141,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28890,
     "catalogPrice": 28890,
     "spec": "Mã S1910 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ và 2 lỗ S19 (S198XX) (Mã S1910) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17162,7 +17159,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36673,
     "catalogPrice": 36673,
     "spec": "Mã S1911 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "2 ổ và 2 lỗ S19 (S1982XX) (Mã S1911) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17180,7 +17177,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 36673,
     "catalogPrice": 36673,
     "spec": "Mã S1911D - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "2 ổ và 1 lỗ S19 (S1982X) (Mã S1911D) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17198,7 +17195,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 45505,
     "catalogPrice": 45505,
     "spec": "Mã S1912 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ cắm ba S19 (S1983) (Mã S1912) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17216,7 +17213,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34877,
     "catalogPrice": 34877,
     "spec": "Mã S1913 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đơn 3 chấu S19 (S1981E) (Mã S1913) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17234,7 +17231,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 47750,
     "catalogPrice": 47750,
     "spec": "Mã S1914 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ đôi 3 chấu S19 (S1982E) (Mã S1914) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17252,7 +17249,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37272,
     "catalogPrice": 37272,
     "spec": "Mã S1925 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu và 1 lỗ S19 (S198EX) (Mã S1925) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17270,7 +17267,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37272,
     "catalogPrice": 37272,
     "spec": "Mã S1926 - Chính hãng Sino",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/sino-o-cam-cong-tac-s18a.jpg",
     "desc": "Ổ 3 chấu và 2 lỗ S19 (S198EXX) (Mã S1926) chính hãng Sino, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17864,7 +17861,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11245,
     "catalogPrice": 11245,
     "spec": "Mã PF01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 TB Full (WZV7841W) (Mã PF01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17882,7 +17879,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11245,
     "catalogPrice": 11245,
     "spec": "Mã PF02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 TB Full (WZV7842W) (Mã PF02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17900,7 +17897,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11245,
     "catalogPrice": 11245,
     "spec": "Mã PF02D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 TB Full (WZV6842W) (Mã PF02D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17918,7 +17915,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11245,
     "catalogPrice": 11245,
     "spec": "Mã PF03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3 TB Full (WZV7843W) (Mã PF03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17936,7 +17933,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 27806,
     "catalogPrice": 27806,
     "spec": "Mã PF04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 4 TB Full (WZV6844W) (Mã PF04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17954,7 +17951,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 27806,
     "catalogPrice": 27806,
     "spec": "Mã PF05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 5 TB Full (WZV6845W) (Mã PF05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17972,7 +17969,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 27806,
     "catalogPrice": 27806,
     "spec": "Mã PF06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 6 TB Full (WZV6846W) (Mã PF06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -17990,7 +17987,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11354,
     "catalogPrice": 11354,
     "spec": "Mã PF07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn Full (WNV5001-7W) (Mã PF07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18008,7 +18005,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115475,
     "catalogPrice": 115475,
     "spec": "Mã PF08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Công tắc đôi Full (WNG5021W-7) (Mã PF08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18026,7 +18023,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 30510,
     "catalogPrice": 30510,
     "spec": "Mã PF09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang Full (WNV5002-7W) (Mã PF09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18044,7 +18041,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 20552,
     "catalogPrice": 20552,
     "spec": "Mã PF10 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn Full (WNV1081-7W) (Mã PF10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18062,7 +18059,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 69131,
     "catalogPrice": 69131,
     "spec": "Mã PF11 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đôi 3 chấu Full (WNG159237W) (Mã PF11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18080,7 +18077,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 55228,
     "catalogPrice": 55228,
     "spec": "Mã PF13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ tivi Full (WZ1201W) (Mã PF13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18098,7 +18095,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78013,
     "catalogPrice": 78013,
     "spec": "Mã PF14 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ ĐT 4 dây Full (WNTG15649W) (Mã PF14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18116,7 +18113,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 148302,
     "catalogPrice": 148302,
     "spec": "Mã PF15 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ mạng Full (NRV3160W) (Mã PF15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18134,7 +18131,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87282,
     "catalogPrice": 87282,
     "spec": "Mã PF17 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Hạt CT 10A (2 tiếp điểm) (WNG5003WW-7) (Mã PF17) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18152,7 +18149,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 159888,
     "catalogPrice": 159888,
     "spec": "Mã PF18 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Hạt 20A Full (WNG5343W-761) (Mã PF18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18170,7 +18167,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 170702,
     "catalogPrice": 170702,
     "spec": "Mã PF19 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Hạt 3chiều Full (WNG5004W-7) (Mã PF19) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18188,7 +18185,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13903,
     "catalogPrice": 13903,
     "spec": "Mã PF12 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Đèn báo nano Full (N302RF) (Mã PF12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18206,7 +18203,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 49048,
     "catalogPrice": 49048,
     "spec": "Mã PF16 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Chiết áp quạt nano Full (FDF603FW) (Mã PF16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18224,7 +18221,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 16057,
     "catalogPrice": 16057,
     "spec": "Mã PH00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 TB Halumie (WEVH68010) (Mã PH00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18242,7 +18239,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 16057,
     "catalogPrice": 16057,
     "spec": "Mã PH01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 TB Halumie (WEVH68020) (Mã PH01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18260,7 +18257,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 16057,
     "catalogPrice": 16057,
     "spec": "Mã PH02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3 TB Halumie (WEVH68030) (Mã PH02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18278,7 +18275,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 19126,
     "catalogPrice": 19126,
     "spec": "Mã PH03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn Halumie (WEVH5531-7) (Mã PH03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18296,7 +18293,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38964,
     "catalogPrice": 38964,
     "spec": "Mã PH04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang Halumie (WEVH5532-7) (Mã PH04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18314,7 +18311,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 126313,
     "catalogPrice": 126313,
     "spec": "Mã PH05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đôi 2 chiều Halumie (WEVH 5542-7) (Mã PH05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18332,7 +18329,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 TB vàng ánh kim Halumie (WEVH68010MYZ) (Mã PHV00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18350,7 +18347,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 TB vàng ánh kim Halumie (WEVH68020MYZ) (Mã PHV01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18368,7 +18365,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3 TB vàng ánh kim Halumie (WEVH68030MYZ) (Mã PHV02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18386,7 +18383,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn vàng ánh kim Halumie (WEVH5531-7MYZ)Chiếc (Mã PHV03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18404,7 +18401,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 56021,
     "catalogPrice": 56021,
     "spec": "Mã PHV04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang vàng ánh kim Halumie (WEVH5532-7MYZ)Chiếc (Mã PHV04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18422,7 +18419,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 57448,
     "catalogPrice": 57448,
     "spec": "Mã PHV05 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn vàng ánh kim Halumie (WEV1081-7MYZ) (Mã PHV05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18440,7 +18437,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 99552,
     "catalogPrice": 99552,
     "spec": "Mã PHV06 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu vàng ánh kim Halumie (WEV1181-7MYZ) (Mã PHV06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18458,7 +18455,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 139159,
     "catalogPrice": 139159,
     "spec": "Mã PHV07 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đôi 3 chấu vàng ánh kim Halumie (WEV1582-7MYZ) (Mã PHV07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18476,7 +18473,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222298,
     "catalogPrice": 222298,
     "spec": "Mã PHV08 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ cắm mạng Cat5 vàng ánh kim Halumie (WEV2488MYZ)Chiếc (Mã PHV08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18494,7 +18491,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 199818,
     "catalogPrice": 199818,
     "spec": "Mã PHV09 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu ĐN vàng ánh kim Halumie (WEV1171MYZ)Chiếc (Mã PHV09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18512,7 +18509,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV10 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt kín đơn vàng ánh kim Halumie (WEVH68910MYZ) (Mã PHV10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18530,7 +18527,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 294018,
     "catalogPrice": 294018,
     "spec": "Mã PHV11 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt 20Avàng ánh kim Halumie (WEVH5033-7MYZ) (Mã PHV11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18548,7 +18545,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHV12 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt HB vàng ánh kim Halumie (WEVH8061MYZ) (Mã PHV12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18566,7 +18563,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHX01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 TB xám ánh kim Halumie (WEVH68010MYH) (Mã PHX01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18584,7 +18581,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHX02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 TB xám ánh kim Halumie (WEVH68020MYH) (Mã PHX02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18602,7 +18599,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHX03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3 TB xám ánh kim Halumie (WEVH68030MYH) (Mã PHX03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18620,7 +18617,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31115,
     "catalogPrice": 31115,
     "spec": "Mã PHX04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn xám ánh kim Halumie (WEVH5531-7MYHK)Chiếc (Mã PHX04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18638,7 +18635,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 56021,
     "catalogPrice": 56021,
     "spec": "Mã PHX05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang xám ánh kim Halumie (WEVH5532-7MYH)Chiếc (Mã PHX05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18656,7 +18653,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 57448,
     "catalogPrice": 57448,
     "spec": "Mã PHX06 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn xám ánh kim Halumie (WEV1081-7MYH) (Mã PHX06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18674,7 +18671,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 99552,
     "catalogPrice": 99552,
     "spec": "Mã PHX08 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu xám ánh kim Halumie (WEV1181-7MYH) (Mã PHX08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18692,7 +18689,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 191255,
     "catalogPrice": 191255,
     "spec": "Mã PHX13 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đôi 2 chiều xám ánh kim Halumie (WEVH5542-7MYH)Chiếc (Mã PHX13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18710,7 +18707,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 114895,
     "catalogPrice": 114895,
     "spec": "Mã PHX14 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đôi 1 chiều xám ánh kim Halumie (WEVH554127MYH)Chiếc (Mã PHX14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18728,7 +18725,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 44800,
     "catalogPrice": 44800,
     "spec": "Mã PN00 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ cắm đôi nổi Pana (Mã PN00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18746,7 +18743,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM22 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB Xám ánh kim (WEV68010MH) (Mã PM22) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18764,7 +18761,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM23 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB Xám ánh kim (WEV68020MH) (Mã PM23) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18782,7 +18779,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM24 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB Xám ánh kim (WEV68030MH) (Mã PM24) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18800,7 +18797,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB Trắng ánh kim (WEV68010MW) (Mã PM01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18818,7 +18815,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB Trắng ánh kim (WEV68020MW) (Mã PM02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18836,7 +18833,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM021 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 át Trắng ánh kim (WEV680290MW) (Mã PM021) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18854,7 +18851,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB Trắng ánh kim (WEV68030MW) (Mã PM03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18872,7 +18869,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41947,
     "catalogPrice": 41947,
     "spec": "Mã PM04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 4TB Trắng ánh kim (WEV68040MW) (Mã PM04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18890,7 +18887,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41947,
     "catalogPrice": 41947,
     "spec": "Mã PM05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 6TB Trắng ánh kim (WEV68060MW) (Mã PM05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18908,7 +18905,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 30500,
     "catalogPrice": 30500,
     "spec": "Mã PM07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn xám (WEV5001-7H) (Mã PM07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18926,7 +18923,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42173,
     "catalogPrice": 42173,
     "spec": "Mã PM10 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn xám (WEV1081-7H) (Mã PM10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18944,7 +18941,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 53168,
     "catalogPrice": 53168,
     "spec": "Mã PM11 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang Wide xám (WEV5002-7H) (Mã PM11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18962,7 +18959,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 77569,
     "catalogPrice": 77569,
     "spec": "Mã PM110 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu xám Wide (WEV1181-7H) (Mã PM110) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18980,7 +18977,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 112964,
     "catalogPrice": 112964,
     "spec": "Mã PM111 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đôi 3 chấu xám Wide (WEV1582-7H) (Mã PM111) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -18998,7 +18995,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 251534,
     "catalogPrice": 251534,
     "spec": "Mã PM12 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt 20A Wide xám(WEV5033-7H) (Mã PM12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19016,7 +19013,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 120496,
     "catalogPrice": 120496,
     "spec": "Mã PM120 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt đèn Wide xám(WEG3032RH) (Mã PM120) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19034,7 +19031,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 108070,
     "catalogPrice": 108070,
     "spec": "Mã PM13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ tivi Wide xám (WEV2501H) (Mã PM13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19052,7 +19049,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 108070,
     "catalogPrice": 108070,
     "spec": "Mã PM14 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ ĐT Wide xám (WEV2364H) (Mã PM14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19070,7 +19067,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 263584,
     "catalogPrice": 263584,
     "spec": "Mã PM16 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT 3 chiều Wide xám (WEG5004KH (Mã PM16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19088,7 +19085,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187145,
     "catalogPrice": 187145,
     "spec": "Mã PM15 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ mạng Wide xám (WEV2488H) -CAT5 Pana (Mã PM15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19106,7 +19103,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 225929,
     "catalogPrice": 225929,
     "spec": "Mã PM151 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ mạng Wide xám (WEV24886H) -CAT6 Pana (Mã PM151) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19124,7 +19121,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM17 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt che trơn trắng ánh kim (WEV68910MW) (Mã PM17) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19142,7 +19139,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM171 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt che trơn xám ánh kim (WEV68910MH) (Mã PM171) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19160,7 +19157,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM18 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 át xám (WEV7001MW) (Mã PM18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19178,7 +19175,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM19 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt át HB xám (WEV7061MH) (Mã PM19) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19214,7 +19211,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM21 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2 át xám ánh kim (WEV680290MH) Pana (Mã PM21) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19232,7 +19229,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM21A - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1 át xám ánh kim (WEV7001MH) Pana (Mã PM21A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19250,7 +19247,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41947,
     "catalogPrice": 41947,
     "spec": "Mã PM241 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 4TB Xám ánh kim (WEV68040MH) Pana (Mã PM241) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19268,7 +19265,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM25 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt át HB trắng ánh kim (WEV7061MW) (Mã PM25) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19286,7 +19283,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM26 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB đen ánh kim (WEV68010MB) Pana (Mã PM26) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19304,7 +19301,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM27 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB đen ánh kim (WEV68020MB) Pana (Mã PM27) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19322,7 +19319,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM28 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB đen ánh kim (WEV68030MB) Pana (Mã PM28) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19340,7 +19337,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 41947,
     "catalogPrice": 41947,
     "spec": "Mã PM28A - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 4TB đen ánh kim (WEV68040MB) Pana (Mã PM28A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19358,7 +19355,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 25078,
     "catalogPrice": 25078,
     "spec": "Mã PM29 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt HB đen ánh kim (WEV7061MB) Pana (Mã PM29) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19376,7 +19373,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM32 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB vuông xám ánh kim (WEB7811MH) Pana (Mã PM32) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19394,7 +19391,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM33 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB vuông xám ánh kim (WEB7812MH) Pana (Mã PM33) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19412,7 +19409,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM34 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB vuông xám ánh kim (WEB7813MH) Pana (Mã PM34) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19430,7 +19427,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM35 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB vuông đen ánh kim (WEB7811MB) Pana (Mã PM35) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19448,7 +19445,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM36 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB vuông đen ánh kim (WEB7812MB) Pana (Mã PM36) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19466,7 +19463,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 34643,
     "catalogPrice": 34643,
     "spec": "Mã PM37 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB vuông đen ánh kim (WEB7813MB) Pana (Mã PM37) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19736,7 +19733,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1902000,
     "catalogPrice": 1902000,
     "spec": "Mã PQT00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh (F-56NCL) Pana (Mã PQT00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19754,7 +19751,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3cánh ngắn (F-60MZ2-S) Pana (Mã PQT01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19772,7 +19769,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01C - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3cánh ngắn 9inch (F-60MZ2-MS) Pana (Mã PQT01C) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19790,7 +19787,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh (F-60MZ2) Pana (Mã PQT01D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19808,7 +19805,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3582000,
     "catalogPrice": 3582000,
     "spec": "Mã PQT01E - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh (F-48CZL) Pana (Mã PQT01E) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19826,7 +19823,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01F - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh đen 18inch (F-60MZ2-K) Pana (Mã PQT01F) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19844,7 +19841,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01G - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh dài đen 22inch (F-60MZ2-KL) Pana (Mã PQT01G) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19862,7 +19859,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01H - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh ngắn đen 9inch (F-60MZ2-KMS) Pana (Mã PQT01H) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19880,7 +19877,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1206000,
     "catalogPrice": 1206000,
     "spec": "Mã PQT01I - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh ngắn đen 12inch (F-60MZ2-KS) Pana (Mã PQT01I) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19898,7 +19895,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8250000,
     "catalogPrice": 8250000,
     "spec": "Mã PQT01K - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 3 cánh đèn led (F-48DGL) Pana (Mã PQT01K) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19916,7 +19913,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2592000,
     "catalogPrice": 2592000,
     "spec": "Mã PQT02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 4cánh vàng ngắn (F-56MPG-GO) (Mã PQT02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19934,7 +19931,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2592000,
     "catalogPrice": 2592000,
     "spec": "Mã PQT02D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 4cánh vàng (F-56MZG-GO) (Mã PQT02D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19952,7 +19949,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2592000,
     "catalogPrice": 2592000,
     "spec": "Mã PQT03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 4cánh bạc ngắn (F-56MPG-S) (Mã PQT03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19970,7 +19967,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2592000,
     "catalogPrice": 2592000,
     "spec": "Mã PQT03D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 4cánh bạc (F-56MZG-S) (Mã PQT03D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -19988,7 +19985,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2868000,
     "catalogPrice": 2868000,
     "spec": "Mã PQT03E - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 4 cánh (F-56XPG) (Mã PQT03E) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20006,7 +20003,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5106000,
     "catalogPrice": 5106000,
     "spec": "Mã PQT091 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 5 cánh trắng F-60GDN pana (Mã PQT091) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20024,7 +20021,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5106000,
     "catalogPrice": 5106000,
     "spec": "Mã PQT092 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 5 cánh nâu F-60GDS-B pana (Mã PQT092) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20042,7 +20039,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5106000,
     "catalogPrice": 5106000,
     "spec": "Mã PQT093 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 5 cánh trắng F-60GDS-W pana (Mã PQT093) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20060,7 +20057,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7104000,
     "catalogPrice": 7104000,
     "spec": "Mã PQT07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 5 cánh (F-60TAN) Pana (Mã PQT07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20078,7 +20075,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6036000,
     "catalogPrice": 6036000,
     "spec": "Mã PQT08D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 5 cánh (F-60XDN) Pana (Mã PQT08D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20096,7 +20093,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9840000,
     "catalogPrice": 9840000,
     "spec": "Mã PQT08C - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 5 cánh (F-60DGN) Pana (Mã PQT08C) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20114,7 +20111,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7620000,
     "catalogPrice": 7620000,
     "spec": "Mã PQT08E - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 5 cánh (F-60DHN) Pana (Mã PQT08E) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20132,7 +20129,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 8448000,
     "catalogPrice": 8448000,
     "spec": "Mã PQT08F - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Q.trần 5 cánh (F-60FEN) Pana (Mã PQT08F) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20150,7 +20147,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14640000,
     "catalogPrice": 14640000,
     "spec": "Mã PQT09A - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 6 cánh đen (F-70ZBP) Pana (Mã PQT09A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20168,7 +20165,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15750000,
     "catalogPrice": 15750000,
     "spec": "Mã PQT09D - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 8 cánh (F-80ZBR) Pana (Mã PQT09D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20186,7 +20183,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1146000,
     "catalogPrice": 1146000,
     "spec": "Mã PQT09I - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 3 cánh nhôm trắng (NCF5631-WS) Nanoco (Mã PQT09I) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20204,7 +20201,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4140000,
     "catalogPrice": 4140000,
     "spec": "Mã PQT09R - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 8 cánh (NCFD6089L) Nanoco (Mã PQT09R) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20222,7 +20219,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2268000,
     "catalogPrice": 2268000,
     "spec": "Mã PQT09W - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 6 cánh vân gỗ (NCF5462-PL) Nanoco (Mã PQT09W) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20240,7 +20237,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2268000,
     "catalogPrice": 2268000,
     "spec": "Mã NCF5462-GL - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "PQT09W1Quạt trần 6 cánh vàng (NCF5462-GL) Nanoco (Mã NCF5462-GL) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20258,7 +20255,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2268000,
     "catalogPrice": 2268000,
     "spec": "Mã NCF5462-SL - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "PQT09W2Quạt trần 6 cánh bạc (NCF5462-SL) Nanoco (Mã NCF5462-SL) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20276,7 +20273,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2790000,
     "catalogPrice": 2790000,
     "spec": "Mã PQT09Y - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-tran-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-tran-5-canh.jpg",
     "desc": "Quạt trần 5 cánh (NCF5653-WL) Nanoco (Mã PQT09Y) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20348,7 +20345,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2322000,
     "catalogPrice": 2322000,
     "spec": "Mã PQT13 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-24CH7 Pana (Mã PQT13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20366,7 +20363,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1842000,
     "catalogPrice": 1842000,
     "spec": "Mã PQT14 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-17CU8/CU9 Pana (Mã PQT14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20384,7 +20381,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2148000,
     "catalogPrice": 2148000,
     "spec": "Mã PQT15 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-24CU7 Pana (Mã PQT15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20402,7 +20399,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2262000,
     "catalogPrice": 2262000,
     "spec": "Mã PQT151 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-24CU8 Pana (Mã PQT151) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20420,7 +20417,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2262000,
     "catalogPrice": 2262000,
     "spec": "Mã PQT153 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-24CU9 Pana (Mã PQT153) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20438,7 +20435,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 756000,
     "catalogPrice": 756000,
     "spec": "Mã PQT16 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-15EGS1 Pana (Mã PQT16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20456,7 +20453,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 786000,
     "catalogPrice": 786000,
     "spec": "Mã PQT16A - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-15EGS2 Pana (Mã PQT16A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20474,7 +20471,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4992000,
     "catalogPrice": 4992000,
     "spec": "Mã PQT17 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút âm trần FV-32CD9 Pana (Mã PQT17) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20492,7 +20489,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1758000,
     "catalogPrice": 1758000,
     "spec": "Mã PQT18 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút âm trần FV-30AL7 Pana (Mã PQT18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20510,7 +20507,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4494000,
     "catalogPrice": 4494000,
     "spec": "Mã PQT19 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút có sưởi ấm FV-27BV1 Pana (Mã PQT19) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20528,7 +20525,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 816000,
     "catalogPrice": 816000,
     "spec": "Mã PQT20 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-20AL9 Pana (Mã PQT20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20546,7 +20543,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 846000,
     "catalogPrice": 846000,
     "spec": "Mã PQT201 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-20AL1 Pana (Mã PQT201) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20564,7 +20561,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 732000,
     "catalogPrice": 732000,
     "spec": "Mã PQT21 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút âm trần FV-20CUT1 Pana (Mã PQT21) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20582,7 +20579,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 756000,
     "catalogPrice": 756000,
     "spec": "Mã PQT211 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút âm trần FV-20TGU6 Pana (Mã PQT211) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20600,7 +20597,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 900000,
     "catalogPrice": 900000,
     "spec": "Mã PQT22 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-25AL9 Pana (Mã PQT22) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20618,7 +20615,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 768000,
     "catalogPrice": 768000,
     "spec": "Mã PQT23 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-25AU9/25AU1 Pana (Mã PQT23) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20636,7 +20633,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 648000,
     "catalogPrice": 648000,
     "spec": "Mã PQT24 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-10EGK Pana (Mã PQT24) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20654,7 +20651,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 654000,
     "catalogPrice": 654000,
     "spec": "Mã PQT25 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-10EGS2 Pana (Mã PQT25) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20672,7 +20669,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 546000,
     "catalogPrice": 546000,
     "spec": "Mã PQT25A - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-10EGD2 Pana (Mã PQT25A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20690,7 +20687,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1512000,
     "catalogPrice": 1512000,
     "spec": "Mã PQT26 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q.hút âm trần FV-10BAT1 Pana (Mã PQT26) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20708,7 +20705,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 816000,
     "catalogPrice": 816000,
     "spec": "Mã PQT27 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-15EGK Pana (Mã PQT27) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20726,7 +20723,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 828000,
     "catalogPrice": 828000,
     "spec": "Mã PQT28 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-15AUL Pana (Mã PQT28) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20744,7 +20741,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1812000,
     "catalogPrice": 1812000,
     "spec": "Mã PQT28A - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-30AL1 Pana (Mã PQT28A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20762,7 +20759,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 564000,
     "catalogPrice": 564000,
     "spec": "Mã PQT292 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-32CH9 Pana (Mã PQT292) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20780,7 +20777,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 670800,
     "catalogPrice": 670800,
     "spec": "Mã PQT31 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-15TGU1/15TGU6 Pana (Mã PQT31) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20798,7 +20795,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 832800,
     "catalogPrice": 832800,
     "spec": "Mã PQT31A - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-25TGU5 Pana (Mã PQT31A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20816,7 +20813,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3744000,
     "catalogPrice": 3744000,
     "spec": "Mã PQT33 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-27CH9 Pana (Mã PQT33) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20834,7 +20831,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1608000,
     "catalogPrice": 1608000,
     "spec": "Mã PQT361 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-25RL1 Pana (Mã PQT361) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20852,7 +20849,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 924000,
     "catalogPrice": 924000,
     "spec": "Mã PQT362 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường FV-25AL1 Pana (Mã PQT362) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20870,7 +20867,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2520000,
     "catalogPrice": 2520000,
     "spec": "Mã PQT37 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn FV-12NS3 Cabinet Pana (Mã PQT37) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20888,7 +20885,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 678000,
     "catalogPrice": 678000,
     "spec": "Mã PQT39 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt thông gió FV-20AU1 Pana (Mã PQT39) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20924,7 +20921,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7356000,
     "catalogPrice": 7356000,
     "spec": "Mã PQH00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-38CH8Pana (Mã PQH00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20942,7 +20939,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 6744000,
     "catalogPrice": 6744000,
     "spec": "Mã PQH01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần FV-38CD8 Pana (Mã PQH01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20960,7 +20957,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 414000,
     "catalogPrice": 414000,
     "spec": "Mã PQT40 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường NWV1520 Nanoco (Mã PQT40) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20978,7 +20975,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 465600,
     "catalogPrice": 465600,
     "spec": "Mã PQT401 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường NWV2020 Nanoco (Mã PQT401) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -20996,7 +20993,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 524400,
     "catalogPrice": 524400,
     "spec": "Mã PQT402 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Q. hút gắn tường NWV2520 Nanoco (Mã PQT402) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21014,7 +21011,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 362400,
     "catalogPrice": 362400,
     "spec": "Mã PQT41 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần NCV1520 Nanoco (Mã PQT41) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21032,7 +21029,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 400800,
     "catalogPrice": 400800,
     "spec": "Mã PQT411 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần NCV2020 Nanoco (Mã PQT411) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21050,7 +21047,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 382800,
     "catalogPrice": 382800,
     "spec": "Mã PQT412 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần NCV1520-C Nanoco (Mã PQT412) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21068,7 +21065,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 427200,
     "catalogPrice": 427200,
     "spec": "Mã PQT413 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-am-tran.jpg",
     "desc": "Q. hút âm trần NCV2020-C Nanoco (Mã PQT413) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21086,7 +21083,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177600,
     "catalogPrice": 177600,
     "spec": "Mã PQT42 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt hút trần mini 8W NMV1421 Nanoco (Mã PQT42) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21104,7 +21101,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 259200,
     "catalogPrice": 259200,
     "spec": "Mã PQT43 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt hút siêu mỏng NMV1523 Nanoco (Mã PQT43) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21122,7 +21119,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 289200,
     "catalogPrice": 289200,
     "spec": "Mã PQT44 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt hút siêu mỏng NMV2023 Nanoco (Mã PQT44) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21140,7 +21137,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 337200,
     "catalogPrice": 337200,
     "spec": "Mã PQT45 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-quat-hut-gan-tuong.jpg",
     "desc": "Quạt hút siêu mỏng NMV2523 Nanoco (Mã PQT45) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21158,7 +21155,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 27806,
     "catalogPrice": 27806,
     "spec": "Mã PR00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT nhỏ (WEV55317SW) Refila-T (Mã PR00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21176,7 +21173,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31128,
     "catalogPrice": 31128,
     "spec": "Mã PR01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT trung (WEV55217SW) Refila-T (Mã PR01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21194,7 +21191,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 31128,
     "catalogPrice": 31128,
     "spec": "Mã PR02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT lớn (WEV55117) Refila-T (Mã PR02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21212,7 +21209,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 128220,
     "catalogPrice": 128220,
     "spec": "Mã PR04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CTCT đôi (WEC5542-7) Refila-T (Mã PR04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21230,7 +21227,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 50978,
     "catalogPrice": 50978,
     "spec": "Mã PR05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CTCT nhỏ (WEV55327) Refila-T (Mã PR05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21248,7 +21245,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 57158,
     "catalogPrice": 57158,
     "spec": "Mã PR051 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CTCT lớn (WEV55127SW) Refila-T (Mã PR051) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21266,7 +21263,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 57158,
     "catalogPrice": 57158,
     "spec": "Mã PR052 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CTCT trung(WEV55227SW) Refila (Mã PR052) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21284,7 +21281,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 82648,
     "catalogPrice": 82648,
     "spec": "Mã PR06 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT đơn có đèn báo (WEG51517H) (Mã PR06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21302,7 +21299,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 247943,
     "catalogPrice": 247943,
     "spec": "Mã PR20 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT 20A (WEV55337SW) Refila-T (Mã PR20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21320,7 +21317,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 39006,
     "catalogPrice": 39006,
     "spec": "Mã PR40 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT nhỏ Refila màu đen ánh kim (WEG55317MB) (Mã PR40) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21338,7 +21335,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 68744,
     "catalogPrice": 68744,
     "spec": "Mã PR41 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CTCT nhỏ Refina màu đen ánh kim (WEG55327MB) (Mã PR41) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21356,7 +21353,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 39006,
     "catalogPrice": 39006,
     "spec": "Mã PR42 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT nhỏ Refila màu xám ánh kim (WEG55317MH) (Mã PR42) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21374,7 +21371,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 39006,
     "catalogPrice": 39006,
     "spec": "Mã PR43 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "CT nhỏ Refila màu trắng ánh kim (WEG55317MW) (Mã PR43) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21392,7 +21389,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15062,
     "catalogPrice": 15062,
     "spec": "Mã PT12 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt kín đơn(WEV68910W) Pana (Mã PT12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21410,7 +21407,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15062,
     "catalogPrice": 15062,
     "spec": "Mã PT01 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt át đơn Pana WEV7001W) (Mã PT01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21428,7 +21425,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15062,
     "catalogPrice": 15062,
     "spec": "Mã PT02 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt át đôi Pana (WEV680290SW) (Mã PT02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21446,7 +21443,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 15062,
     "catalogPrice": 15062,
     "spec": "Mã PT03 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt át HB Pana (WEV7061SW) (Mã PT03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21500,7 +21497,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 11166,
     "catalogPrice": 11166,
     "spec": "Mã PT05 - Chính hãng Panasonic",
-    "image": "assets/images/products/de-am-tuong-nanoco.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Đế âm mặt 4,5,6 Pana (FPCA102) (Mã PT05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21536,7 +21533,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 189403,
     "catalogPrice": 189403,
     "spec": "Mã PT141 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt che mưa vuông xám Pana (WBG8981-P) (Mã PT141) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21554,7 +21551,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 179990,
     "catalogPrice": 179990,
     "spec": "Mã PT143 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt che mưa vuông trắng Pana (WBC8981SW) (Mã PT143) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21572,7 +21569,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5046,
     "catalogPrice": 5046,
     "spec": "Mã YK08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-bang-keo-cach-dien.jpg",
     "desc": "Băng cách điện Nano 10 FKPC10 (Mã YK08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21590,7 +21587,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 9174,
     "catalogPrice": 9174,
     "spec": "Mã YK09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-bang-keo-cach-dien.jpg",
     "desc": "Băng cách điện Nano 20 FKPC20 (Mã YK09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21608,7 +21605,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 7187,
     "catalogPrice": 7187,
     "spec": "Mã PANA-241 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-bang-keo-cach-dien.jpg",
     "desc": "Băng cách điện Nano 10 FKPT10 (Mã PANA-241) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21626,7 +21623,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 12538,
     "catalogPrice": 12538,
     "spec": "Mã PANA-242 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-bang-keo-cach-dien.jpg",
     "desc": "Băng cách điện Nano 20 FKPT20 (Mã PANA-242) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21680,7 +21677,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 19204,
     "catalogPrice": 19204,
     "spec": "Mã PWB01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB vuông BS-Type (WEB7811SW) Pana (Mã PWB01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21698,7 +21695,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 19204,
     "catalogPrice": 19204,
     "spec": "Mã PWB02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB vuông BS-Type (WEB7812SW)Pana (Mã PWB02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21716,7 +21713,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 19204,
     "catalogPrice": 19204,
     "spec": "Mã PWB03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB vuông BS-Type (WEB7813SW) Pana (Mã PWB03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21734,7 +21731,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14569,
     "catalogPrice": 14569,
     "spec": "Mã PW01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 1TB Wide (WEV68010SW) (Mã PW01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21752,7 +21749,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14569,
     "catalogPrice": 14569,
     "spec": "Mã PW02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 2TB Wide (WEV68020SW) (Mã PW02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21770,7 +21767,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 14569,
     "catalogPrice": 14569,
     "spec": "Mã PW03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 3TB Wide (WEV68030SW) (Mã PW03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21788,7 +21785,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 29352,
     "catalogPrice": 29352,
     "spec": "Mã PW04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 4TB Wide (WEG6804SW) (Mã PW04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21806,7 +21803,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 29352,
     "catalogPrice": 29352,
     "spec": "Mã PW05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 5TB Wide (WEG6806W-SP) (Mã PW05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21824,7 +21821,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 29352,
     "catalogPrice": 29352,
     "spec": "Mã PW06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt 6TB Wide (WEG6806SW) (Mã PW06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21842,7 +21839,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 18247,
     "catalogPrice": 18247,
     "spec": "Mã PW07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc đơn Wide (WEV5001-7SW) (Mã PW07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21860,7 +21857,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 37458,
     "catalogPrice": 37458,
     "spec": "Mã PW08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc cầu thang Wide (WEV5002-7SW) (Mã PW08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21878,7 +21875,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 32160,
     "catalogPrice": 32160,
     "spec": "Mã PW09 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn Wide (WEV1081-7SW) (Mã PW09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21896,7 +21893,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 56372,
     "catalogPrice": 56372,
     "spec": "Mã PW10 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu Wide (WEV1181-7SW) (Mã PW10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21914,7 +21911,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 80959,
     "catalogPrice": 80959,
     "spec": "Mã PW11 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đôi 3 chấu Wide (WEG1582-7SW) (Mã PW11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21932,7 +21929,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 92630,
     "catalogPrice": 92630,
     "spec": "Mã PW111 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đơn 3 chấu ĐN Wide (WEV117107SW) (Mã PW111) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21950,7 +21947,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 72298,
     "catalogPrice": 72298,
     "spec": "Mã PW13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ tivi Wide (WEG2501SW) (Mã PW13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21968,7 +21965,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 72298,
     "catalogPrice": 72298,
     "spec": "Mã PW14 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ ĐT 4 dây Wide (WEG2364SW) (Mã PW14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -21986,7 +21983,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 156644,
     "catalogPrice": 156644,
     "spec": "Mã PW15 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ mạng Wide (WEV2488SW) -CAT5 (Mã PW15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22004,7 +22001,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187522,
     "catalogPrice": 187522,
     "spec": "Mã PW151 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Ổ mạng Wide (WEV24886SW) -CAT6 (Mã PW151) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22022,7 +22019,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 109952,
     "catalogPrice": 109952,
     "spec": "Mã PW17 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt CT 16A (2 tiếp điểm) (WEG5003K) (Mã PW17) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22040,7 +22037,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 202583,
     "catalogPrice": 202583,
     "spec": "Mã PW18 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt 20A Wide (WEG55337) (Mã PW18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22058,7 +22055,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 189028,
     "catalogPrice": 189028,
     "spec": "Mã PW18D - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt 20A Wide (WEV5033-7SW) (Mã PW18D) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22076,7 +22073,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 205595,
     "catalogPrice": 205595,
     "spec": "Mã PW19 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Hạt 3chiều Wide (WEG5004KSW) (Mã PW19) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22094,7 +22091,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54068,
     "catalogPrice": 54068,
     "spec": "Mã PW28 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Chiết áp đèn 700W nano Wide (FDF603W) (Mã PW28) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22130,7 +22127,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 13903,
     "catalogPrice": 13903,
     "spec": "Mã PW12 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Đèn báo nano Wide (N302RW) (Mã PW12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22148,7 +22145,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 49048,
     "catalogPrice": 49048,
     "spec": "Mã PW16 - Chính hãng Panasonic",
-    "image": "assets/images/products/quat-hut-panasonic.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Chiết áp quạt nano Wide (NDF603W) (Mã PW16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22166,7 +22163,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 980184,
     "catalogPrice": 980184,
     "spec": "Mã PS01 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-am-san.jpg",
     "desc": "Ổ cắm âm sàn Pana- DUF1200LTK-1 (Mã PS01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22184,7 +22181,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1615874,
     "catalogPrice": 1615874,
     "spec": "Mã PS02 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-am-san.jpg",
     "desc": "Ổ cắm âm sàn Pana- DUFM3200LT-1 (Mã PS02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22202,7 +22199,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1011853,
     "catalogPrice": 1011853,
     "spec": "Mã PS03 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-am-san.jpg",
     "desc": "Ổ cắm âm sàn Pana- DU5900VT (Mã PS03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22220,7 +22217,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1194913,
     "catalogPrice": 1194913,
     "spec": "Mã PS04 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-am-san.jpg",
     "desc": "Ổ cắm âm sàn Pana- DUFS1200LTH-1 (Mã PS04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22238,7 +22235,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54236,
     "catalogPrice": 54236,
     "spec": "Mã PWB20 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 1TB (WMT7811-VN) trắng Minerva (Mã PWB20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22256,7 +22253,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54236,
     "catalogPrice": 54236,
     "spec": "Mã PWB21 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 2TB (WMT7812-VN) trắng Minerva (Mã PWB21) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22274,7 +22271,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54236,
     "catalogPrice": 54236,
     "spec": "Mã PWB22 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 3TB (WMT7813-VN) trắng Minerva (Mã PWB22) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22292,7 +22289,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87064,
     "catalogPrice": 87064,
     "spec": "Mã PWB23 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMT501-VN) trắng Minerva (Mã PWB23) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22310,7 +22307,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 107046,
     "catalogPrice": 107046,
     "spec": "Mã PWB24 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMT502-VN) trắng Minerva (Mã PWB24) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22328,7 +22325,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 139159,
     "catalogPrice": 139159,
     "spec": "Mã PWB25 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMT503-VN) trắng Minerva (Mã PWB25) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22346,7 +22343,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 166277,
     "catalogPrice": 166277,
     "spec": "Mã PWB26 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMT504-VN) trắng Minerva (Mã PWB26) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22364,7 +22361,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 186259,
     "catalogPrice": 186259,
     "spec": "Mã PWB27 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMT505-VN) trắng Minerva (Mã PWB27) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22382,7 +22379,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 199104,
     "catalogPrice": 199104,
     "spec": "Mã PWB28 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMT506-VN) trắng Minerva (Mã PWB28) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22400,7 +22397,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 305436,
     "catalogPrice": 305436,
     "spec": "Mã PWB29 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMT507-VN) trắng Minerva (Mã PWB29) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22418,7 +22415,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 365382,
     "catalogPrice": 365382,
     "spec": "Mã PWB30 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 4 CT 2 chiều (WMT508-VN) trắng Minerva (Mã PWB30) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22436,7 +22433,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1445827,
     "catalogPrice": 1445827,
     "spec": "Mã PWB31 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Công tắc thẻ (WEC5781W-VN) trắngMinerva (Mã PWB31) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22454,7 +22451,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 349682,
     "catalogPrice": 349682,
     "spec": "Mã PWB32 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ1 CT 20A có đèn báo (WMTV503307) trắng Minerva (Mã PWB32) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22472,7 +22469,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWX01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 1TB (WMT7811MYH-VN) xám Minerva (Mã PWX01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22490,7 +22487,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWX02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 2TB (WMT7812MYH-VN) xám Minerva (Mã PWX02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22508,7 +22505,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWX03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 3TB (WMT7813MYH-VN) xám Minerva (Mã PWX03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22526,7 +22523,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96341,
     "catalogPrice": 96341,
     "spec": "Mã PWX04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMT501MYH-VN) xám Minerva (Mã PWX04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22544,7 +22541,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 116323,
     "catalogPrice": 116323,
     "spec": "Mã PWX05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMT502MYH-VN) xám Minerva (Mã PWX05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22562,7 +22559,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 146296,
     "catalogPrice": 146296,
     "spec": "Mã PWX06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMT503MYH-VN) xám Minerva (Mã PWX06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22580,7 +22577,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174127,
     "catalogPrice": 174127,
     "spec": "Mã PWX07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMT504MYH-VN) xám Minerva (Mã PWX07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22598,7 +22595,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204100,
     "catalogPrice": 204100,
     "spec": "Mã PWX08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMT505MYH-VN) xám Minerva (Mã PWX08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22616,7 +22613,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 216232,
     "catalogPrice": 216232,
     "spec": "Mã PWX09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMT506MYH-VN) xám Minerva (Mã PWX09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22634,7 +22631,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 389646,
     "catalogPrice": 389646,
     "spec": "Mã PWX11 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT có đèn báo (WMTV503307MYH) xám Minerva (Mã PWX11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22652,7 +22649,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 129882,
     "catalogPrice": 129882,
     "spec": "Mã PWX15 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Ổ đôi 3 chấu (WEV1582-7MYH) xám Minerva (Mã PWX15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22670,7 +22667,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWV01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 1TB (WMT7811MYZ-VN) vàng Minerva (Mã PWV01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22688,7 +22685,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWV02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 2TB (WMT7812MYZ-VN) vàng Minerva (Mã PWV02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22706,7 +22703,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã PWV03 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Mặt vuông 3TB (WMT7813MYZ-VN) vàng Minerva (Mã PWV03) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22724,7 +22721,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96341,
     "catalogPrice": 96341,
     "spec": "Mã PWV04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMT501MYZ-VN) vàng Minerva (Mã PWV04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22742,7 +22739,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 116323,
     "catalogPrice": 116323,
     "spec": "Mã PWV05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMT502MYZ-VN) vàng Minerva (Mã PWV05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22760,7 +22757,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 146296,
     "catalogPrice": 146296,
     "spec": "Mã PWV06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMT503MYZ-VN) vàng Minerva (Mã PWV06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22778,7 +22775,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 174127,
     "catalogPrice": 174127,
     "spec": "Mã PWV07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMT504MYZ-VN) vàng Minerva (Mã PWV07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22796,7 +22793,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204100,
     "catalogPrice": 204100,
     "spec": "Mã PWV08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMT505MYZ-VN) vàng Minerva (Mã PWV08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22814,7 +22811,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 216232,
     "catalogPrice": 216232,
     "spec": "Mã PWV09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMT506MYZ-VN) vàng Minerva (Mã PWV09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22832,7 +22829,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 330414,
     "catalogPrice": 330414,
     "spec": "Mã PWV10 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMT507MYZ-VN) vàng Minerva (Mã PWV10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22850,7 +22847,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 391073,
     "catalogPrice": 391073,
     "spec": "Mã PWV11 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 4CT 2 chiều (WMT508MYZ-VN) vàng Minerva (Mã PWV11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22868,7 +22865,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1525042,
     "catalogPrice": 1525042,
     "spec": "Mã PWV12 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Công tắc thẻ (WEC5781MYZ-VN) vàng Minerva (Mã PWV12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22886,7 +22883,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 328273,
     "catalogPrice": 328273,
     "spec": "Mã PWV13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMT421MYZ-VN) vàng MinervaChiếc (Mã PWV13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22904,7 +22901,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71364,
     "catalogPrice": 71364,
     "spec": "Mã WMT6891MYZ-VN - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-minerva.jpg",
     "desc": "Pwv30 Mặt kín đơn (WMT6891MYZ-VN) vàng Minerva (Mã WMT6891MYZ-VN) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22922,7 +22919,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811MYH) xám Moderva (Mã PWM00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22940,7 +22937,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812MYH) xám Moderva (Mã PWM01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22958,7 +22955,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813MYH) xám Moderva (Mã PWM02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22976,7 +22973,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PWM04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501MYH-VN) xám Moderva (Mã PWM04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -22994,7 +22991,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 112754,
     "catalogPrice": 112754,
     "spec": "Mã PWM05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502MYH-VN) xám Moderva (Mã PWM05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23012,7 +23009,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124886,
     "catalogPrice": 124886,
     "spec": "Mã PWM06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503MYH-VN) xám Moderva (Mã PWM06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23030,7 +23027,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PWM07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504MYH-VN) xám Moderva (Mã PWM07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23048,7 +23045,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 169846,
     "catalogPrice": 169846,
     "spec": "Mã PWM08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505MYH-VN) xám Moderva (Mã PWM08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23066,7 +23063,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PWM09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506MYH-VN) xám Moderva (Mã PWM09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23084,7 +23081,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246918,
     "catalogPrice": 246918,
     "spec": "Mã PWM10 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507MYH-VN) xám Moderva (Mã PWM10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23102,7 +23099,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204814,
     "catalogPrice": 204814,
     "spec": "Mã PWM11 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307MYH) xám ModervaChiếc (Mã PWM11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23120,7 +23117,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 276890,
     "catalogPrice": 276890,
     "spec": "Mã PWM12 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4CT 2 chiều (WMF508MYH-VN) xám Moderva (Mã PWM12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23138,7 +23135,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 305436,
     "catalogPrice": 305436,
     "spec": "Mã PWM13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421MYH-VN0 xám ModervaChiếc (Mã PWM13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23156,7 +23153,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 263332,
     "catalogPrice": 263332,
     "spec": "Mã PWM14 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT đa chiều (WMF594MYH-VN) xám Moderva (Mã PWM14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23174,7 +23171,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PWM20 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt kín đơn xám (WMF6891MYH-VN) Moderva (Mã PWM20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23192,7 +23189,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 139159,
     "catalogPrice": 139159,
     "spec": "Mã PHX07 - Chính hãng Panasonic",
-    "image": "assets/images/products/o-cam-doi-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Ổ đôi 3 chấu xám ánh kim Halumie (WEV1582-7MYH) (Mã PHX07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23210,7 +23207,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811MYZ) vàng Moderva (Mã PMV00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23228,7 +23225,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812MYZ) vàng Moderva (Mã PMV01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23246,7 +23243,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813MYZ) vàng Moderva (Mã PMV02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23264,7 +23261,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PMV04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501MYZ-VN) vàng Moderva (Mã PMV04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23282,7 +23279,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 112754,
     "catalogPrice": 112754,
     "spec": "Mã PMV05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502MYZ-VN) vàng Moderva (Mã PMV05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23300,7 +23297,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 124886,
     "catalogPrice": 124886,
     "spec": "Mã PMV06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503MYZ-VN) vàng Moderva (Mã PMV06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23318,7 +23315,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PMV07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504MYZ-VN) vàngModerva (Mã PMV07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23336,7 +23333,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 169846,
     "catalogPrice": 169846,
     "spec": "Mã PMV08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505MYZ-VN) vàng Moderva (Mã PMV08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23354,7 +23351,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PMV09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506MYZ-VN) vàng Moderva (Mã PMV09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23372,7 +23369,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246918,
     "catalogPrice": 246918,
     "spec": "Mã PMV10 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507MYZ-VN) vàng Moderva (Mã PMV10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23390,7 +23387,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 276890,
     "catalogPrice": 276890,
     "spec": "Mã PMV11 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4 CT 2 chiều (WMF508MYZ-VN) vàng Moderva (Mã PMV11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23408,7 +23405,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 204814,
     "catalogPrice": 204814,
     "spec": "Mã PMV12 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307MYZ) vàng ModervaChiếc (Mã PMV12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23426,7 +23423,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 305436,
     "catalogPrice": 305436,
     "spec": "Mã PMV13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421MYZ-VN) vàng ModervaChiếc (Mã PMV13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23444,7 +23441,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 52810,
     "catalogPrice": 52810,
     "spec": "Mã PMV20 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt kín đơn (WMF6891MYZ-VN) vàng Moderva (Mã PMV20) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23462,7 +23459,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT00 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 1TB (WMFV7811) trắng Moderva (Mã PMT00) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23480,7 +23477,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT01 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 2TB (WMFV7812)trắng Moderva (Mã PMT01) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23498,7 +23495,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT02 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Mặt vuông 3TB (WMFV7813) trắng Moderva (Mã PMT02) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23516,7 +23513,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 60659,
     "catalogPrice": 60659,
     "spec": "Mã PMT04 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 1 chiều (WMF501-VN) trắng Moderva (Mã PMT04) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23534,7 +23531,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 80284,
     "catalogPrice": 80284,
     "spec": "Mã PMT05 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 2 chiều (WMF502-VN) trắngModerva (Mã PMT05) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23552,7 +23549,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88848,
     "catalogPrice": 88848,
     "spec": "Mã PMT06 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 1 chiều (WMF503-VN) trắng Moderva (Mã PMT06) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23570,7 +23567,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105618,
     "catalogPrice": 105618,
     "spec": "Mã PMT07 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 2 chiều (WMF504-VN) trắng Moderva (Mã PMT07) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23588,7 +23585,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 295446,
     "catalogPrice": 295446,
     "spec": "Mã PMT072 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 2 CT 3 chiều (WMF596-VN) trắng Moderva (Mã PMT072) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23606,7 +23603,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 119891,
     "catalogPrice": 119891,
     "spec": "Mã PMT08 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 1 chiều (WMF505-VN) trắng Moderva (Mã PMT08) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23624,7 +23621,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135590,
     "catalogPrice": 135590,
     "spec": "Mã PMT09 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 3 CT 2 chiều (WMF506-VN) trắng Moderva (Mã PMT09) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23642,7 +23639,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177696,
     "catalogPrice": 177696,
     "spec": "Mã PMT10 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4 CT 1 chiều (WMF507-VN) trắng Moderva (Mã PMT10) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23660,7 +23657,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 199104,
     "catalogPrice": 199104,
     "spec": "Mã PMT11 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 4 CT 2 chiều (WMF508-VN) trắng Moderva (Mã PMT11) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23678,7 +23675,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 145582,
     "catalogPrice": 145582,
     "spec": "Mã PMT12 - Chính hãng Panasonic",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 20A có đèn báo (WMFV503307) trắng ModervaChiếc (Mã PMT12) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23696,7 +23693,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 217660,
     "catalogPrice": 217660,
     "spec": "Mã PMT13 - Chính hãng Panasonic",
-    "image": "assets/images/products/hat-mang-brenna.jpg",
+    "image": "assets/images/products-catalog/panasonic-o-cam-doi-3-chau.jpg",
     "desc": "Bộ 1 ổ cắm mạng Cat5E (WMF421-VN) trắng Moderva (Mã PMT13) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23714,7 +23711,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86350,
     "catalogPrice": 86350,
     "spec": "Mã PMT14 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT 2 chiều có chỉ báo dạ quang (WMF512-1VN) trắng ModervaChiếc (Mã PMT14) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23732,7 +23729,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 187686,
     "catalogPrice": 187686,
     "spec": "Mã PMT15 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Bộ 1 CT đa chiều (WMF594- 1VN) trắng Moderva (Mã PMT15) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23750,7 +23747,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 610159,
     "catalogPrice": 610159,
     "spec": "Mã PMT16 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "Công tắc thẻ (WMF535-VN) trắng Moderva (Mã PMT16) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -23768,7 +23765,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 38179,
     "catalogPrice": 38179,
     "spec": "Mã PMT18 - Chính hãng Panasonic",
-    "image": "assets/images/products/cong-tac-panasonic-wide.jpg",
+    "image": "assets/images/products-catalog/panasonic-cong-tac-halumie-wide.jpg",
     "desc": "MẶt kín đơn (WMF6891-VN) trắng Moderva (Mã PMT18) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24020,7 +24017,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4228422,
     "catalogPrice": 4228422,
     "spec": "Mã PT522 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 24 át vàng (BQDX24G11AV) Pana (Mã PT522) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24038,7 +24035,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2757240,
     "catalogPrice": 2757240,
     "spec": "Mã PT523 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 16 át vàng (BQDX16G11AV) Pana (Mã PT523) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24056,7 +24053,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1042748,
     "catalogPrice": 1042748,
     "spec": "Mã PT524 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 8 át trắng (BQDX08T11AV) Pana (Mã PT524) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24074,7 +24071,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1140223,
     "catalogPrice": 1140223,
     "spec": "Mã PT525 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 12 át trắng (BQDX12T11AV) Pana (Mã PT525) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24092,7 +24089,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1293613,
     "catalogPrice": 1293613,
     "spec": "Mã PT525A - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 16 át trắng (BQDX16T11AV) Pana (Mã PT525A) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24110,7 +24107,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1956288,
     "catalogPrice": 1956288,
     "spec": "Mã PT525B - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 24 át trắng (BQDX24T11AV) Pana (Mã PT525B) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24128,7 +24125,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2312183,
     "catalogPrice": 2312183,
     "spec": "Mã PT526 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 8 át vàng (BQDX08G11AV) Pana (Mã PT526) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24146,7 +24143,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2490508,
     "catalogPrice": 2490508,
     "spec": "Mã PT527 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 12 át vàng (BQDX12G11AV) Pana (Mã PT527) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24164,7 +24161,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5117782,
     "catalogPrice": 5117782,
     "spec": "Mã PT5271 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 32 át vàng (BQDX32G11AV) Pana (Mã PT5271) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24182,7 +24179,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 614315,
     "catalogPrice": 614315,
     "spec": "Mã PT528 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 8 át trắng (BQDF08W31AV) Pana (Mã PT528) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24200,7 +24197,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 776017,
     "catalogPrice": 776017,
     "spec": "Mã PT5281 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 12 át trắng (BQDF12W31AV) Pana (Mã PT5281) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24218,7 +24215,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 905227,
     "catalogPrice": 905227,
     "spec": "Mã PT5282 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 16 át trắng (BQDF16W31AV) Pana (Mã PT5282) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24236,7 +24233,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2126300,
     "catalogPrice": 2126300,
     "spec": "Mã PT529 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 24 át vàng ánh kim (BQDF24MG11AV) Pana (Mã PT529) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -24254,7 +24251,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1042748,
     "catalogPrice": 1042748,
     "spec": "Mã PT5291 - Chính hãng Panasonic",
-    "image": "assets/images/products/aptomat-mcb-schneider.jpg",
+    "image": "assets/images/products-catalog/panasonic-tu-dien-am-tuong.jpg",
     "desc": "Tủ âm tường 12 át vàng ánh kim (BQDF12MG31AV) Pana (Mã PT5291) chính hãng Panasonic, phân phối trực tiếp tại Tổng Kho Thiết Bị Điện Duy Phong - Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25226,7 +25223,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110168,
     "catalogPrice": 110168,
     "spec": "Mã RD54 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 110/12W 6500K (Mã RD54) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25244,7 +25241,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110168,
     "catalogPrice": 110168,
     "spec": "Mã RD540 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 110/12W 4000K (Mã RD540) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25262,7 +25259,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 191449,
     "catalogPrice": 191449,
     "spec": "Mã RD57 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 155/16W 6500K (Mã RD57) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25280,7 +25277,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222792,
     "catalogPrice": 222792,
     "spec": "Mã RD56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 155/25W 6500K (Mã RD56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25298,7 +25295,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105256,
     "catalogPrice": 105256,
     "spec": "Mã RD-DEN-LED-DOWN - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 155/25W 3000K SS (Mã RD-DEN-LED-DOWN) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25316,7 +25313,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD301 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 6500K (Mã RD301) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25334,7 +25331,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD3011 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 4000K (Mã RD3011) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25352,7 +25349,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD3012 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 90/8W 3000K (Mã RD3012) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25370,7 +25367,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90988,
     "catalogPrice": 90988,
     "spec": "Mã RD49D - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 90/10W 6500K (Mã RD49D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25388,7 +25385,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90988,
     "catalogPrice": 90988,
     "spec": "Mã RD49J - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 90/10W 4000K (Mã RD49J) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25406,7 +25403,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 104905,
     "catalogPrice": 104905,
     "spec": "Mã RD450 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT04 110/10W 6500K (Mã RD450) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25424,7 +25421,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71808,
     "catalogPrice": 71808,
     "spec": "Mã RD285 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT06.V2 90/8W 6500K (Mã RD285) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25442,7 +25439,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 59645,
     "catalogPrice": 59645,
     "spec": "Mã RD284 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT06.V3 90/8W 6500K (Mã RD284) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25460,7 +25457,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD36 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT10 90/8W 6500K (G) (Mã RD36) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25478,7 +25475,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 87713,
     "catalogPrice": 87713,
     "spec": "Mã RD360 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT10 90/8W 6500K (Mã RD360) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25496,7 +25493,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD362 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/8W (Mã RD362) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25514,7 +25511,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD361 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/8W (G) (Mã RD361) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25532,7 +25529,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD384 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/10W (Mã RD384) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25550,7 +25547,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD383 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/10W (G) (Mã RD383) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25568,7 +25565,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 96349,
     "catalogPrice": 96349,
     "spec": "Mã RD39Q - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT02 90/7W (Mã RD39Q) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25586,7 +25583,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100764,
     "catalogPrice": 100764,
     "spec": "Mã RD39H - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT02 90/9W (Mã RD39H) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25604,7 +25601,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89996,
     "catalogPrice": 89996,
     "spec": "Mã RD26 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/7W (G) (Mã RD26) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25622,7 +25619,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94121,
     "catalogPrice": 94121,
     "spec": "Mã RD38 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/9W (G) (Mã RD38) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25640,7 +25637,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94121,
     "catalogPrice": 94121,
     "spec": "Mã RD381 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 90/9W (Mã RD381) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25658,7 +25655,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117748,
     "catalogPrice": 117748,
     "spec": "Mã RD3821 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 110/12W (Mã RD3821) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25676,7 +25673,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117748,
     "catalogPrice": 117748,
     "spec": "Mã RD382 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT10 110/12W (G) (Mã RD382) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25694,7 +25691,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 90008,
     "catalogPrice": 90008,
     "spec": "Mã RD490 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 90/8W (G) (Mã RD490) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25712,7 +25709,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94198,
     "catalogPrice": 94198,
     "spec": "Mã RD491 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 90/10W (G) (Mã RD491) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25730,7 +25727,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 107105,
     "catalogPrice": 107105,
     "spec": "Mã RD492 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 110/10W (G) (Mã RD492) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25748,7 +25745,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110048,
     "catalogPrice": 110048,
     "spec": "Mã RD493 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT20 110/12W (G) (Mã RD493) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25766,7 +25763,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 306180,
     "catalogPrice": 306180,
     "spec": "Mã RD4932 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight diệt khuẩn AT21.UV 90/7W 6500K (Mã RD4932) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25784,7 +25781,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 593989,
     "catalogPrice": 593989,
     "spec": "Mã RD4931 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight diệt khuẩn AT21.UV 135/14W 6500K (Mã RD4931) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25802,7 +25799,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 172686,
     "catalogPrice": 172686,
     "spec": "Mã RD64 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight xoay góc AT39 76/12W 4000K (Mã RD64) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25820,7 +25817,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 149416,
     "catalogPrice": 149416,
     "spec": "Mã RD593 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight xoay góc AT40 95/12W 4000K (Mã RD593) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25838,7 +25835,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142068,
     "catalogPrice": 142068,
     "spec": "Mã RD591 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT41 86/12W 4000K (Mã RD591) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25856,7 +25853,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 85058,
     "catalogPrice": 85058,
     "spec": "Mã RD542 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 90/8W (G) (Mã RD542) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25874,7 +25871,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89017,
     "catalogPrice": 89017,
     "spec": "Mã RD543 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 90/10W (G) (Mã RD543) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25892,7 +25889,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 101214,
     "catalogPrice": 101214,
     "spec": "Mã RD544 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 110/10W (G) (Mã RD544) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25910,7 +25907,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 103996,
     "catalogPrice": 103996,
     "spec": "Mã RD541 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT26 110/12W (G) (Mã RD541) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25928,7 +25925,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 65726,
     "catalogPrice": 65726,
     "spec": "Mã RD558 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT58 90/8W 6500K (Mã RD558) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25946,7 +25943,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71106,
     "catalogPrice": 71106,
     "spec": "Mã RD556 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT58 90/10W 3000K (Mã RD556) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25964,7 +25961,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71106,
     "catalogPrice": 71106,
     "spec": "Mã RD555 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight AT58 90/10W 6500K (Mã RD555) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -25982,7 +25979,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 72007,
     "catalogPrice": 72007,
     "spec": "Mã RD552A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 90/8W (G) (Mã RD552A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26000,7 +25997,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 78574,
     "catalogPrice": 78574,
     "spec": "Mã RD552 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 90/10W (G) (Mã RD552) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26018,7 +26015,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 100594,
     "catalogPrice": 100594,
     "spec": "Mã RD5521 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight đổi màu AT58 110/10W (G) (Mã RD5521) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26036,7 +26033,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 173322,
     "catalogPrice": 173322,
     "spec": "Mã RD60 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED Downlight nổi trần NT01 90/10W 4000K (trắng) (Mã RD60) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26054,7 +26051,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 200338,
     "catalogPrice": 200338,
     "spec": "Mã RD601 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED Downlight nổi trần NT01 110/10W 6500K (trắng) (Mã RD601) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26072,7 +26069,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 211213,
     "catalogPrice": 211213,
     "spec": "Mã RD602 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED Downlight nổi trần NT01 110/15W 4000K (trắng) (Mã RD602) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26090,7 +26087,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 81983,
     "catalogPrice": 81983,
     "spec": "Mã RD6061 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight nổi trần NT03 120/10W 6500K (Trắng) (Mã RD6061) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26108,7 +26105,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 86544,
     "catalogPrice": 86544,
     "spec": "Mã RD6071 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight nổi trần NT03 120/12W 6500K (Trắng) (Mã RD6071) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26126,7 +26123,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105256,
     "catalogPrice": 105256,
     "spec": "Mã RD606 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight nổi trần đổi màu NT03 120/10W (Trắng) (Mã RD606) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26144,7 +26141,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 110051,
     "catalogPrice": 110051,
     "spec": "Mã RD607 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Đèn LED Downlight nổi trần đổi màu NT03 120/12W (Trắng) (Mã RD607) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26162,7 +26159,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88468,
     "catalogPrice": 88468,
     "spec": "Mã RB30 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bóng LED Tube T8 600/10W 6500K (Mã RB30) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26180,7 +26177,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 45680,
     "catalogPrice": 45680,
     "spec": "Mã RB32 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bóng LED Tube T8 TT01 600/10W 6500K (Mã RB32) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26198,7 +26195,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135474,
     "catalogPrice": 135474,
     "spec": "Mã RB31 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bóng LED Tube T8 1200/20W 6500K (Mã RB31) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26216,7 +26213,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135474,
     "catalogPrice": 135474,
     "spec": "Mã RD-BONG-LED-TUB - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bóng LED Tube T8 1200/20W 3000K LPF SS (Mã RD-BONG-LED-TUB) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26234,7 +26231,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 54118,
     "catalogPrice": 54118,
     "spec": "Mã RB33 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bóng LED Tube T8 TT01 1200/20W 6500K (Mã RB33) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26252,7 +26249,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130384,
     "catalogPrice": 130384,
     "spec": "Mã RM01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 M11/10Wx1 6500K (Mã RM01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26270,7 +26267,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 192313,
     "catalogPrice": 192313,
     "spec": "Mã RM02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 M11/20Wx1 6500K (LPF) (Mã RM02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26288,7 +26285,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 73748,
     "catalogPrice": 73748,
     "spec": "Mã RM04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 M21.1/10Wx1 6500K (Mã RM04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26306,7 +26303,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 93571,
     "catalogPrice": 93571,
     "spec": "Mã RM05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 M21.1/20Wx1 6500K (Mã RM05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26324,7 +26321,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 566093,
     "catalogPrice": 566093,
     "spec": "Mã RD-BO-DEN-LED-T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 N02 M21.1/20Wx1 6500K (Mã RD-BO-DEN-LED-T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26342,7 +26339,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 115123,
     "catalogPrice": 115123,
     "spec": "Mã RM17A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 1200/16W 6500K SS (Mã RM17A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26360,7 +26357,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 81744,
     "catalogPrice": 81744,
     "spec": "Mã RM17 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 600/8W 6500K SS (Mã RM17) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26378,7 +26375,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 73460,
     "catalogPrice": 73460,
     "spec": "Mã RM17B - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T5 LT03 300/4W 6500K SS (Mã RM17B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26396,7 +26393,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 469333,
     "catalogPrice": 469333,
     "spec": "Mã RM43D - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CA01/20Wx1 6500K SS (Mã RM43D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26414,7 +26411,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 650320,
     "catalogPrice": 650320,
     "spec": "Mã RM43F - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CA01/20Wx2 6500K (Mã RM43F) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26432,7 +26429,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 422794,
     "catalogPrice": 422794,
     "spec": "Mã RM43H - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA01/20Wx1 6500K (Mã RM43H) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26450,7 +26447,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 555887,
     "catalogPrice": 555887,
     "spec": "Mã RM43T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA01/20Wx2 6500K (Mã RM43T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26468,7 +26465,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 421070,
     "catalogPrice": 421070,
     "spec": "Mã RM45I - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA02/20Wx2 6500K (Mã RM45I) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26486,7 +26483,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316418,
     "catalogPrice": 316418,
     "spec": "Mã RM450 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CA02/20Wx1 6500K (Mã RM450) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26504,7 +26501,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 89094,
     "catalogPrice": 89094,
     "spec": "Mã RM12A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED M26 300/9W 6500K (Mã RM12A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26522,7 +26519,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 162774,
     "catalogPrice": 162774,
     "spec": "Mã RD-BO-DEN-LED-M - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED M26 300/9W 3000K (Mã RD-BO-DEN-LED-M) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26540,7 +26537,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 105480,
     "catalogPrice": 105480,
     "spec": "Mã RM12C - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED M26 600/25W 6500K (Mã RM12C) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26558,7 +26555,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 162774,
     "catalogPrice": 162774,
     "spec": "Mã RM12B - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED M26 1200/50W 6500K (Mã RM12B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26576,7 +26573,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 195545,
     "catalogPrice": 195545,
     "spec": "Mã RM13 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED đổi màu M26 1200/40W (Mã RM13) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -26594,7 +26591,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 195545,
     "catalogPrice": 195545,
     "spec": "Mã RD-BO-DEN-LED-D - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED đổi màu M26 1200/50W (Mã RD-BO-DEN-LED-D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27170,7 +27167,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP46B - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P06 600x600/50W 6500K (Mã RP46B) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27188,7 +27185,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 600904,
     "catalogPrice": 600904,
     "spec": "Mã RD-DEN-LED-PANE - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P06 600x600/50W 3000K (Mã RD-DEN-LED-PANE) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27206,7 +27203,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP46V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P06 300x1200/50W 6500K (Mã RP46V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27224,7 +27221,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P06 320x1280/50W 6500K (Nổi trần) (Mã RP56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27242,7 +27239,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 533434,
     "catalogPrice": 533434,
     "spec": "Mã RP561 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P06 640x640/50W 6500K (Nổi trần) (Mã RP561) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27260,7 +27257,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 715392,
     "catalogPrice": 715392,
     "spec": "Mã RP451 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P08 600x600/50W 3000K (KPK) SS (Mã RP451) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27278,7 +27275,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 715392,
     "catalogPrice": 715392,
     "spec": "Mã RP33A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P08 300x1200/50W 6500K (KPK) SS (Mã RP33A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27296,7 +27293,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1433117,
     "catalogPrice": 1433117,
     "spec": "Mã RP44 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Panel P08 600x1200/100W 6500K (KPK) (Mã RP44) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27314,7 +27311,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 158936,
     "catalogPrice": 158936,
     "spec": "Mã RO02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 170/15W 6500K (Mã RO02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27332,7 +27329,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 220/22W 6500K (Mã RO04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27350,7 +27347,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 263140,
     "catalogPrice": 263140,
     "spec": "Mã RO06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 300/30W 6500K (Mã RO06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27368,7 +27365,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 158936,
     "catalogPrice": 158936,
     "spec": "Mã RO020 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 170x170/15W 6500K SS (Mã RO020) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27386,7 +27383,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 222792,
     "catalogPrice": 222792,
     "spec": "Mã RO040 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 220x220/22W 6500K (Mã RO040) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27404,7 +27401,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 281852,
     "catalogPrice": 281852,
     "spec": "Mã RO060 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12 300x300/30W 6500K (Mã RO060) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27422,7 +27419,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130166,
     "catalogPrice": 130166,
     "spec": "Mã RO01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 170/12W 6500K (Mã RO01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27440,7 +27437,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 71280,
     "catalogPrice": 71280,
     "spec": "Mã RD-DEN-LED-OP-T - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 170/12W 4000K SS (Mã RD-DEN-LED-OP-T) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27458,7 +27455,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 130166,
     "catalogPrice": 130166,
     "spec": "Mã RO010 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 170x170/12W 6500K (Mã RO010) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27476,7 +27473,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 220/18W 6500K (Mã RO03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27494,7 +27491,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO030 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 220x220/18W 6500K (Mã RO030) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27512,7 +27509,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 300/24W 6500K (Mã RO05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27530,7 +27527,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO050 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12N 300x300/24W 6500K (Mã RO050) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27548,7 +27545,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 550840,
     "catalogPrice": 550840,
     "spec": "Mã RO830 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN16 540x540/40W 6500K (Mã RO830) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27566,7 +27563,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135196,
     "catalogPrice": 135196,
     "spec": "Mã RO20 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 170/12W 6500K (Mã RO20) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27584,7 +27581,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO21 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 220/18W 6500K (Mã RO21) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27602,7 +27599,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO22 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 300/24W 6500K (Mã RO22) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27620,7 +27617,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135196,
     "catalogPrice": 135196,
     "spec": "Mã RO200 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 170x170/12W 6500K (Mã RO200) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27638,7 +27635,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 177649,
     "catalogPrice": 177649,
     "spec": "Mã RO210 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 220x220/18W 6500K (Mã RO210) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27656,7 +27653,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 221506,
     "catalogPrice": 221506,
     "spec": "Mã RO220 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN29N 300x300/24W 6500K (Mã RO220) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27674,7 +27671,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 322784,
     "catalogPrice": 322784,
     "spec": "Mã RO061 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12 300/30W (Mã RO061) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27692,7 +27689,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 322784,
     "catalogPrice": 322784,
     "spec": "Mã RO062 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12 300x300/30W (Mã RO062) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27710,7 +27707,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO01C - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 170/12W (Mã RO01C) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27728,7 +27725,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 225247,
     "catalogPrice": 225247,
     "spec": "Mã RO03A - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 220/18W (Mã RO03A) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27746,7 +27743,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO051 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 300/24W (Mã RO051) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27764,7 +27761,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO01D - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 170x170/12W (Mã RO01D) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27782,7 +27779,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 225247,
     "catalogPrice": 225247,
     "spec": "Mã RO031 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 220x220/18W (Mã RO031) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27800,7 +27797,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO052 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN12N 300x300/24W (Mã RO052) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27818,7 +27815,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO201 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 170/12W (Mã RO201) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27836,7 +27833,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO211 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 220/18W (Mã RO211) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27854,7 +27851,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO221 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 300/24W (Mã RO221) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27872,7 +27869,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 151452,
     "catalogPrice": 151452,
     "spec": "Mã RO202 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 170x170/12W (Mã RO202) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27890,7 +27887,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 215190,
     "catalogPrice": 215190,
     "spec": "Mã RO212 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 220x220/18W (Mã RO212) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27908,7 +27905,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 274835,
     "catalogPrice": 274835,
     "spec": "Mã RO222 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần đổi màu LN29N 300x300/24W (Mã RO222) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27926,7 +27923,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 287700,
     "catalogPrice": 287700,
     "spec": "Mã RO6712 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12.RAD 220x220/18W (HL) 6500K (Mã RO6712) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -27944,7 +27941,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 252614,
     "catalogPrice": 252614,
     "spec": "Mã RO6713 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp trần LN12.RAD 220/18W (HL) 6500K (Mã RO6713) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28322,7 +28319,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 739710,
     "catalogPrice": 739710,
     "spec": "Mã RF04 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 70W 6500K SS (Mã RF04) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28340,7 +28337,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3969726,
     "catalogPrice": 3969726,
     "spec": "Mã RD-DEN-LED-CHIE - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 70W 5000K SS (Mã RD-DEN-LED-CHIE) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28358,7 +28355,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1025867,
     "catalogPrice": 1025867,
     "spec": "Mã RF05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 100W 6500K (Mã RF05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28376,7 +28373,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 357413,
     "catalogPrice": 357413,
     "spec": "Mã RF03 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 50W 6500K (Mã RF03) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28394,7 +28391,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 152466,
     "catalogPrice": 152466,
     "spec": "Mã RF00 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 10W 6500K SS (Mã RF00) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28412,7 +28409,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 212977,
     "catalogPrice": 212977,
     "spec": "Mã RF01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 20W 6500K SS (Mã RF01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28430,7 +28427,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1451143,
     "catalogPrice": 1451143,
     "spec": "Mã RF06 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 150W 6500K SS (Mã RF06) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28448,7 +28445,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2288123,
     "catalogPrice": 2288123,
     "spec": "Mã RF07 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 200W 6500K (Mã RF07) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28466,7 +28463,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 246570,
     "catalogPrice": 246570,
     "spec": "Mã RF02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-panel-600x600.jpg",
     "desc": "Đèn LED Chiếu pha CP06 30W 6500K SS (Mã RF02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28484,7 +28481,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF22 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 30W 6500K SS (Mã RF22) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28502,7 +28499,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF23 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 50W 6500K SS (Mã RF23) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28520,7 +28517,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF25 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 100W 6500K SS (Mã RF25) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28538,7 +28535,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 444504,
     "catalogPrice": 444504,
     "spec": "Mã RF24 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 70W 6500K SS (Mã RF24) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28556,7 +28553,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 113671,
     "catalogPrice": 113671,
     "spec": "Mã RF20 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 10W 6500K SS (Mã RF20) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28574,7 +28571,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF21 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 20W 6500K SS (Mã RF21) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28592,7 +28589,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF220 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 30W 3000K SS (Mã RF220) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28610,7 +28607,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF230 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 50W 3000K SS (Mã RF230) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28628,7 +28625,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF250 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 100W 3000K SS (Mã RF250) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28646,7 +28643,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 988542,
     "catalogPrice": 988542,
     "spec": "Mã RF251 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 150W 6500K (Mã RF251) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28664,7 +28661,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1476026,
     "catalogPrice": 1476026,
     "spec": "Mã RF26 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 200W 6500K (Mã RF26) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28682,7 +28679,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF21V - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP10 20W 3000K SS (Mã RF21V) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28700,7 +28697,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 113671,
     "catalogPrice": 113671,
     "spec": "Mã RF50 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 10W 6500K (Mã RF50) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28718,7 +28715,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 142061,
     "catalogPrice": 142061,
     "spec": "Mã RF51 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 20W 6500K (Mã RF51) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28736,7 +28733,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 181535,
     "catalogPrice": 181535,
     "spec": "Mã RF52 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 30W 6500K (Mã RF52) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28754,7 +28751,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 249964,
     "catalogPrice": 249964,
     "spec": "Mã RF53 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 50W 6500K (Mã RF53) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28772,7 +28769,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 613032,
     "catalogPrice": 613032,
     "spec": "Mã RF55 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 100W 6500K (Mã RF55) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28790,7 +28787,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 988542,
     "catalogPrice": 988542,
     "spec": "Mã RF56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 150W 6500K (Mã RF56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28808,7 +28805,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1476026,
     "catalogPrice": 1476026,
     "spec": "Mã RF57 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha CP12 200W 6500K (Mã RF57) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28880,7 +28877,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 88906,
     "catalogPrice": 88906,
     "spec": "Mã ROO02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-op-tran.jpg",
     "desc": "Đèn LED ốp tường LN12 90x195/10W 6500K (Mã ROO02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28898,7 +28895,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1664077,
     "catalogPrice": 1664077,
     "spec": "Mã RD1741 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB02 430/150W 6500K (Mã RD1741) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28916,7 +28913,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1664077,
     "catalogPrice": 1664077,
     "spec": "Mã RD-DEN-LED-HIGH - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB01 410/70W 3000K (Mã RD-DEN-LED-HIGH) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28934,7 +28931,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 852677,
     "catalogPrice": 852677,
     "spec": "Mã RD171 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB02 350/70W 6500K (Mã RD171) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28952,7 +28949,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 813758,
     "catalogPrice": 813758,
     "spec": "Mã RD1711 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB02 350/50W 6500K (Mã RD1711) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28970,7 +28967,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1365698,
     "catalogPrice": 1365698,
     "spec": "Mã RD174 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB02 430/100W 3000K SS (Mã RD174) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -28988,7 +28985,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2033216,
     "catalogPrice": 2033216,
     "spec": "Mã RD175 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB02 500/200W 6500K SS (Mã RD175) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29006,7 +29003,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1046093,
     "catalogPrice": 1046093,
     "spec": "Mã RD163 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED High Bay HB03 290/100W 6500K SS (Mã RD163) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29024,7 +29021,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2021423,
     "catalogPrice": 2021423,
     "spec": "Mã RD162 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED High Bay HB03 390/200W 6500K SS (Mã RD162) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29042,7 +29039,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1565011,
     "catalogPrice": 1565011,
     "spec": "Mã RD160 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED High Bay HB03 350/120W 6500K SS (Mã RD160) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29060,7 +29057,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1589777,
     "catalogPrice": 1589777,
     "spec": "Mã RD161 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED High Bay HB03 350/150W 6500K SS (Mã RD161) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29078,7 +29075,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2565108,
     "catalogPrice": 2565108,
     "spec": "Mã RD1621 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED High Bay HB03 390/250W 6500K (Mã RD1621) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29096,7 +29093,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 623881,
     "catalogPrice": 623881,
     "spec": "Mã RD176 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB04 300/100W 6500K (Mã RD176) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29114,7 +29111,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 855036,
     "catalogPrice": 855036,
     "spec": "Mã RD178 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB04 360/120W 6500K (Mã RD178) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29132,7 +29129,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 879803,
     "catalogPrice": 879803,
     "spec": "Mã RD177 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB04 360/150W 6500K (Mã RD177) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29150,7 +29147,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 970613,
     "catalogPrice": 970613,
     "spec": "Mã RD190 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB08 300/150W 6500K (Mã RD190) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29168,7 +29165,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1112136,
     "catalogPrice": 1112136,
     "spec": "Mã RD1900 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-highbay-nha-xuong.jpg",
     "desc": "Đèn LED Highbay HB08 300/200W 6500K (Mã RD1900) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29186,7 +29183,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2241964,
     "catalogPrice": 2241964,
     "spec": "Mã RD672 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 70W 5000K (Mã RD672) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29204,7 +29201,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2776213,
     "catalogPrice": 2776213,
     "spec": "Mã RD673 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 100W 5000K (Mã RD673) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29222,7 +29219,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4754000,
     "catalogPrice": 4754000,
     "spec": "Mã RD674 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD02 200W 5000K (Mã RD674) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29240,7 +29237,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2992037,
     "catalogPrice": 2992037,
     "spec": "Mã RD682 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 80W 5000K (Mã RD682) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29258,7 +29255,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3725598,
     "catalogPrice": 3725598,
     "spec": "Mã RD69 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 100W 5000K (Mã RD69) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29276,7 +29273,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4884910,
     "catalogPrice": 4884910,
     "spec": "Mã RD692 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 200W 5000K (Mã RD692) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29294,7 +29291,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3847073,
     "catalogPrice": 3847073,
     "spec": "Mã RD691 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD08 120W 5000K (Mã RD691) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29312,7 +29309,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3969726,
     "catalogPrice": 3969726,
     "spec": "Mã RD6933 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 150W 5000K (Mã RD6933) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29330,7 +29327,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 4884910,
     "catalogPrice": 4884910,
     "spec": "Mã RD693 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 200W 5000K (Mã RD693) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29348,7 +29345,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 5111346,
     "catalogPrice": 5111346,
     "spec": "Mã RD6934 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD10 250W 4000K (Mã RD6934) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29366,7 +29363,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1954200,
     "catalogPrice": 1954200,
     "spec": "Mã RD6938 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường CSD12 100W 5000K (Mã RD6938) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29384,7 +29381,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1928254,
     "catalogPrice": 1928254,
     "spec": "Mã RF162 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 300W.V2 6500K (Mã RF162) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29402,7 +29399,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3108793,
     "catalogPrice": 3108793,
     "spec": "Mã RF1622 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 400W.V2 6500K (Mã RF1622) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29420,7 +29417,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 3760979,
     "catalogPrice": 3760979,
     "spec": "Mã RF1623 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-duong-led.jpg",
     "desc": "Đèn LED chiếu sáng đường NLMT CSD05.SL.RF 500W.V2 6500K (Mã RF1623) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29438,7 +29435,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1154580,
     "catalogPrice": 1154580,
     "spec": "Mã RF35 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 200W.V2 6500K (Mã RF35) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29456,7 +29453,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 1576351,
     "catalogPrice": 1576351,
     "spec": "Mã RF36 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 300W.V2 6500K (Mã RF36) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29474,7 +29471,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2295475,
     "catalogPrice": 2295475,
     "spec": "Mã RF37 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 400W.V2 6500K (Mã RF37) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29492,7 +29489,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 2852858,
     "catalogPrice": 2852858,
     "spec": "Mã RF371 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 500W.V2 6500K (Mã RF371) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29510,7 +29507,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 855982,
     "catalogPrice": 855982,
     "spec": "Mã RF34 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-highbay-mpe.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-pha-led.jpg",
     "desc": "Đèn LED Chiếu pha NLMT CP03.SL.RAD 100W.V2 6500K (Mã RF34) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29528,7 +29525,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV01 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
     "desc": "Vợt bắt muỗi VBM RD.02 (Mã RV01) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29546,7 +29543,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV02 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
     "desc": "Vợt bắt muỗi VBM RD.03 (Mã RV02) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29564,7 +29561,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RD-VOT-BAT-MUOI - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
     "desc": "Vợt bắt muỗi VBM RD.05 (Mã RD-VOT-BAT-MUOI) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29582,7 +29579,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 102643,
     "catalogPrice": 102643,
     "spec": "Mã RV05 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-vot-bat-muoi.jpg",
     "desc": "Vợt bắt muỗi VBM RD.06 (Mã RV05) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29654,7 +29651,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 43675,
     "catalogPrice": 43675,
     "spec": "Mã RL7F - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
     "desc": "Bộ Driver LED dây LD02 1000/7W,9W (Mã RL7F) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29672,7 +29669,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 28324,
     "catalogPrice": 28324,
     "spec": "Mã RL502 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
     "desc": "Đèn LED dây LD03 1000/8W 3000K (220V-100m) (Mã RL502) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29690,7 +29687,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42546,
     "catalogPrice": 42546,
     "spec": "Mã RL503 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
     "desc": "Đèn LED dây LD03 1000/10W 3000K (220V-100m) (Mã RL503) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29708,7 +29705,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 42546,
     "catalogPrice": 42546,
     "spec": "Mã RD-DEN-LED-DAY- - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
     "desc": "Đèn LED dây LD03 1000/10W 6500K (220V-100m) (Mã RD-DEN-LED-DAY-) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29726,7 +29723,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 46765,
     "catalogPrice": 46765,
     "spec": "Mã RL51 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-led-day.jpg",
     "desc": "Đèn LED dây LD03 đổi màu 1000/10W (220V-100m) (Mã RL51) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29798,7 +29795,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316678,
     "catalogPrice": 316678,
     "spec": "Mã RQ16 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Quạt hút âm trần cổ đứng.QHAT01.CĐ 200x200 (Mã RQ16) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29816,7 +29813,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 443348,
     "catalogPrice": 443348,
     "spec": "Mã RD-QUAT-HUT-AM- - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Quạt hút âm trần cổ đứng.QHAT01.CĐ 250x250 (Mã RD-QUAT-HUT-AM-) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29834,7 +29831,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 316678,
     "catalogPrice": 316678,
     "spec": "Mã RQ10 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 200x200 (Mã RQ10) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29852,7 +29849,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 380014,
     "catalogPrice": 380014,
     "spec": "Mã RQ11 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 250x250 (Mã RQ11) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29870,7 +29867,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 443348,
     "catalogPrice": 443348,
     "spec": "Mã RQ12 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-am-tran-downlight.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-am-tran-downlight.jpg",
     "desc": "Quạt hút âm trần cổ ngang.QHAT01.CN 300x300 (Mã RQ12) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29888,7 +29885,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 166290,
     "catalogPrice": 166290,
     "spec": "Mã RTF00 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm Wifi đơn OC.01.WF 16A (Mã RTF00) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29906,7 +29903,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 117936,
     "catalogPrice": 117936,
     "spec": "Mã RO42 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC02 4C/3M/10A (Mã RO42) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29924,7 +29921,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 135626,
     "catalogPrice": 135626,
     "spec": "Mã RO421 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC02 4C/5M/10A (Mã RO421) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29942,7 +29939,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 165110,
     "catalogPrice": 165110,
     "spec": "Mã RO40 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng USB OC02.USB 3C/3M/10A (Mã RO40) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29960,7 +29957,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 182801,
     "catalogPrice": 182801,
     "spec": "Mã RO41 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng USB OC02.USB 3C/5M/10A (Mã RO41) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29978,7 +29975,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 76658,
     "catalogPrice": 76658,
     "spec": "Mã RO62 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC05 3C/2M/10A (Mã RO62) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -29996,7 +29993,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 106142,
     "catalogPrice": 106142,
     "spec": "Mã RO63 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC05 3C/5M/10A (Mã RO63) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30014,7 +30011,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 106142,
     "catalogPrice": 106142,
     "spec": "Mã RD-O-CAM-DA-NAN - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC05.V2 3C/2M/10A (Mã RD-O-CAM-DA-NAN) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30032,7 +30029,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 94349,
     "catalogPrice": 94349,
     "spec": "Mã RO60 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC06 6C/2M/10A (Mã RO60) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30050,7 +30047,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 123833,
     "catalogPrice": 123833,
     "spec": "Mã RO61 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm đa năng OC06 6C/5M/10A (Mã RO61) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30068,7 +30065,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 188934,
     "catalogPrice": 188934,
     "spec": "Mã RO50 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/o-cam-day-tran-phu.webp",
+    "image": "assets/images/products-catalog/rang-dong-o-cam-da-nang.jpg",
     "desc": "Ổ cắm máy bơm an toàn OC03.MB 16A (Mã RO50) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30284,7 +30281,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 59914,
     "catalogPrice": 59914,
     "spec": "Mã RM08 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Máng đèn FS-40/36x1-M9-k/balÁt(lắp Led Tube) (Mã RM08) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30302,7 +30299,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 53011,
     "catalogPrice": 53011,
     "spec": "Mã RM080 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Máng đèn FS40/36x1-M9-koBL,ko nắp(lắp Led Tube) (Mã RM080) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30320,7 +30317,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 75283,
     "catalogPrice": 75283,
     "spec": "Mã RM09 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Máng đèn FS-40/36x2-M9-k/balÁt(lắp Led Tube) (Mã RM09) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30338,7 +30335,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 65515,
     "catalogPrice": 65515,
     "spec": "Mã RM090 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Máng đèn FS40/36x2-M9-koBL,ko nắp(lắp Led Tube) (Mã RM090) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30428,7 +30425,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 401863,
     "catalogPrice": 401863,
     "spec": "Mã RM56 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSBA /20Wx1 6500K (Mã RM56) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30446,7 +30443,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 401863,
     "catalogPrice": 401863,
     "spec": "Mã RM531 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSLH/20Wx1 6500K (Mã RM531) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30464,7 +30461,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 566093,
     "catalogPrice": 566093,
     "spec": "Mã RM532 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 TT01 CSLH/20Wx2 6500K SS (Mã RM532) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30518,7 +30515,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 467804,
     "catalogPrice": 467804,
     "spec": "Mã RM561 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CSBA/20Wx1 6500K (Mã RM561) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
@@ -30536,7 +30533,7 @@ window.ALL_PRODUCTS_DATA = [
     "price": 705439,
     "catalogPrice": 705439,
     "spec": "Mã RM55 - Chính hãng Rạng Đông",
-    "image": "assets/images/products/den-led-ban-nguyet-rang-dong.jpg",
+    "image": "assets/images/products-catalog/rang-dong-den-tuyp-led-t8.jpg",
     "desc": "Bộ đèn LED Tube T8 CSLH/20Wx2 6500K (Mã RM55) chính hãng Rạng Đông, bảo hành tiêu chuẩn nhà sản xuất, phân phối tại Duy Phong Bắc Ninh.",
     "inStock": true,
     "variants": [
